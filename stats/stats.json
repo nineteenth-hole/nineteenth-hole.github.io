@@ -1,0 +1,5311 @@
+{
+ "generated": "2026-10-26T15:25:07",
+ "proper_round": {
+  "min_holes": 9,
+  "all_holes_finished": true
+ },
+ "source": {
+  "gspro_shots": 599,
+  "bridge_shots": 473,
+  "bridge_demo": 0,
+  "practice_shots": 37
+ },
+ "counts": {
+  "rounds": 1,
+  "excluded": 27,
+  "players": 6,
+  "shots": 393
+ },
+ "rounds": [
+  {
+   "id": "0ce44579-2b4d-43ac-be21-01b958b75865",
+   "label": "24 Oct 21:25, Pebble Beach",
+   "date": "2026-10-24",
+   "start": "2026-10-24T21:25:24",
+   "end": "2026-10-24T23:20:58",
+   "sessions": [
+    "round 24 Oct 17:10"
+   ],
+   "course_key": "pebblebeach_gsp",
+   "course": "Pebble Beach",
+   "course_gspro": "DPC Pebble",
+   "location": "Pebble Beach, California",
+   "image": "course-details/pebblebeach-gsp/photo.jpg",
+   "course_holes": 18,
+   "course_par": 72,
+   "fantasy": false,
+   "low_gravity": false,
+   "holes": [
+    {
+     "n": 1,
+     "par": 4,
+     "si": 6
+    },
+    {
+     "n": 2,
+     "par": 5,
+     "si": 10
+    },
+    {
+     "n": 3,
+     "par": 4,
+     "si": 12
+    },
+    {
+     "n": 4,
+     "par": 4,
+     "si": 16
+    },
+    {
+     "n": 5,
+     "par": 3,
+     "si": 14
+    },
+    {
+     "n": 6,
+     "par": 5,
+     "si": 2
+    },
+    {
+     "n": 7,
+     "par": 3,
+     "si": 18
+    },
+    {
+     "n": 8,
+     "par": 4,
+     "si": 4
+    },
+    {
+     "n": 9,
+     "par": 4,
+     "si": 8
+    }
+   ],
+   "holes_played": 9,
+   "par": 36,
+   "test": false,
+   "test_reasons": [],
+   "players": [
+    {
+     "name": "Sagar Mittal",
+     "holes": [
+      {
+       "n": 1,
+       "par": 4,
+       "strokes": 8,
+       "to_par": 4,
+       "putts": 3,
+       "mulligans": 0,
+       "gimme": false,
+       "gimme_ft": null,
+       "holed_out": true,
+       "shots": [
+        {
+         "s": 1,
+         "club": "DR",
+         "total": 207.8,
+         "from": null,
+         "left": 145.5,
+         "speed": 141.2,
+         "landed": "rough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:25:24"
+        },
+        {
+         "s": 2,
+         "club": "I9",
+         "total": 118.5,
+         "from": 145.5,
+         "left": 39.8,
+         "speed": 87.0,
+         "landed": "rough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:29:03"
+        },
+        {
+         "s": 3,
+         "club": "LW",
+         "total": 18.6,
+         "from": 39.8,
+         "left": 21.3,
+         "speed": 32.4,
+         "landed": "sand",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:31:39"
+        },
+        {
+         "s": 4,
+         "club": "LW",
+         "total": 7.9,
+         "from": 21.3,
+         "left": 13.5,
+         "speed": 26.2,
+         "landed": "sand",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:33:00"
+        },
+        {
+         "s": 5,
+         "club": "LW",
+         "total": 19.8,
+         "from": 13.5,
+         "left": 6.3,
+         "speed": 38.9,
+         "landed": "green",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:33:23"
+        },
+        {
+         "s": 6,
+         "club": "PT",
+         "total": 10.6,
+         "from": 6.3,
+         "left": 4.3,
+         "speed": 6.2,
+         "landed": null,
+         "putt": true,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:35:25"
+        },
+        {
+         "s": 7,
+         "club": "PT",
+         "total": 2.6,
+         "from": 4.3,
+         "left": 1.7,
+         "speed": 4.1,
+         "landed": null,
+         "putt": true,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:35:46"
+        },
+        {
+         "s": 8,
+         "club": "PT",
+         "total": 1.7,
+         "from": 1.7,
+         "left": 1.7,
+         "speed": 3.2,
+         "landed": null,
+         "putt": true,
+         "holed": true,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:37:31"
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "par": 5,
+       "strokes": 8,
+       "to_par": 3,
+       "putts": 2,
+       "mulligans": 0,
+       "gimme": true,
+       "gimme_ft": 2.1,
+       "holed_out": true,
+       "shots": [
+        {
+         "s": 1,
+         "club": "DR",
+         "total": 185.7,
+         "from": null,
+         "left": 248.1,
+         "speed": 132.9,
+         "landed": "semirough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:40:27"
+        },
+        {
+         "s": 2,
+         "club": "W3",
+         "total": 137.5,
+         "from": 248.1,
+         "left": 113.4,
+         "speed": 108.1,
+         "landed": "deeprough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:42:28"
+        },
+        {
+         "s": 3,
+         "club": "GW",
+         "total": 20.0,
+         "from": 113.4,
+         "left": 94.9,
+         "speed": 53.9,
+         "landed": "rough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:44:52"
+        },
+        {
+         "s": 4,
+         "club": "SW",
+         "total": 40.9,
+         "from": 94.9,
+         "left": 60.6,
+         "speed": 51.5,
+         "landed": "rough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:45:26"
+        },
+        {
+         "s": 5,
+         "club": "LW",
+         "total": 41.7,
+         "from": 60.6,
+         "left": 19.1,
+         "speed": 49.9,
+         "landed": "semirough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:46:34"
+        },
+        {
+         "s": 6,
+         "club": "LW",
+         "total": 26.8,
+         "from": 19.1,
+         "left": 8.0,
+         "speed": 34.9,
+         "landed": "green",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:47:36"
+        },
+        {
+         "s": 7,
+         "club": "PT",
+         "total": 8.4,
+         "from": 8.0,
+         "left": 0.7,
+         "speed": 6.0,
+         "landed": null,
+         "putt": true,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:50:44"
+        },
+        {
+         "s": 8,
+         "club": "PT",
+         "total": 0.7,
+         "from": 0.7,
+         "left": 0.7,
+         "speed": 6.0,
+         "landed": null,
+         "putt": true,
+         "holed": true,
+         "gimme": true,
+         "mulligan": false,
+         "copy": true,
+         "phantom": false,
+         "seen": "2026-10-24T21:50:44"
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "par": 4,
+       "strokes": 3,
+       "to_par": -1,
+       "putts": 1,
+       "mulligans": 0,
+       "gimme": false,
+       "gimme_ft": null,
+       "holed_out": true,
+       "shots": [
+        {
+         "s": 1,
+         "club": "DR",
+         "total": 250.0,
+         "from": null,
+         "left": 76.5,
+         "speed": 140.7,
+         "landed": "fairway",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:02:50"
+        },
+        {
+         "s": 2,
+         "club": "LW",
+         "total": 84.2,
+         "from": 76.5,
+         "left": 14.0,
+         "speed": 71.6,
+         "landed": "green",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:05:00"
+        },
+        {
+         "s": 3,
+         "club": "PT",
+         "total": 14.0,
+         "from": 14.0,
+         "left": 14.0,
+         "speed": 10.3,
+         "landed": null,
+         "putt": true,
+         "holed": true,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:06:20"
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "par": 4,
+       "strokes": 6,
+       "to_par": 2,
+       "putts": 0,
+       "mulligans": 0,
+       "gimme": true,
+       "gimme_ft": 3.3,
+       "holed_out": true,
+       "shots": [
+        {
+         "s": 1,
+         "club": "DR",
+         "total": 175.9,
+         "from": null,
+         "left": 124.5,
+         "speed": 124.2,
+         "landed": "rough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:10:57"
+        },
+        {
+         "s": 2,
+         "club": "PW",
+         "total": 175.9,
+         "from": 124.5,
+         "left": 124.5,
+         "speed": 100.0,
+         "landed": "deeprough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": true,
+         "seen": "2026-10-24T22:13:48"
+        },
+        {
+         "s": 3,
+         "club": "PW",
+         "total": 89.8,
+         "from": 124.5,
+         "left": 35.7,
+         "speed": 83.0,
+         "landed": "deeprough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:14:42"
+        },
+        {
+         "s": 5,
+         "club": "LW",
+         "total": 36.4,
+         "from": null,
+         "left": 1.1,
+         "speed": 50.8,
+         "landed": "green",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:17:44"
+        },
+        {
+         "s": 6,
+         "club": "LW",
+         "total": 1.1,
+         "from": 1.1,
+         "left": 1.1,
+         "speed": 50.8,
+         "landed": "green",
+         "putt": false,
+         "holed": true,
+         "gimme": true,
+         "mulligan": false,
+         "copy": true,
+         "phantom": false,
+         "seen": "2026-10-24T22:17:44"
+        }
+       ],
+       "missing_strokes": [
+        4
+       ]
+      },
+      {
+       "n": 5,
+       "par": 3,
+       "strokes": 4,
+       "to_par": 1,
+       "putts": 0,
+       "mulligans": 0,
+       "gimme": true,
+       "gimme_ft": 0.9,
+       "holed_out": true,
+       "shots": [
+        {
+         "s": 1,
+         "club": "PW",
+         "total": 112.9,
+         "from": null,
+         "left": 14.2,
+         "speed": 86.6,
+         "landed": "sand",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:23:00"
+        },
+        {
+         "s": 2,
+         "club": "LW",
+         "total": 9.4,
+         "from": 14.2,
+         "left": 8.6,
+         "speed": 41.4,
+         "landed": "rough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:24:56"
+        },
+        {
+         "s": 3,
+         "club": "LW",
+         "total": 8.4,
+         "from": 8.6,
+         "left": 0.3,
+         "speed": 16.1,
+         "landed": "green",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:25:24"
+        },
+        {
+         "s": 4,
+         "club": "LW",
+         "total": 0.3,
+         "from": 0.3,
+         "left": 0.3,
+         "speed": 16.1,
+         "landed": "green",
+         "putt": false,
+         "holed": true,
+         "gimme": true,
+         "mulligan": false,
+         "copy": true,
+         "phantom": false,
+         "seen": "2026-10-24T22:25:24"
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "par": 5,
+       "strokes": 7,
+       "to_par": 2,
+       "putts": 2,
+       "mulligans": 0,
+       "gimme": false,
+       "gimme_ft": null,
+       "holed_out": true,
+       "shots": [
+        {
+         "s": 1,
+         "club": "DR",
+         "total": 194.9,
+         "from": null,
+         "left": 267.3,
+         "speed": 124.2,
+         "landed": "fairway",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:31:03"
+        },
+        {
+         "s": 2,
+         "club": "W3",
+         "total": 136.1,
+         "from": 267.3,
+         "left": 135.3,
+         "speed": 101.1,
+         "landed": "rough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:36:02"
+        },
+        {
+         "s": 3,
+         "club": "I9",
+         "total": 106.0,
+         "from": 135.3,
+         "left": 39.5,
+         "speed": 88.4,
+         "landed": "rough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:39:45"
+        },
+        {
+         "s": 5,
+         "club": "LW",
+         "total": 47.7,
+         "from": null,
+         "left": 8.2,
+         "speed": 52.6,
+         "landed": "green",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:41:04"
+        },
+        {
+         "s": 6,
+         "club": "PT",
+         "total": 5.9,
+         "from": 8.2,
+         "left": 2.3,
+         "speed": 4.8,
+         "landed": null,
+         "putt": true,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:44:48"
+        },
+        {
+         "s": 7,
+         "club": "PT",
+         "total": 2.3,
+         "from": 2.3,
+         "left": 2.3,
+         "speed": 3.0,
+         "landed": null,
+         "putt": true,
+         "holed": true,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:45:12"
+        }
+       ],
+       "missing_strokes": [
+        4
+       ]
+      },
+      {
+       "n": 7,
+       "par": 3,
+       "strokes": 4,
+       "to_par": 1,
+       "putts": 0,
+       "mulligans": 0,
+       "gimme": true,
+       "gimme_ft": 2.4,
+       "holed_out": true,
+       "shots": [
+        {
+         "s": 1,
+         "club": "SW",
+         "total": 86.6,
+         "from": null,
+         "left": 14.0,
+         "speed": 69.8,
+         "landed": "rough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:47:53"
+        },
+        {
+         "s": 2,
+         "club": "LW",
+         "total": 38.0,
+         "from": 14.0,
+         "left": 24.3,
+         "speed": 50.1,
+         "landed": "rough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:49:07"
+        },
+        {
+         "s": 3,
+         "club": "LW",
+         "total": 24.9,
+         "from": 24.3,
+         "left": 0.8,
+         "speed": 36.9,
+         "landed": "green",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:49:26"
+        },
+        {
+         "s": 4,
+         "club": "LW",
+         "total": 0.8,
+         "from": 0.8,
+         "left": 0.8,
+         "speed": 36.9,
+         "landed": "green",
+         "putt": false,
+         "holed": true,
+         "gimme": true,
+         "mulligan": false,
+         "copy": true,
+         "phantom": false,
+         "seen": "2026-10-24T22:49:26"
+        }
+       ]
+      },
+      {
+       "n": 8,
+       "par": 4,
+       "strokes": 11,
+       "to_par": 7,
+       "putts": 4,
+       "mulligans": 0,
+       "gimme": true,
+       "gimme_ft": 2.7,
+       "holed_out": true,
+       "shots": [
+        {
+         "s": 1,
+         "club": "DR",
+         "total": 161.8,
+         "from": null,
+         "left": 219.6,
+         "speed": 112.6,
+         "landed": "fairway",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:56:01"
+        },
+        {
+         "s": 1,
+         "club": "H3",
+         "total": 161.8,
+         "from": null,
+         "left": 219.6,
+         "speed": 123.1,
+         "landed": "concrete",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": true,
+         "seen": "2026-10-24T22:57:14"
+        },
+        {
+         "s": 2,
+         "club": "H3",
+         "total": 58.1,
+         "from": 219.6,
+         "left": 161.7,
+         "speed": 106.1,
+         "landed": "deeprough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:58:12"
+        },
+        {
+         "s": 4,
+         "club": "I7",
+         "total": 2.2,
+         "from": null,
+         "left": 161.1,
+         "speed": 83.0,
+         "landed": "concrete",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T23:00:19"
+        },
+        {
+         "s": 5,
+         "club": "I7",
+         "total": 2.2,
+         "from": 161.1,
+         "left": 161.1,
+         "speed": 83.0,
+         "landed": "concrete",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": true,
+         "seen": "2026-10-24T23:00:20"
+        },
+        {
+         "s": 6,
+         "club": "I7",
+         "total": 133.2,
+         "from": 161.1,
+         "left": 46.9,
+         "speed": 102.9,
+         "landed": "sand",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T23:01:20"
+        },
+        {
+         "s": 7,
+         "club": "LW",
+         "total": 37.7,
+         "from": 46.9,
+         "left": 11.7,
+         "speed": 48.5,
+         "landed": "green",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T23:03:01"
+        },
+        {
+         "s": 8,
+         "club": "PT",
+         "total": 15.0,
+         "from": 11.7,
+         "left": 3.4,
+         "speed": 12.3,
+         "landed": null,
+         "putt": true,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T23:05:39"
+        },
+        {
+         "s": 9,
+         "club": "PT",
+         "total": 6.8,
+         "from": 3.4,
+         "left": 3.4,
+         "speed": 5.2,
+         "landed": null,
+         "putt": true,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T23:06:50"
+        },
+        {
+         "s": 10,
+         "club": "PT",
+         "total": 2.6,
+         "from": 3.4,
+         "left": 0.9,
+         "speed": 3.8,
+         "landed": null,
+         "putt": true,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T23:07:13"
+        },
+        {
+         "s": 11,
+         "club": "PT",
+         "total": 0.9,
+         "from": 0.9,
+         "left": 0.9,
+         "speed": 3.8,
+         "landed": null,
+         "putt": true,
+         "holed": true,
+         "gimme": true,
+         "mulligan": false,
+         "copy": true,
+         "phantom": false,
+         "seen": "2026-10-24T23:07:13"
+        }
+       ],
+       "missing_strokes": [
+        3
+       ]
+      },
+      {
+       "n": 9,
+       "par": 4,
+       "strokes": 5,
+       "to_par": 1,
+       "putts": 2,
+       "mulligans": 0,
+       "gimme": true,
+       "gimme_ft": 3.9,
+       "holed_out": true,
+       "shots": [
+        {
+         "s": 1,
+         "club": "DR",
+         "total": 195.9,
+         "from": null,
+         "left": 261.8,
+         "speed": 140.5,
+         "landed": "rough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T23:11:33"
+        },
+        {
+         "s": 2,
+         "club": "W3",
+         "total": 225.1,
+         "from": 261.8,
+         "left": 53.5,
+         "speed": 123.1,
+         "landed": "concrete",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T23:13:45"
+        },
+        {
+         "s": 3,
+         "club": "LW",
+         "total": 66.5,
+         "from": 53.5,
+         "left": 14.3,
+         "speed": 61.1,
+         "landed": "green",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T23:16:35"
+        },
+        {
+         "s": 4,
+         "club": "PT",
+         "total": 13.3,
+         "from": 14.3,
+         "left": 1.3,
+         "speed": 10.3,
+         "landed": null,
+         "putt": true,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T23:18:00"
+        },
+        {
+         "s": 5,
+         "club": "PT",
+         "total": 1.3,
+         "from": 1.3,
+         "left": 1.3,
+         "speed": 10.3,
+         "landed": null,
+         "putt": true,
+         "holed": true,
+         "gimme": true,
+         "mulligan": false,
+         "copy": true,
+         "phantom": false,
+         "seen": "2026-10-24T23:18:00"
+        }
+       ]
+      }
+     ],
+     "total": 56,
+     "par": 36,
+     "to_par": 20,
+     "putts": 14,
+     "mulligans": 0,
+     "gimmes": 6,
+     "holes_played": 9,
+     "holes_out": 9,
+     "complete": true
+    },
+    {
+     "name": "Manu Singh",
+     "holes": [
+      {
+       "n": 1,
+       "par": 4,
+       "strokes": 4,
+       "to_par": 0,
+       "putts": 2,
+       "mulligans": 0,
+       "gimme": false,
+       "gimme_ft": null,
+       "holed_out": true,
+       "shots": [
+        {
+         "s": 1,
+         "club": "DR",
+         "total": 196.0,
+         "from": null,
+         "left": 133.6,
+         "speed": 123.7,
+         "landed": "fairway",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:26:11"
+        },
+        {
+         "s": 2,
+         "club": "I9",
+         "total": 123.2,
+         "from": 133.6,
+         "left": 10.9,
+         "speed": 95.5,
+         "landed": "green",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:29:37"
+        },
+        {
+         "s": 3,
+         "club": "PT",
+         "total": 8.8,
+         "from": 10.9,
+         "left": 2.1,
+         "speed": 8.7,
+         "landed": null,
+         "putt": true,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:34:37"
+        },
+        {
+         "s": 4,
+         "club": "PT",
+         "total": 2.1,
+         "from": 2.1,
+         "left": 2.1,
+         "speed": 3.6,
+         "landed": null,
+         "putt": true,
+         "holed": true,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:36:19"
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "par": 5,
+       "strokes": 7,
+       "to_par": 2,
+       "putts": 2,
+       "mulligans": 0,
+       "gimme": true,
+       "gimme_ft": 4.2,
+       "holed_out": true,
+       "shots": [
+        {
+         "s": 1,
+         "club": "DR",
+         "total": 238.2,
+         "from": null,
+         "left": 192.6,
+         "speed": 138.3,
+         "landed": "fairway",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:38:16"
+        },
+        {
+         "s": 2,
+         "club": "I4",
+         "total": 185.5,
+         "from": 192.6,
+         "left": 37.9,
+         "speed": 125.3,
+         "landed": "rough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:43:05"
+        },
+        {
+         "s": 3,
+         "club": "LW",
+         "total": 21.1,
+         "from": 37.9,
+         "left": 17.0,
+         "speed": 37.4,
+         "landed": "sand",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:47:02"
+        },
+        {
+         "s": 4,
+         "club": "LW",
+         "total": 29.9,
+         "from": 17.0,
+         "left": 12.9,
+         "speed": 44.3,
+         "landed": "fairway",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:47:56"
+        },
+        {
+         "s": 5,
+         "club": "LW",
+         "total": 18.1,
+         "from": 12.9,
+         "left": 5.2,
+         "speed": 17.0,
+         "landed": "fairway",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:49:04"
+        },
+        {
+         "s": 6,
+         "club": "PT",
+         "total": 6.6,
+         "from": 5.2,
+         "left": 1.4,
+         "speed": 5.9,
+         "landed": null,
+         "putt": true,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:51:22"
+        },
+        {
+         "s": 7,
+         "club": "PT",
+         "total": 1.4,
+         "from": 1.4,
+         "left": 1.4,
+         "speed": 5.9,
+         "landed": null,
+         "putt": true,
+         "holed": true,
+         "gimme": true,
+         "mulligan": false,
+         "copy": true,
+         "phantom": false,
+         "seen": "2026-10-24T21:51:22"
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "par": 4,
+       "strokes": 4,
+       "to_par": 0,
+       "putts": 2,
+       "mulligans": 0,
+       "gimme": true,
+       "gimme_ft": 0.9,
+       "holed_out": true,
+       "shots": [
+        {
+         "s": 1,
+         "club": "DR",
+         "total": 241.5,
+         "from": null,
+         "left": 85.0,
+         "speed": 139.4,
+         "landed": "rough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:00:16"
+        },
+        {
+         "s": 2,
+         "club": "LW",
+         "total": 92.8,
+         "from": 85.0,
+         "left": 7.8,
+         "speed": 78.3,
+         "landed": "green",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:04:06"
+        },
+        {
+         "s": 3,
+         "club": "PT",
+         "total": 7.9,
+         "from": 7.8,
+         "left": 0.3,
+         "speed": 6.6,
+         "landed": null,
+         "putt": true,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:08:38"
+        },
+        {
+         "s": 4,
+         "club": "PT",
+         "total": 0.3,
+         "from": 0.3,
+         "left": 0.3,
+         "speed": 6.6,
+         "landed": null,
+         "putt": true,
+         "holed": true,
+         "gimme": true,
+         "mulligan": false,
+         "copy": true,
+         "phantom": false,
+         "seen": "2026-10-24T22:08:38"
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "par": 4,
+       "strokes": 5,
+       "to_par": 1,
+       "putts": 1,
+       "mulligans": 0,
+       "gimme": true,
+       "gimme_ft": 4.8,
+       "holed_out": true,
+       "shots": [
+        {
+         "s": 0,
+         "club": "DR",
+         "total": 98.1,
+         "from": null,
+         "left": 297.3,
+         "speed": 124.2,
+         "landed": "rough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": true,
+         "seen": "2026-10-24T22:11:19"
+        },
+        {
+         "s": 1,
+         "club": "DR",
+         "total": 231.6,
+         "from": null,
+         "left": 66.9,
+         "speed": 140.3,
+         "landed": "fairway",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:11:46"
+        },
+        {
+         "s": 1,
+         "club": "LW",
+         "total": 231.6,
+         "from": null,
+         "left": 66.9,
+         "speed": 77.9,
+         "landed": "deeprough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": true,
+         "seen": "2026-10-24T22:15:40"
+        },
+        {
+         "s": 2,
+         "club": "LW",
+         "total": 42.8,
+         "from": 66.9,
+         "left": 24.3,
+         "speed": 67.3,
+         "landed": "sand",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:16:07"
+        },
+        {
+         "s": 3,
+         "club": "LW",
+         "total": 32.8,
+         "from": 24.3,
+         "left": 8.6,
+         "speed": 45.9,
+         "landed": "green",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:18:05"
+        },
+        {
+         "s": 4,
+         "club": "PT",
+         "total": 10.2,
+         "from": 8.6,
+         "left": 1.6,
+         "speed": 5.6,
+         "landed": null,
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:20:05"
+        },
+        {
+         "s": 5,
+         "club": "PT",
+         "total": 1.6,
+         "from": 1.6,
+         "left": 1.6,
+         "speed": 5.6,
+         "landed": null,
+         "putt": true,
+         "holed": true,
+         "gimme": true,
+         "mulligan": false,
+         "copy": true,
+         "phantom": false,
+         "seen": "2026-10-24T22:20:05"
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "par": 3,
+       "strokes": 3,
+       "to_par": 0,
+       "putts": 1,
+       "mulligans": 0,
+       "gimme": true,
+       "gimme_ft": 4.2,
+       "holed_out": true,
+       "shots": [
+        {
+         "s": 1,
+         "club": "PW",
+         "total": 115.2,
+         "from": null,
+         "left": 6.5,
+         "speed": 88.8,
+         "landed": "fairway",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:21:41"
+        },
+        {
+         "s": 2,
+         "club": "PT",
+         "total": 7.8,
+         "from": 6.5,
+         "left": 1.4,
+         "speed": 7.6,
+         "landed": null,
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:26:17"
+        },
+        {
+         "s": 3,
+         "club": "PT",
+         "total": 1.4,
+         "from": 1.4,
+         "left": 1.4,
+         "speed": 7.6,
+         "landed": null,
+         "putt": true,
+         "holed": true,
+         "gimme": true,
+         "mulligan": false,
+         "copy": true,
+         "phantom": false,
+         "seen": "2026-10-24T22:26:17"
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "par": 5,
+       "strokes": 7,
+       "to_par": 2,
+       "putts": 1,
+       "mulligans": 0,
+       "gimme": false,
+       "gimme_ft": null,
+       "holed_out": true,
+       "shots": [
+        {
+         "s": 1,
+         "club": "DR",
+         "total": 183.6,
+         "from": null,
+         "left": 290.5,
+         "speed": 131.8,
+         "landed": "deeprough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:29:50"
+        },
+        {
+         "s": 2,
+         "club": "W3",
+         "total": 103.8,
+         "from": 290.5,
+         "left": 187.8,
+         "speed": 131.3,
+         "landed": "rough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:34:14"
+        },
+        {
+         "s": 3,
+         "club": "I5",
+         "total": 51.1,
+         "from": 187.8,
+         "left": 136.8,
+         "speed": 89.9,
+         "landed": "rough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:37:41"
+        },
+        {
+         "s": 4,
+         "club": "I9",
+         "total": 51.1,
+         "from": 136.8,
+         "left": 136.8,
+         "speed": 89.9,
+         "landed": "rough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": true,
+         "seen": "2026-10-24T22:37:49"
+        },
+        {
+         "s": 5,
+         "club": "I9",
+         "total": 121.6,
+         "from": 136.8,
+         "left": 15.8,
+         "speed": 101.1,
+         "landed": "fairway",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:38:26"
+        },
+        {
+         "s": 6,
+         "club": "LW",
+         "total": 23.9,
+         "from": 15.8,
+         "left": 8.2,
+         "speed": 26.0,
+         "landed": "green",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:42:32"
+        },
+        {
+         "s": 7,
+         "club": "PT",
+         "total": 8.2,
+         "from": 8.2,
+         "left": 8.2,
+         "speed": 6.7,
+         "landed": null,
+         "putt": true,
+         "holed": true,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:43:16"
+        }
+       ]
+      },
+      {
+       "n": 7,
+       "par": 3,
+       "strokes": 3,
+       "to_par": 0,
+       "putts": 2,
+       "mulligans": 0,
+       "gimme": true,
+       "gimme_ft": 2.1,
+       "holed_out": true,
+       "shots": [
+        {
+         "s": 1,
+         "club": "SW",
+         "total": 91.6,
+         "from": null,
+         "left": 7.9,
+         "speed": 68.9,
+         "landed": "green",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:46:38"
+        },
+        {
+         "s": 2,
+         "club": "PT",
+         "total": 8.5,
+         "from": 7.9,
+         "left": 0.7,
+         "speed": 7.2,
+         "landed": null,
+         "putt": true,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:50:09"
+        },
+        {
+         "s": 3,
+         "club": "PT",
+         "total": 0.7,
+         "from": 0.7,
+         "left": 0.7,
+         "speed": 7.2,
+         "landed": null,
+         "putt": true,
+         "holed": true,
+         "gimme": true,
+         "mulligan": false,
+         "copy": true,
+         "phantom": false,
+         "seen": "2026-10-24T22:50:09"
+        }
+       ]
+      },
+      {
+       "n": 8,
+       "par": 4,
+       "strokes": 4,
+       "to_par": 0,
+       "putts": 0,
+       "mulligans": 0,
+       "gimme": true,
+       "gimme_ft": 3.9,
+       "holed_out": true,
+       "shots": [
+        {
+         "s": 1,
+         "club": "DR",
+         "total": 197.4,
+         "from": null,
+         "left": 176.7,
+         "speed": 123.3,
+         "landed": "fairway",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:53:08"
+        },
+        {
+         "s": 1,
+         "club": "I6",
+         "total": 197.4,
+         "from": null,
+         "left": 176.7,
+         "speed": 106.1,
+         "landed": "deeprough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": true,
+         "seen": "2026-10-24T22:58:16"
+        },
+        {
+         "s": 2,
+         "club": "I6",
+         "total": 158.9,
+         "from": 176.7,
+         "left": 19.8,
+         "speed": 104.5,
+         "landed": "fairway",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:59:03"
+        },
+        {
+         "s": 3,
+         "club": "LW",
+         "total": 19.3,
+         "from": 19.8,
+         "left": 1.3,
+         "speed": 29.3,
+         "landed": "green",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T23:03:32"
+        },
+        {
+         "s": 4,
+         "club": "LW",
+         "total": 1.3,
+         "from": 1.3,
+         "left": 1.3,
+         "speed": 29.3,
+         "landed": "green",
+         "putt": false,
+         "holed": true,
+         "gimme": true,
+         "mulligan": false,
+         "copy": true,
+         "phantom": false,
+         "seen": "2026-10-24T23:03:32"
+        }
+       ]
+      },
+      {
+       "n": 9,
+       "par": 4,
+       "strokes": 7,
+       "to_par": 3,
+       "putts": 2,
+       "mulligans": 0,
+       "gimme": true,
+       "gimme_ft": 3.0,
+       "holed_out": true,
+       "shots": [
+        {
+         "s": 1,
+         "club": "DR",
+         "total": 229.9,
+         "from": null,
+         "left": 201.0,
+         "speed": 133.1,
+         "landed": "fairway",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T23:08:47"
+        },
+        {
+         "s": 2,
+         "club": "H3",
+         "total": 138.6,
+         "from": 201.0,
+         "left": 66.2,
+         "speed": 121.3,
+         "landed": "concrete",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T23:14:26"
+        },
+        {
+         "s": 4,
+         "club": "LW",
+         "total": 54.2,
+         "from": null,
+         "left": 12.1,
+         "speed": 56.4,
+         "landed": "semirough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T23:15:49"
+        },
+        {
+         "s": 5,
+         "club": "LW",
+         "total": 15.3,
+         "from": 12.1,
+         "left": 3.4,
+         "speed": 21.0,
+         "landed": "green",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T23:18:28"
+        },
+        {
+         "s": 6,
+         "club": "PT",
+         "total": 4.4,
+         "from": 3.4,
+         "left": 1.0,
+         "speed": 4.3,
+         "landed": null,
+         "putt": true,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T23:20:17"
+        },
+        {
+         "s": 7,
+         "club": "PT",
+         "total": 1.0,
+         "from": 1.0,
+         "left": 1.0,
+         "speed": 4.3,
+         "landed": null,
+         "putt": true,
+         "holed": true,
+         "gimme": true,
+         "mulligan": false,
+         "copy": true,
+         "phantom": false,
+         "seen": "2026-10-24T23:20:17"
+        }
+       ],
+       "missing_strokes": [
+        3
+       ]
+      }
+     ],
+     "total": 44,
+     "par": 36,
+     "to_par": 8,
+     "putts": 13,
+     "mulligans": 0,
+     "gimmes": 7,
+     "holes_played": 9,
+     "holes_out": 9,
+     "complete": true
+    },
+    {
+     "name": "Shiv Whorra",
+     "holes": [
+      {
+       "n": 1,
+       "par": 4,
+       "strokes": 5,
+       "to_par": 1,
+       "putts": 0,
+       "mulligans": 1,
+       "gimme": true,
+       "gimme_ft": 2.1,
+       "holed_out": true,
+       "shots": [
+        {
+         "s": 1,
+         "club": "W5",
+         "total": 64.2,
+         "from": null,
+         "left": 262.1,
+         "speed": 114.3,
+         "landed": "wood",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:27:13"
+        },
+        {
+         "s": 2,
+         "club": "W5",
+         "total": 131.1,
+         "from": 262.1,
+         "left": 131.7,
+         "speed": 104.0,
+         "landed": "rough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:27:40"
+        },
+        {
+         "s": 3,
+         "club": "I8",
+         "total": 101.6,
+         "from": 131.7,
+         "left": 34.8,
+         "speed": 84.8,
+         "landed": "rough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": true,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:30:21"
+        },
+        {
+         "s": 3,
+         "club": "I8",
+         "total": 108.0,
+         "from": 131.7,
+         "left": 28.8,
+         "speed": 89.1,
+         "landed": "rough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:31:23"
+        },
+        {
+         "s": 4,
+         "club": "LW",
+         "total": 29.4,
+         "from": 28.8,
+         "left": 0.7,
+         "speed": 38.3,
+         "landed": "semirough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:32:25"
+        },
+        {
+         "s": 5,
+         "club": "LW",
+         "total": 0.7,
+         "from": 0.7,
+         "left": 0.7,
+         "speed": 38.3,
+         "landed": "semirough",
+         "putt": false,
+         "holed": true,
+         "gimme": true,
+         "mulligan": false,
+         "copy": true,
+         "phantom": false,
+         "seen": "2026-10-24T21:32:25"
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "par": 5,
+       "strokes": 6,
+       "to_par": 1,
+       "putts": 0,
+       "mulligans": 0,
+       "gimme": false,
+       "gimme_ft": null,
+       "holed_out": true,
+       "shots": [
+        {
+         "s": 1,
+         "club": "DR",
+         "total": 162.0,
+         "from": null,
+         "left": 269.0,
+         "speed": 108.1,
+         "landed": "fairway",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:39:14"
+        },
+        {
+         "s": 2,
+         "club": "W5",
+         "total": 133.5,
+         "from": 269.0,
+         "left": 135.9,
+         "speed": 93.3,
+         "landed": "fairway",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:41:18"
+        },
+        {
+         "s": 3,
+         "club": "I7",
+         "total": 67.4,
+         "from": 135.9,
+         "left": 70.6,
+         "speed": 69.4,
+         "landed": "sand",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:43:42"
+        },
+        {
+         "s": 4,
+         "club": "LW",
+         "total": 66.1,
+         "from": 70.6,
+         "left": 15.6,
+         "speed": 66.7,
+         "landed": "rough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:46:04"
+        },
+        {
+         "s": 5,
+         "club": "LW",
+         "total": 24.3,
+         "from": 15.6,
+         "left": 8.7,
+         "speed": 34.2,
+         "landed": "rough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:48:38"
+        },
+        {
+         "s": 6,
+         "club": "PT",
+         "total": 8.7,
+         "from": 8.7,
+         "left": 8.7,
+         "speed": 5.7,
+         "landed": null,
+         "putt": false,
+         "holed": true,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:49:51"
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "par": 4,
+       "strokes": 5,
+       "to_par": 1,
+       "putts": 2,
+       "mulligans": 0,
+       "gimme": true,
+       "gimme_ft": 4.2,
+       "holed_out": true,
+       "shots": [
+        {
+         "s": 1,
+         "club": "DR",
+         "total": 193.8,
+         "from": null,
+         "left": 171.3,
+         "speed": 115.0,
+         "landed": "fairway",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T21:58:14"
+        },
+        {
+         "s": 2,
+         "club": "H4",
+         "total": 181.8,
+         "from": 171.3,
+         "left": 12.5,
+         "speed": 116.3,
+         "landed": "fairway",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:03:39"
+        },
+        {
+         "s": 3,
+         "club": "LW",
+         "total": 6.1,
+         "from": 12.5,
+         "left": 6.5,
+         "speed": 14.5,
+         "landed": "semirough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:07:35"
+        },
+        {
+         "s": 4,
+         "club": "PT",
+         "total": 7.9,
+         "from": 6.5,
+         "left": 1.4,
+         "speed": 6.2,
+         "landed": null,
+         "putt": true,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:09:32"
+        },
+        {
+         "s": 5,
+         "club": "PT",
+         "total": 1.4,
+         "from": 1.4,
+         "left": 1.4,
+         "speed": 6.2,
+         "landed": null,
+         "putt": true,
+         "holed": true,
+         "gimme": true,
+         "mulligan": false,
+         "copy": true,
+         "phantom": false,
+         "seen": "2026-10-24T22:09:32"
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "par": 4,
+       "strokes": 10,
+       "to_par": 6,
+       "putts": 2,
+       "mulligans": 0,
+       "gimme": true,
+       "gimme_ft": 2.7,
+       "holed_out": true,
+       "shots": [
+        {
+         "s": 1,
+         "club": "DR",
+         "total": 153.7,
+         "from": null,
+         "left": 147.0,
+         "speed": 102.7,
+         "landed": "rough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:12:34"
+        },
+        {
+         "s": 2,
+         "club": "I6",
+         "total": 30.4,
+         "from": 147.0,
+         "left": 116.8,
+         "speed": 100.0,
+         "landed": "deeprough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:13:43"
+        },
+        {
+         "s": 3,
+         "club": "I9",
+         "total": 30.4,
+         "from": 116.8,
+         "left": 116.8,
+         "speed": 83.0,
+         "landed": "deeprough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": true,
+         "seen": "2026-10-24T22:14:47"
+        },
+        {
+         "s": 4,
+         "club": "I9",
+         "total": 78.9,
+         "from": 116.8,
+         "left": 39.1,
+         "speed": 77.9,
+         "landed": "deeprough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:15:33"
+        },
+        {
+         "s": 6,
+         "club": "LW",
+         "total": 24.0,
+         "from": null,
+         "left": 15.2,
+         "speed": 47.7,
+         "landed": "sand",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:16:54"
+        },
+        {
+         "s": 7,
+         "club": "LW",
+         "total": 24.4,
+         "from": 15.2,
+         "left": 9.3,
+         "speed": 41.8,
+         "landed": "green",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:18:38"
+        },
+        {
+         "s": 8,
+         "club": "PT",
+         "total": 16.9,
+         "from": 9.3,
+         "left": 7.9,
+         "speed": 8.1,
+         "landed": null,
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:19:18"
+        },
+        {
+         "s": 9,
+         "club": "PT",
+         "total": 8.8,
+         "from": 7.9,
+         "left": 0.9,
+         "speed": 8.3,
+         "landed": null,
+         "putt": true,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:20:59"
+        },
+        {
+         "s": 10,
+         "club": "PT",
+         "total": 0.9,
+         "from": 0.9,
+         "left": 0.9,
+         "speed": 8.3,
+         "landed": null,
+         "putt": true,
+         "holed": true,
+         "gimme": true,
+         "mulligan": false,
+         "copy": true,
+         "phantom": false,
+         "seen": "2026-10-24T22:20:59"
+        }
+       ],
+       "missing_strokes": [
+        5
+       ]
+      },
+      {
+       "n": 5,
+       "par": 3,
+       "strokes": 4,
+       "to_par": 1,
+       "putts": 1,
+       "mulligans": 0,
+       "gimme": true,
+       "gimme_ft": 7.2,
+       "holed_out": true,
+       "shots": [
+        {
+         "s": 1,
+         "club": "I9",
+         "total": 101.5,
+         "from": null,
+         "left": 23.2,
+         "speed": 78.1,
+         "landed": "rough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:23:37"
+        },
+        {
+         "s": 2,
+         "club": "LW",
+         "total": 28.9,
+         "from": 23.2,
+         "left": 5.7,
+         "speed": 37.6,
+         "landed": "green",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:24:22"
+        },
+        {
+         "s": 3,
+         "club": "PT",
+         "total": 8.0,
+         "from": 5.7,
+         "left": 2.4,
+         "speed": 5.6,
+         "landed": null,
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:26:57"
+        },
+        {
+         "s": 4,
+         "club": "PT",
+         "total": 2.4,
+         "from": 2.4,
+         "left": 2.4,
+         "speed": 4.2,
+         "landed": null,
+         "putt": true,
+         "holed": true,
+         "gimme": true,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:27:20"
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "par": 5,
+       "strokes": 5,
+       "to_par": 0,
+       "putts": 0,
+       "mulligans": 0,
+       "gimme": true,
+       "gimme_ft": 4.2,
+       "holed_out": true,
+       "shots": [
+        {
+         "s": 1,
+         "club": "DR",
+         "total": 234.8,
+         "from": null,
+         "left": 228.6,
+         "speed": 133.4,
+         "landed": "fairway",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:33:26"
+        },
+        {
+         "s": 2,
+         "club": "W5",
+         "total": 114.9,
+         "from": 228.6,
+         "left": 115.2,
+         "speed": 105.8,
+         "landed": "rough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:37:06"
+        },
+        {
+         "s": 2,
+         "club": "I9",
+         "total": 114.9,
+         "from": 228.6,
+         "left": 115.2,
+         "speed": 88.4,
+         "landed": "rough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": true,
+         "seen": "2026-10-24T22:39:47"
+        },
+        {
+         "s": 3,
+         "club": "I9",
+         "total": 98.7,
+         "from": 115.2,
+         "left": 24.7,
+         "speed": 82.1,
+         "landed": "fairway",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:40:27"
+        },
+        {
+         "s": 4,
+         "club": "LW",
+         "total": 23.5,
+         "from": 24.7,
+         "left": 1.4,
+         "speed": 37.4,
+         "landed": "rough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:41:58"
+        },
+        {
+         "s": 5,
+         "club": "LW",
+         "total": 1.4,
+         "from": 1.4,
+         "left": 1.4,
+         "speed": 37.4,
+         "landed": "rough",
+         "putt": false,
+         "holed": true,
+         "gimme": true,
+         "mulligan": false,
+         "copy": true,
+         "phantom": false,
+         "seen": "2026-10-24T22:41:58"
+        }
+       ]
+      },
+      {
+       "n": 7,
+       "par": 3,
+       "strokes": 4,
+       "to_par": 1,
+       "putts": 1,
+       "mulligans": 0,
+       "gimme": false,
+       "gimme_ft": null,
+       "holed_out": true,
+       "shots": [
+        {
+         "s": 1,
+         "club": "PW",
+         "total": 59.1,
+         "from": null,
+         "left": 40.4,
+         "speed": 50.6,
+         "landed": "deeprough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:46:10"
+        },
+        {
+         "s": 2,
+         "club": "LW",
+         "total": 45.1,
+         "from": 40.4,
+         "left": 5.3,
+         "speed": 49.5,
+         "landed": "green",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:48:37"
+        },
+        {
+         "s": 3,
+         "club": "LW",
+         "total": 9.9,
+         "from": 5.3,
+         "left": 4.7,
+         "speed": 11.4,
+         "landed": "green",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:51:11"
+        },
+        {
+         "s": 4,
+         "club": "PT",
+         "total": 4.7,
+         "from": 4.7,
+         "left": 4.7,
+         "speed": 6.1,
+         "landed": null,
+         "putt": true,
+         "holed": true,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:51:40"
+        }
+       ]
+      },
+      {
+       "n": 8,
+       "par": 4,
+       "strokes": 8,
+       "to_par": 4,
+       "putts": 2,
+       "mulligans": 0,
+       "gimme": true,
+       "gimme_ft": 4.8,
+       "holed_out": true,
+       "shots": [
+        {
+         "s": 1,
+         "club": "DR",
+         "total": 159.6,
+         "from": null,
+         "left": 230.8,
+         "speed": 123.1,
+         "landed": "rough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:54:12"
+        },
+        {
+         "s": 2,
+         "club": "W5",
+         "total": 75.8,
+         "from": 230.8,
+         "left": 157.1,
+         "speed": 123.1,
+         "landed": "concrete",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T22:57:03"
+        },
+        {
+         "s": 4,
+         "club": "I5",
+         "total": 143.8,
+         "from": null,
+         "left": 13.9,
+         "speed": 105.2,
+         "landed": "fairway",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T23:02:08"
+        },
+        {
+         "s": 5,
+         "club": "LW",
+         "total": 21.7,
+         "from": 13.9,
+         "left": 7.9,
+         "speed": 29.8,
+         "landed": "green",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T23:04:11"
+        },
+        {
+         "s": 6,
+         "club": "LW",
+         "total": 10.2,
+         "from": 7.9,
+         "left": 2.8,
+         "speed": 11.0,
+         "landed": "green",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T23:06:13"
+        },
+        {
+         "s": 7,
+         "club": "PT",
+         "total": 4.3,
+         "from": 2.8,
+         "left": 1.6,
+         "speed": 4.9,
+         "landed": null,
+         "putt": true,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T23:07:41"
+        },
+        {
+         "s": 8,
+         "club": "PT",
+         "total": 1.6,
+         "from": 1.6,
+         "left": 1.6,
+         "speed": 4.9,
+         "landed": null,
+         "putt": true,
+         "holed": true,
+         "gimme": true,
+         "mulligan": false,
+         "copy": true,
+         "phantom": false,
+         "seen": "2026-10-24T23:07:41"
+        }
+       ],
+       "missing_strokes": [
+        3
+       ]
+      },
+      {
+       "n": 9,
+       "par": 4,
+       "strokes": 7,
+       "to_par": 3,
+       "putts": 4,
+       "mulligans": 0,
+       "gimme": true,
+       "gimme_ft": 0.9,
+       "holed_out": true,
+       "shots": [
+        {
+         "s": 1,
+         "club": "DR",
+         "total": 129.9,
+         "from": null,
+         "left": 302.9,
+         "speed": 92.0,
+         "landed": "rough",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T23:10:09"
+        },
+        {
+         "s": 2,
+         "club": "W5",
+         "total": 209.7,
+         "from": 302.9,
+         "left": 94.1,
+         "speed": 124.2,
+         "landed": "fairway",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T23:12:26"
+        },
+        {
+         "s": 2,
+         "club": "GW",
+         "total": 209.7,
+         "from": 302.9,
+         "left": 94.1,
+         "speed": 121.3,
+         "landed": "concrete",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": true,
+         "seen": "2026-10-24T23:14:32"
+        },
+        {
+         "s": 3,
+         "club": "GW",
+         "total": 91.6,
+         "from": 94.1,
+         "left": 5.1,
+         "speed": 74.3,
+         "landed": "green",
+         "putt": false,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T23:15:17"
+        },
+        {
+         "s": 4,
+         "club": "PT",
+         "total": 8.2,
+         "from": 5.1,
+         "left": 3.1,
+         "speed": 7.8,
+         "landed": null,
+         "putt": true,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T23:19:44"
+        },
+        {
+         "s": 5,
+         "club": "PT",
+         "total": 5.5,
+         "from": 3.1,
+         "left": 2.5,
+         "speed": 4.4,
+         "landed": null,
+         "putt": true,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T23:20:45"
+        },
+        {
+         "s": 6,
+         "club": "PT",
+         "total": 2.4,
+         "from": 2.5,
+         "left": 0.3,
+         "speed": 3.7,
+         "landed": null,
+         "putt": true,
+         "holed": false,
+         "gimme": false,
+         "mulligan": false,
+         "copy": false,
+         "phantom": false,
+         "seen": "2026-10-24T23:20:58"
+        },
+        {
+         "s": 7,
+         "club": "PT",
+         "total": 0.3,
+         "from": 0.3,
+         "left": 0.3,
+         "speed": 3.7,
+         "landed": null,
+         "putt": true,
+         "holed": true,
+         "gimme": true,
+         "mulligan": false,
+         "copy": true,
+         "phantom": false,
+         "seen": "2026-10-24T23:20:58"
+        }
+       ]
+      }
+     ],
+     "total": 54,
+     "par": 36,
+     "to_par": 18,
+     "putts": 12,
+     "mulligans": 1,
+     "gimmes": 7,
+     "holes_played": 9,
+     "holes_out": 9,
+     "complete": true
+    }
+   ],
+   "notes": [
+    "Sagar Mittal, 24 Oct 21:25, Pebble Beach, hole 4: no entry for stroke(s) 4.",
+    "Sagar Mittal, 24 Oct 21:25, Pebble Beach, hole 6: no entry for stroke(s) 4.",
+    "Sagar Mittal, 24 Oct 21:25, Pebble Beach, hole 8: no entry for stroke(s) 3.",
+    "Manu Singh, 24 Oct 21:25, Pebble Beach, hole 9: no entry for stroke(s) 3.",
+    "Shiv Whorra, 24 Oct 21:25, Pebble Beach, hole 4: no entry for stroke(s) 5.",
+    "Shiv Whorra, 24 Oct 21:25, Pebble Beach, hole 5: gimme given from 7.2 ft, and the gimme entry carries its own swing (4.2 mph) rather than copying the putt before it.",
+    "Shiv Whorra, 24 Oct 21:25, Pebble Beach, hole 8: no entry for stroke(s) 3."
+   ]
+  }
+ ],
+ "players": [
+  {
+   "name": "Adit Whorra",
+   "rounds_played": 0,
+   "holes_played": 0,
+   "strokes": 0,
+   "to_par": 0,
+   "avg_to_par_per_round": null,
+   "to_par_per_hole": null,
+   "avg_by_par": {},
+   "best_round": null,
+   "mulligans": 0,
+   "gimmes": 0,
+   "putting": {
+    "holes": 0,
+    "putts": 0,
+    "putts_per_hole": null,
+    "one_putts": 0,
+    "three_putts": 0
+   },
+   "shots": 47,
+   "clubs": [
+    {
+     "club": "I5",
+     "label": "5 iron",
+     "count": 1,
+     "avg_total": 151.3,
+     "max_total": 151.3,
+     "avg_ball_speed": 104.3,
+     "avg_carry": 0.0,
+     "avg_club_speed": 82.3,
+     "from_rounds": 1,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "I6",
+     "label": "6 iron",
+     "count": 1,
+     "avg_total": 161.4,
+     "max_total": 161.4,
+     "avg_ball_speed": 109.6,
+     "avg_carry": 0.0,
+     "avg_club_speed": 83.9,
+     "from_rounds": 1,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "I8",
+     "label": "8 iron",
+     "count": 1,
+     "avg_total": 143.9,
+     "max_total": 143.9,
+     "avg_ball_speed": 97.8,
+     "avg_carry": null,
+     "avg_club_speed": null,
+     "from_rounds": 1,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "I9",
+     "label": "9 iron",
+     "count": 1,
+     "avg_total": 132.4,
+     "max_total": 132.4,
+     "avg_ball_speed": 100.2,
+     "avg_carry": 0.0,
+     "avg_club_speed": 80.1,
+     "from_rounds": 1,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "SW",
+     "label": "Sand wedge",
+     "count": 3,
+     "avg_total": 97.1,
+     "max_total": 106.2,
+     "avg_ball_speed": 69.9,
+     "avg_carry": 0.0,
+     "avg_club_speed": 69.0,
+     "from_rounds": 3,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "LW",
+     "label": "Lob wedge",
+     "count": 21,
+     "avg_total": 29.1,
+     "max_total": 74.4,
+     "avg_ball_speed": 33.2,
+     "avg_carry": 0.0,
+     "avg_club_speed": 32.7,
+     "from_rounds": 21,
+     "from_practice": 0,
+     "mulligans": 1
+    },
+    {
+     "club": "PT",
+     "label": "Putter",
+     "count": 19,
+     "avg_total": 7.9,
+     "max_total": 23.6,
+     "avg_ball_speed": 7.7,
+     "avg_carry": 0.0,
+     "avg_club_speed": 0.0,
+     "from_rounds": 19,
+     "from_practice": 0,
+     "mulligans": 2
+    }
+   ]
+  },
+  {
+   "name": "Shiv Whorra",
+   "rounds_played": 1,
+   "holes_played": 9,
+   "strokes": 54,
+   "to_par": 18,
+   "avg_to_par_per_round": 18.0,
+   "to_par_per_hole": 2.0,
+   "avg_by_par": {
+    "3": {
+     "holes": 2,
+     "avg": 4.0
+    },
+    "4": {
+     "holes": 5,
+     "avg": 7.0
+    },
+    "5": {
+     "holes": 2,
+     "avg": 5.5
+    }
+   },
+   "best_round": {
+    "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865",
+    "date": "2026-10-24",
+    "course": "Pebble Beach",
+    "total": 54,
+    "par": 36,
+    "to_par": 18,
+    "holes": 9
+   },
+   "mulligans": 1,
+   "gimmes": 7,
+   "putting": {
+    "holes": 9,
+    "putts": 12,
+    "putts_per_hole": 1.33,
+    "one_putts": 2,
+    "three_putts": 1
+   },
+   "shots": 93,
+   "clubs": [
+    {
+     "club": "DR",
+     "label": "Driver",
+     "count": 10,
+     "avg_total": 155.3,
+     "max_total": 234.8,
+     "avg_ball_speed": 113.6,
+     "avg_carry": 0.0,
+     "avg_club_speed": 85.2,
+     "from_rounds": 10,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "W5",
+     "label": "5 wood",
+     "count": 14,
+     "avg_total": 135.2,
+     "max_total": 209.7,
+     "avg_ball_speed": 111.0,
+     "avg_carry": 0.0,
+     "avg_club_speed": 81.5,
+     "from_rounds": 14,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "H4",
+     "label": "4 hybrid",
+     "count": 2,
+     "avg_total": 176.7,
+     "max_total": 181.8,
+     "avg_ball_speed": 115.6,
+     "avg_carry": 0.0,
+     "avg_club_speed": 83.7,
+     "from_rounds": 2,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "I5",
+     "label": "5 iron",
+     "count": 2,
+     "avg_total": 137.8,
+     "max_total": 143.8,
+     "avg_ball_speed": 105.9,
+     "avg_carry": 0.0,
+     "avg_club_speed": 78.1,
+     "from_rounds": 2,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "I6",
+     "label": "6 iron",
+     "count": 3,
+     "avg_total": 99.2,
+     "max_total": 136.2,
+     "avg_ball_speed": 96.1,
+     "avg_carry": 0.0,
+     "avg_club_speed": 79.4,
+     "from_rounds": 3,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "I7",
+     "label": "7 iron",
+     "count": 2,
+     "avg_total": 112.2,
+     "max_total": 157.1,
+     "avg_ball_speed": 81.9,
+     "avg_carry": 0.0,
+     "avg_club_speed": 79.4,
+     "from_rounds": 2,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "I8",
+     "label": "8 iron",
+     "count": 3,
+     "avg_total": 70.6,
+     "max_total": 108.0,
+     "avg_ball_speed": 62.9,
+     "avg_carry": 0.0,
+     "avg_club_speed": 75.8,
+     "from_rounds": 3,
+     "from_practice": 0,
+     "mulligans": 1
+    },
+    {
+     "club": "I9",
+     "label": "9 iron",
+     "count": 3,
+     "avg_total": 93.0,
+     "max_total": 101.5,
+     "avg_ball_speed": 79.4,
+     "avg_carry": 0.0,
+     "avg_club_speed": 71.9,
+     "from_rounds": 3,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "PW",
+     "label": "Pitching wedge",
+     "count": 2,
+     "avg_total": 85.5,
+     "max_total": 112.0,
+     "avg_ball_speed": 66.7,
+     "avg_carry": 0.0,
+     "avg_club_speed": 62.8,
+     "from_rounds": 2,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "GW",
+     "label": "Gap wedge",
+     "count": 1,
+     "avg_total": 91.6,
+     "max_total": 91.6,
+     "avg_ball_speed": 74.3,
+     "avg_carry": 0.0,
+     "avg_club_speed": 65.6,
+     "from_rounds": 1,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "SW",
+     "label": "Sand wedge",
+     "count": 2,
+     "avg_total": 87.7,
+     "max_total": 93.4,
+     "avg_ball_speed": 57.5,
+     "avg_carry": null,
+     "avg_club_speed": null,
+     "from_rounds": 2,
+     "from_practice": 0,
+     "mulligans": 1
+    },
+    {
+     "club": "LW",
+     "label": "Lob wedge",
+     "count": 29,
+     "avg_total": 23.0,
+     "max_total": 66.1,
+     "avg_ball_speed": 31.4,
+     "avg_carry": 0.0,
+     "avg_club_speed": 34.4,
+     "from_rounds": 29,
+     "from_practice": 0,
+     "mulligans": 1
+    },
+    {
+     "club": "PT",
+     "label": "Putter",
+     "count": 20,
+     "avg_total": 6.5,
+     "max_total": 14.7,
+     "avg_ball_speed": 6.4,
+     "avg_carry": 0.0,
+     "avg_club_speed": 0.0,
+     "from_rounds": 20,
+     "from_practice": 0,
+     "mulligans": 0
+    }
+   ]
+  },
+  {
+   "name": "Manu Singh",
+   "rounds_played": 1,
+   "holes_played": 9,
+   "strokes": 44,
+   "to_par": 8,
+   "avg_to_par_per_round": 8.0,
+   "to_par_per_hole": 0.89,
+   "avg_by_par": {
+    "3": {
+     "holes": 2,
+     "avg": 3.0
+    },
+    "4": {
+     "holes": 5,
+     "avg": 4.8
+    },
+    "5": {
+     "holes": 2,
+     "avg": 7.0
+    }
+   },
+   "best_round": {
+    "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865",
+    "date": "2026-10-24",
+    "course": "Pebble Beach",
+    "total": 44,
+    "par": 36,
+    "to_par": 8,
+    "holes": 9
+   },
+   "mulligans": 0,
+   "gimmes": 7,
+   "putting": {
+    "holes": 9,
+    "putts": 13,
+    "putts_per_hole": 1.44,
+    "one_putts": 3,
+    "three_putts": 0
+   },
+   "shots": 63,
+   "clubs": [
+    {
+     "club": "DR",
+     "label": "Driver",
+     "count": 12,
+     "avg_total": 224.1,
+     "max_total": 251.2,
+     "avg_ball_speed": 135.9,
+     "avg_carry": 0.0,
+     "avg_club_speed": 96.2,
+     "from_rounds": 12,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "W3",
+     "label": "3 wood",
+     "count": 2,
+     "avg_total": 154.6,
+     "max_total": 205.3,
+     "avg_ball_speed": 132.8,
+     "avg_carry": 0.0,
+     "avg_club_speed": 94.5,
+     "from_rounds": 2,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "H3",
+     "label": "3 hybrid",
+     "count": 1,
+     "avg_total": 138.6,
+     "max_total": 138.6,
+     "avg_ball_speed": 121.3,
+     "avg_carry": 0.0,
+     "avg_club_speed": 87.7,
+     "from_rounds": 1,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "I4",
+     "label": "4 iron",
+     "count": 2,
+     "avg_total": 191.4,
+     "max_total": 197.4,
+     "avg_ball_speed": 123.8,
+     "avg_carry": 0.0,
+     "avg_club_speed": 89.5,
+     "from_rounds": 2,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "I5",
+     "label": "5 iron",
+     "count": 3,
+     "avg_total": 139.0,
+     "max_total": 198.6,
+     "avg_ball_speed": 109.9,
+     "avg_carry": 0.0,
+     "avg_club_speed": 85.8,
+     "from_rounds": 3,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "I6",
+     "label": "6 iron",
+     "count": 2,
+     "avg_total": 159.1,
+     "max_total": 159.2,
+     "avg_ball_speed": 105.4,
+     "avg_carry": 0.0,
+     "avg_club_speed": 85.0,
+     "from_rounds": 2,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "I9",
+     "label": "9 iron",
+     "count": 4,
+     "avg_total": 139.9,
+     "max_total": 158.8,
+     "avg_ball_speed": 102.4,
+     "avg_carry": 0.0,
+     "avg_club_speed": 82.8,
+     "from_rounds": 4,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "PW",
+     "label": "Pitching wedge",
+     "count": 1,
+     "avg_total": 115.2,
+     "max_total": 115.2,
+     "avg_ball_speed": 88.8,
+     "avg_carry": 0.0,
+     "avg_club_speed": 78.3,
+     "from_rounds": 1,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "GW",
+     "label": "Gap wedge",
+     "count": 2,
+     "avg_total": 107.6,
+     "max_total": 110.9,
+     "avg_ball_speed": 84.9,
+     "avg_carry": 0.0,
+     "avg_club_speed": 82.0,
+     "from_rounds": 2,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "SW",
+     "label": "Sand wedge",
+     "count": 1,
+     "avg_total": 91.6,
+     "max_total": 91.6,
+     "avg_ball_speed": 68.9,
+     "avg_carry": 0.0,
+     "avg_club_speed": 68.5,
+     "from_rounds": 1,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "LW",
+     "label": "Lob wedge",
+     "count": 14,
+     "avg_total": 35.4,
+     "max_total": 92.8,
+     "avg_ball_speed": 39.7,
+     "avg_carry": 0.0,
+     "avg_club_speed": 37.4,
+     "from_rounds": 14,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "PT",
+     "label": "Putter",
+     "count": 19,
+     "avg_total": 8.2,
+     "max_total": 21.4,
+     "avg_ball_speed": 6.6,
+     "avg_carry": 0.0,
+     "avg_club_speed": 0.0,
+     "from_rounds": 19,
+     "from_practice": 0,
+     "mulligans": 1
+    }
+   ]
+  },
+  {
+   "name": "Nikhil Varma",
+   "rounds_played": 0,
+   "holes_played": 0,
+   "strokes": 0,
+   "to_par": 0,
+   "avg_to_par_per_round": null,
+   "to_par_per_hole": null,
+   "avg_by_par": {},
+   "best_round": null,
+   "mulligans": 0,
+   "gimmes": 0,
+   "putting": {
+    "holes": 0,
+    "putts": 0,
+    "putts_per_hole": null,
+    "one_putts": 0,
+    "three_putts": 0
+   },
+   "shots": 27,
+   "clubs": [
+    {
+     "club": "DR",
+     "label": "Driver",
+     "count": 1,
+     "avg_total": 70.6,
+     "max_total": 70.6,
+     "avg_ball_speed": 119.9,
+     "avg_carry": 0.0,
+     "avg_club_speed": 83.9,
+     "from_rounds": 1,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "W3",
+     "label": "3 wood",
+     "count": 2,
+     "avg_total": 72.9,
+     "max_total": 111.3,
+     "avg_ball_speed": 67.1,
+     "avg_carry": 0.0,
+     "avg_club_speed": 51.9,
+     "from_rounds": 2,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "I4",
+     "label": "4 iron",
+     "count": 1,
+     "avg_total": 143.2,
+     "max_total": 143.2,
+     "avg_ball_speed": 100.5,
+     "avg_carry": 0.0,
+     "avg_club_speed": 73.8,
+     "from_rounds": 1,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "I5",
+     "label": "5 iron",
+     "count": 3,
+     "avg_total": 73.4,
+     "max_total": 130.4,
+     "avg_ball_speed": 67.7,
+     "avg_carry": 0.0,
+     "avg_club_speed": 63.7,
+     "from_rounds": 3,
+     "from_practice": 0,
+     "mulligans": 2
+    },
+    {
+     "club": "I6",
+     "label": "6 iron",
+     "count": 1,
+     "avg_total": 119.2,
+     "max_total": 119.2,
+     "avg_ball_speed": 86.1,
+     "avg_carry": 0.0,
+     "avg_club_speed": 73.4,
+     "from_rounds": 1,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "I9",
+     "label": "9 iron",
+     "count": 2,
+     "avg_total": 118.3,
+     "max_total": 121.6,
+     "avg_ball_speed": 85.6,
+     "avg_carry": 0.0,
+     "avg_club_speed": 71.4,
+     "from_rounds": 2,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "PW",
+     "label": "Pitching wedge",
+     "count": 1,
+     "avg_total": 55.7,
+     "max_total": 55.7,
+     "avg_ball_speed": 75.2,
+     "avg_carry": 0.0,
+     "avg_club_speed": 75.6,
+     "from_rounds": 1,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "LW",
+     "label": "Lob wedge",
+     "count": 9,
+     "avg_total": 29.6,
+     "max_total": 85.5,
+     "avg_ball_speed": 46.4,
+     "avg_carry": 0.0,
+     "avg_club_speed": 45.2,
+     "from_rounds": 9,
+     "from_practice": 0,
+     "mulligans": 2
+    },
+    {
+     "club": "PT",
+     "label": "Putter",
+     "count": 7,
+     "avg_total": 8.4,
+     "max_total": 29.0,
+     "avg_ball_speed": 7.3,
+     "avg_carry": 0.0,
+     "avg_club_speed": 0.0,
+     "from_rounds": 7,
+     "from_practice": 0,
+     "mulligans": 0
+    }
+   ]
+  },
+  {
+   "name": "Sagar Mittal",
+   "rounds_played": 1,
+   "holes_played": 9,
+   "strokes": 56,
+   "to_par": 20,
+   "avg_to_par_per_round": 20.0,
+   "to_par_per_hole": 2.22,
+   "avg_by_par": {
+    "3": {
+     "holes": 2,
+     "avg": 4.0
+    },
+    "4": {
+     "holes": 5,
+     "avg": 6.6
+    },
+    "5": {
+     "holes": 2,
+     "avg": 7.5
+    }
+   },
+   "best_round": {
+    "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865",
+    "date": "2026-10-24",
+    "course": "Pebble Beach",
+    "total": 56,
+    "par": 36,
+    "to_par": 20,
+    "holes": 9
+   },
+   "mulligans": 0,
+   "gimmes": 6,
+   "putting": {
+    "holes": 9,
+    "putts": 14,
+    "putts_per_hole": 1.56,
+    "one_putts": 1,
+    "three_putts": 2
+   },
+   "shots": 87,
+   "clubs": [
+    {
+     "club": "DR",
+     "label": "Driver",
+     "count": 11,
+     "avg_total": 207.8,
+     "max_total": 250.0,
+     "avg_ball_speed": 135.8,
+     "avg_carry": 0.0,
+     "avg_club_speed": 101.1,
+     "from_rounds": 11,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "W3",
+     "label": "3 wood",
+     "count": 5,
+     "avg_total": 158.7,
+     "max_total": 225.1,
+     "avg_ball_speed": 119.4,
+     "avg_carry": 0.0,
+     "avg_club_speed": 97.0,
+     "from_rounds": 5,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "W5",
+     "label": "5 wood",
+     "count": 1,
+     "avg_total": 183.0,
+     "max_total": 183.0,
+     "avg_ball_speed": 124.2,
+     "avg_carry": 0.0,
+     "avg_club_speed": 96.2,
+     "from_rounds": 1,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "H3",
+     "label": "3 hybrid",
+     "count": 3,
+     "avg_total": 106.2,
+     "max_total": 197.9,
+     "avg_ball_speed": 111.6,
+     "avg_carry": 0.0,
+     "avg_club_speed": 91.1,
+     "from_rounds": 3,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "I6",
+     "label": "6 iron",
+     "count": 1,
+     "avg_total": 133.0,
+     "max_total": 133.0,
+     "avg_ball_speed": 95.1,
+     "avg_carry": 0.0,
+     "avg_club_speed": 83.9,
+     "from_rounds": 1,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "I7",
+     "label": "7 iron",
+     "count": 2,
+     "avg_total": 67.7,
+     "max_total": 133.2,
+     "avg_ball_speed": 93.0,
+     "avg_carry": 0.0,
+     "avg_club_speed": 85.4,
+     "from_rounds": 2,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "I8",
+     "label": "8 iron",
+     "count": 2,
+     "avg_total": 93.0,
+     "max_total": 117.2,
+     "avg_ball_speed": 78.5,
+     "avg_carry": 0.0,
+     "avg_club_speed": 82.6,
+     "from_rounds": 2,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "I9",
+     "label": "9 iron",
+     "count": 3,
+     "avg_total": 121.5,
+     "max_total": 140.0,
+     "avg_ball_speed": 90.5,
+     "avg_carry": 0.0,
+     "avg_club_speed": 81.5,
+     "from_rounds": 3,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "PW",
+     "label": "Pitching wedge",
+     "count": 2,
+     "avg_total": 101.3,
+     "max_total": 112.9,
+     "avg_ball_speed": 84.8,
+     "avg_carry": 0.0,
+     "avg_club_speed": 80.1,
+     "from_rounds": 2,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "GW",
+     "label": "Gap wedge",
+     "count": 2,
+     "avg_total": 54.6,
+     "max_total": 89.3,
+     "avg_ball_speed": 64.8,
+     "avg_carry": 0.0,
+     "avg_club_speed": 68.7,
+     "from_rounds": 2,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "SW",
+     "label": "Sand wedge",
+     "count": 3,
+     "avg_total": 66.4,
+     "max_total": 86.6,
+     "avg_ball_speed": 65.1,
+     "avg_carry": 0.0,
+     "avg_club_speed": 66.5,
+     "from_rounds": 3,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "LW",
+     "label": "Lob wedge",
+     "count": 33,
+     "avg_total": 25.9,
+     "max_total": 84.2,
+     "avg_ball_speed": 38.1,
+     "avg_carry": 0.0,
+     "avg_club_speed": 49.7,
+     "from_rounds": 33,
+     "from_practice": 0,
+     "mulligans": 2
+    },
+    {
+     "club": "PT",
+     "label": "Putter",
+     "count": 19,
+     "avg_total": 7.2,
+     "max_total": 15.0,
+     "avg_ball_speed": 6.2,
+     "avg_carry": 0.0,
+     "avg_club_speed": 0.0,
+     "from_rounds": 19,
+     "from_practice": 0,
+     "mulligans": 0
+    }
+   ]
+  },
+  {
+   "name": "Sanjiv Whorra",
+   "rounds_played": 0,
+   "holes_played": 0,
+   "strokes": 0,
+   "to_par": 0,
+   "avg_to_par_per_round": null,
+   "to_par_per_hole": null,
+   "avg_by_par": {},
+   "best_round": null,
+   "mulligans": 0,
+   "gimmes": 0,
+   "putting": {
+    "holes": 0,
+    "putts": 0,
+    "putts_per_hole": null,
+    "one_putts": 0,
+    "three_putts": 0
+   },
+   "shots": 29,
+   "clubs": [
+    {
+     "club": "SW",
+     "label": "Sand wedge",
+     "count": 6,
+     "avg_total": 70.5,
+     "max_total": 103.1,
+     "avg_ball_speed": 64.2,
+     "avg_carry": 0.0,
+     "avg_club_speed": 63.3,
+     "from_rounds": 6,
+     "from_practice": 0,
+     "mulligans": 4
+    },
+    {
+     "club": "LW",
+     "label": "Lob wedge",
+     "count": 14,
+     "avg_total": 26.8,
+     "max_total": 68.8,
+     "avg_ball_speed": 31.0,
+     "avg_carry": 0.0,
+     "avg_club_speed": 26.7,
+     "from_rounds": 14,
+     "from_practice": 0,
+     "mulligans": 0
+    },
+    {
+     "club": "PT",
+     "label": "Putter",
+     "count": 9,
+     "avg_total": 4.6,
+     "max_total": 8.2,
+     "avg_ball_speed": 5.2,
+     "avg_carry": 0.0,
+     "avg_club_speed": 0.0,
+     "from_rounds": 9,
+     "from_practice": 0,
+     "mulligans": 0
+    }
+   ]
+  }
+ ],
+ "practice_unknown": [
+  {
+   "club": "DR",
+   "label": "Driver",
+   "count": 10,
+   "avg_total": 99.5,
+   "max_total": 165.5,
+   "avg_ball_speed": 76.5,
+   "avg_carry": 0.0,
+   "avg_club_speed": 32.0,
+   "from_rounds": 0,
+   "from_practice": 10,
+   "mulligans": 0
+  },
+  {
+   "club": "I5",
+   "label": "5 iron",
+   "count": 6,
+   "avg_total": 194.8,
+   "max_total": 208.4,
+   "avg_ball_speed": 122.2,
+   "avg_carry": 0.0,
+   "avg_club_speed": 89.3,
+   "from_rounds": 0,
+   "from_practice": 6,
+   "mulligans": 0
+  },
+  {
+   "club": "I7",
+   "label": "7 iron",
+   "count": 19,
+   "avg_total": 131.2,
+   "max_total": 174.2,
+   "avg_ball_speed": 92.7,
+   "avg_carry": 0.0,
+   "avg_club_speed": 78.1,
+   "from_rounds": 0,
+   "from_practice": 19,
+   "mulligans": 0
+  },
+  {
+   "club": "PW",
+   "label": "Pitching wedge",
+   "count": 3,
+   "avg_total": 131.9,
+   "max_total": 138.3,
+   "avg_ball_speed": 94.9,
+   "avg_carry": 0.0,
+   "avg_club_speed": 81.7,
+   "from_rounds": 0,
+   "from_practice": 3,
+   "mulligans": 0
+  },
+  {
+   "club": "LW",
+   "label": "Lob wedge",
+   "count": 8,
+   "avg_total": 0.0,
+   "max_total": 0.0,
+   "avg_ball_speed": 59.2,
+   "avg_carry": 0.0,
+   "avg_club_speed": 57.1,
+   "from_rounds": 0,
+   "from_practice": 8,
+   "mulligans": 0
+  },
+  {
+   "club": "PT",
+   "label": "Putter",
+   "count": 1,
+   "avg_total": 0.0,
+   "max_total": 0.0,
+   "avg_ball_speed": 59.5,
+   "avg_carry": 0.0,
+   "avg_club_speed": 0.0,
+   "from_rounds": 0,
+   "from_practice": 1,
+   "mulligans": 0
+  }
+ ],
+ "leaderboards": {
+  "low_round": [
+   {
+    "course_key": "pebblebeach_gsp",
+    "course": "Pebble Beach",
+    "entries": [
+     {
+      "player": "Manu Singh",
+      "total": 44,
+      "par": 36,
+      "to_par": 8,
+      "holes": 9,
+      "date": "2026-10-24",
+      "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865"
+     },
+     {
+      "player": "Shiv Whorra",
+      "total": 54,
+      "par": 36,
+      "to_par": 18,
+      "holes": 9,
+      "date": "2026-10-24",
+      "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865"
+     },
+     {
+      "player": "Sagar Mittal",
+      "total": 56,
+      "par": 36,
+      "to_par": 20,
+      "holes": 9,
+      "date": "2026-10-24",
+      "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865"
+     }
+    ]
+   }
+  ],
+  "longest_drive": [
+   {
+    "player": "Sagar Mittal",
+    "club": "DR",
+    "course": "Pebble Beach",
+    "hole": 3,
+    "par": 4,
+    "date": "2026-10-24",
+    "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865",
+    "total": 250.0
+   },
+   {
+    "player": "Manu Singh",
+    "club": "DR",
+    "course": "Pebble Beach",
+    "hole": 3,
+    "par": 4,
+    "date": "2026-10-24",
+    "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865",
+    "total": 241.5
+   },
+   {
+    "player": "Manu Singh",
+    "club": "DR",
+    "course": "Pebble Beach",
+    "hole": 2,
+    "par": 5,
+    "date": "2026-10-24",
+    "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865",
+    "total": 238.2
+   },
+   {
+    "player": "Shiv Whorra",
+    "club": "DR",
+    "course": "Pebble Beach",
+    "hole": 6,
+    "par": 5,
+    "date": "2026-10-24",
+    "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865",
+    "total": 234.8
+   },
+   {
+    "player": "Manu Singh",
+    "club": "DR",
+    "course": "Pebble Beach",
+    "hole": 4,
+    "par": 4,
+    "date": "2026-10-24",
+    "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865",
+    "total": 231.6
+   },
+   {
+    "player": "Manu Singh",
+    "club": "DR",
+    "course": "Pebble Beach",
+    "hole": 9,
+    "par": 4,
+    "date": "2026-10-24",
+    "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865",
+    "total": 229.9
+   },
+   {
+    "player": "Sagar Mittal",
+    "club": "DR",
+    "course": "Pebble Beach",
+    "hole": 1,
+    "par": 4,
+    "date": "2026-10-24",
+    "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865",
+    "total": 207.8
+   },
+   {
+    "player": "Manu Singh",
+    "club": "DR",
+    "course": "Pebble Beach",
+    "hole": 8,
+    "par": 4,
+    "date": "2026-10-24",
+    "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865",
+    "total": 197.4
+   },
+   {
+    "player": "Manu Singh",
+    "club": "DR",
+    "course": "Pebble Beach",
+    "hole": 1,
+    "par": 4,
+    "date": "2026-10-24",
+    "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865",
+    "total": 196.0
+   },
+   {
+    "player": "Sagar Mittal",
+    "club": "DR",
+    "course": "Pebble Beach",
+    "hole": 9,
+    "par": 4,
+    "date": "2026-10-24",
+    "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865",
+    "total": 195.9
+   }
+  ],
+  "longest_tee_shot": [
+   {
+    "player": "Sagar Mittal",
+    "club": "DR",
+    "course": "Pebble Beach",
+    "hole": 3,
+    "par": 4,
+    "date": "2026-10-24",
+    "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865",
+    "total": 250.0
+   },
+   {
+    "player": "Manu Singh",
+    "club": "DR",
+    "course": "Pebble Beach",
+    "hole": 3,
+    "par": 4,
+    "date": "2026-10-24",
+    "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865",
+    "total": 241.5
+   },
+   {
+    "player": "Manu Singh",
+    "club": "DR",
+    "course": "Pebble Beach",
+    "hole": 2,
+    "par": 5,
+    "date": "2026-10-24",
+    "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865",
+    "total": 238.2
+   },
+   {
+    "player": "Shiv Whorra",
+    "club": "DR",
+    "course": "Pebble Beach",
+    "hole": 6,
+    "par": 5,
+    "date": "2026-10-24",
+    "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865",
+    "total": 234.8
+   },
+   {
+    "player": "Manu Singh",
+    "club": "DR",
+    "course": "Pebble Beach",
+    "hole": 4,
+    "par": 4,
+    "date": "2026-10-24",
+    "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865",
+    "total": 231.6
+   },
+   {
+    "player": "Manu Singh",
+    "club": "DR",
+    "course": "Pebble Beach",
+    "hole": 9,
+    "par": 4,
+    "date": "2026-10-24",
+    "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865",
+    "total": 229.9
+   },
+   {
+    "player": "Sagar Mittal",
+    "club": "DR",
+    "course": "Pebble Beach",
+    "hole": 1,
+    "par": 4,
+    "date": "2026-10-24",
+    "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865",
+    "total": 207.8
+   },
+   {
+    "player": "Manu Singh",
+    "club": "DR",
+    "course": "Pebble Beach",
+    "hole": 8,
+    "par": 4,
+    "date": "2026-10-24",
+    "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865",
+    "total": 197.4
+   },
+   {
+    "player": "Manu Singh",
+    "club": "DR",
+    "course": "Pebble Beach",
+    "hole": 1,
+    "par": 4,
+    "date": "2026-10-24",
+    "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865",
+    "total": 196.0
+   },
+   {
+    "player": "Sagar Mittal",
+    "club": "DR",
+    "course": "Pebble Beach",
+    "hole": 9,
+    "par": 4,
+    "date": "2026-10-24",
+    "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865",
+    "total": 195.9
+   }
+  ],
+  "closest_to_pin": [
+   {
+    "player": "Manu Singh",
+    "club": "PW",
+    "course": "Pebble Beach",
+    "hole": 5,
+    "par": 3,
+    "date": "2026-10-24",
+    "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865",
+    "left": 6.5,
+    "holed": false
+   },
+   {
+    "player": "Manu Singh",
+    "club": "SW",
+    "course": "Pebble Beach",
+    "hole": 7,
+    "par": 3,
+    "date": "2026-10-24",
+    "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865",
+    "left": 7.9,
+    "holed": false
+   },
+   {
+    "player": "Sagar Mittal",
+    "club": "SW",
+    "course": "Pebble Beach",
+    "hole": 7,
+    "par": 3,
+    "date": "2026-10-24",
+    "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865",
+    "left": 14.0,
+    "holed": false
+   },
+   {
+    "player": "Sagar Mittal",
+    "club": "PW",
+    "course": "Pebble Beach",
+    "hole": 5,
+    "par": 3,
+    "date": "2026-10-24",
+    "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865",
+    "left": 14.2,
+    "holed": false
+   },
+   {
+    "player": "Shiv Whorra",
+    "club": "I9",
+    "course": "Pebble Beach",
+    "hole": 5,
+    "par": 3,
+    "date": "2026-10-24",
+    "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865",
+    "left": 23.2,
+    "holed": false
+   },
+   {
+    "player": "Shiv Whorra",
+    "club": "PW",
+    "course": "Pebble Beach",
+    "hole": 7,
+    "par": 3,
+    "date": "2026-10-24",
+    "round_id": "0ce44579-2b4d-43ac-be21-01b958b75865",
+    "left": 40.4,
+    "holed": false
+   }
+  ]
+ },
+ "rules": [
+  "Only proper rounds count: 9 holes or more, every player finished every hole (holed or a gimme), and real launch data. Range sessions are never rounds.",
+  "A hole's score is the highest stroke number among the player's counted entries; GSPro's gimme entry already carries the conceded stroke. Mulligans are not counted on the card.",
+  "To par compares strokes with the par of the holes played, so a 9-hole round is scored against 9 holes.",
+  "Putts are the entries GSPro marks as putts, gimmes included.",
+  "Club distances come from every real shot, practice included: GSPro's total yards, mulligans in. Test shots, gimme entries that copy the putt before them, a putter swung like an iron, GSPro's ShotResult 2 entries (another player's swing copied), the launch monitor's all-zero reads and fantasy or low-gravity courses are left out.",
+  "Leaderboards use proper rounds only; mulligans never count there, and longest drives never come from a fantasy or low-gravity course."
+ ],
+ "notes": [
+  "93 of 525 real GSPro shots have no SimBridge match."
+ ],
+ "excluded": [
+  {
+   "id": "ff23f1b6-5d0e-48e0-9d6b-a44bed1a46e0",
+   "label": "26 Oct 14:42, Pebble Beach",
+   "date": "2026-10-26",
+   "start": "2026-10-26T14:42:26",
+   "end": "2026-10-26T14:47:28",
+   "course_key": "pebblebeach_gsp",
+   "course": "Pebble Beach",
+   "holes_played": 1,
+   "players": [
+    {
+     "name": "Shiv Whorra",
+     "total": 4,
+     "to_par": 0,
+     "holes_played": 1,
+     "holes_out": 0
+    },
+    {
+     "name": "Adit Whorra",
+     "total": 4,
+     "to_par": 0,
+     "holes_played": 1,
+     "holes_out": 0
+    }
+   ],
+   "test": true,
+   "reasons": [
+    "only 1 hole",
+    "launch numbers are whole numbers (9 of 9 ball speeds), typed rather than measured",
+    "1 hole played; a round needs 9 or more",
+    "Shiv Whorra did not finish hole 1",
+    "Adit Whorra did not finish hole 1"
+   ],
+   "notes": [
+    "26 Oct 14:42, Pebble Beach: test data -- only 1 hole; launch numbers are whole numbers (9 of 9 ball speeds), typed rather than measured.",
+    "Shiv Whorra, 26 Oct 14:42, Pebble Beach, hole 1: the last counted stroke (4) did not hole out, so the hole is unfinished; the card shows 4.",
+    "Adit Whorra, 26 Oct 14:42, Pebble Beach, hole 1: the last counted stroke (4) did not hole out, so the hole is unfinished; the card shows 4.",
+    "Shiv Whorra, 26 Oct 14:42, Pebble Beach, hole 1, stroke 2: putter shot of 32.9 yd at 60 mph, landed in tee; left out of putter distances (wrong club selected in GSPro?).",
+    "Adit Whorra, 26 Oct 14:42, Pebble Beach, hole 1, stroke 4: putter shot of 46.7 yd at 60 mph, landed in semirough; left out of putter distances (wrong club selected in GSPro?).",
+    "Shiv Whorra, 26 Oct 14:42, Pebble Beach, hole 1, stroke 4: putter shot of 43.0 yd at 60 mph, landed in semirough; left out of putter distances (wrong club selected in GSPro?)."
+   ]
+  },
+  {
+   "id": "d1fa801f-3251-464e-a9c9-48360d485d69",
+   "label": "25 Oct 20:07, Butler Pitch & Putt",
+   "date": "2026-10-25",
+   "start": "2026-10-25T20:07:17",
+   "end": "2026-10-25T20:53:35",
+   "course_key": "ButlerPP_GSP",
+   "course": "Butler Pitch & Putt",
+   "holes_played": 7,
+   "players": [
+    {
+     "name": "Sanjiv Whorra",
+     "total": 31,
+     "to_par": 10,
+     "holes_played": 7,
+     "holes_out": 7
+    },
+    {
+     "name": "Adit Whorra",
+     "total": 32,
+     "to_par": 11,
+     "holes_played": 7,
+     "holes_out": 7
+    }
+   ],
+   "test": false,
+   "reasons": [
+    "7 holes played; a round needs 9 or more"
+   ],
+   "notes": [
+    "Adit Whorra, 25 Oct 20:07, Butler Pitch & Putt, hole 6: gimme given from 12.3 ft, and the gimme entry carries its own swing (5.8 mph) rather than copying the putt before it."
+   ]
+  },
+  {
+   "id": "bac91513-1710-42ed-b089-8c33293df66e",
+   "label": "25 Oct 19:57, 3s Greenville",
+   "date": "2026-10-25",
+   "start": "2026-10-25T19:57:16",
+   "end": "2026-10-25T20:01:19",
+   "course_key": "3s_Greenville",
+   "course": "3s Greenville",
+   "holes_played": 1,
+   "players": [
+    {
+     "name": "Sanjiv Whorra",
+     "total": 2,
+     "to_par": -1,
+     "holes_played": 1,
+     "holes_out": 0
+    },
+    {
+     "name": "Adit Whorra",
+     "total": 1,
+     "to_par": -2,
+     "holes_played": 1,
+     "holes_out": 0
+    }
+   ],
+   "test": true,
+   "reasons": [
+    "only 1 hole",
+    "1 hole played; a round needs 9 or more",
+    "Sanjiv Whorra did not finish hole 1",
+    "Adit Whorra did not finish hole 1"
+   ],
+   "notes": [
+    "25 Oct 19:57, 3s Greenville: test data -- only 1 hole.",
+    "Sanjiv Whorra, 25 Oct 19:57, 3s Greenville, hole 1: the last counted stroke (2) did not hole out, so the hole is unfinished; the card shows 2.",
+    "Adit Whorra, 25 Oct 19:57, 3s Greenville, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
+   ]
+  },
+  {
+   "id": "ae17b1c2-8157-43ef-8ca1-fe13f4e4cb21",
+   "label": "25 Oct 16:47, Backwoods Chip n Putt",
+   "date": "2026-10-25",
+   "start": "2026-10-25T16:47:02",
+   "end": "2026-10-25T16:47:02",
+   "course_key": "BackwoodsPar3_gsp",
+   "course": "Backwoods Chip n Putt",
+   "holes_played": 1,
+   "players": [
+    {
+     "name": "Shiv Whorra",
+     "total": 1,
+     "to_par": -2,
+     "holes_played": 1,
+     "holes_out": 0
+    }
+   ],
+   "test": true,
+   "reasons": [
+    "only 1 hole",
+    "1 hole played; a round needs 9 or more",
+    "Shiv Whorra did not finish hole 1"
+   ],
+   "notes": [
+    "25 Oct 16:47, Backwoods Chip n Putt: test data -- only 1 hole.",
+    "Shiv Whorra, 25 Oct 16:47, Backwoods Chip n Putt, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
+   ]
+  },
+  {
+   "id": "fbcf4b6f-c86c-45f1-93d7-4bcf1e5638da",
+   "label": "24 Oct 19:49, TPC Sawgrass",
+   "date": "2026-10-24",
+   "start": "2026-10-24T19:49:07",
+   "end": "2026-10-24T21:15:10",
+   "course_key": "dpc_sodgrass_gsp",
+   "course": "TPC Sawgrass",
+   "holes_played": 6,
+   "players": [
+    {
+     "name": "Sagar Mittal",
+     "total": 29,
+     "to_par": 9,
+     "holes_played": 5,
+     "holes_out": 5
+    },
+    {
+     "name": "Manu Singh",
+     "total": 25,
+     "to_par": 1,
+     "holes_played": 6,
+     "holes_out": 5
+    },
+    {
+     "name": "Shiv Whorra",
+     "total": 30,
+     "to_par": 10,
+     "holes_played": 5,
+     "holes_out": 5
+    },
+    {
+     "name": "Nikhil Varma",
+     "total": 6,
+     "to_par": 2,
+     "holes_played": 1,
+     "holes_out": 1
+    }
+   ],
+   "test": false,
+   "reasons": [
+    "6 holes played; a round needs 9 or more",
+    "Sagar Mittal did not finish hole 6",
+    "Manu Singh did not finish hole 6",
+    "Shiv Whorra did not finish hole 6",
+    "Nikhil Varma did not finish holes 2, 3, 4, 5, 6"
+   ],
+   "notes": [
+    "Sagar Mittal, 24 Oct 19:49, TPC Sawgrass, hole 4: no entry for stroke(s) 3.",
+    "Manu Singh, 24 Oct 19:49, TPC Sawgrass, hole 6: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
+    "Shiv Whorra, 24 Oct 19:49, TPC Sawgrass, hole 3: gimme given from 7.8 ft, and the gimme entry carries its own swing (4.9 mph) rather than copying the putt before it.",
+    "Shiv Whorra, 24 Oct 19:49, TPC Sawgrass, hole 4: no entry for stroke(s) 2."
+   ]
+  },
+  {
+   "id": "8df7d94a-d76f-401b-8409-70369492b6f2",
+   "label": "24 Oct 19:40, TPC Sawgrass",
+   "date": "2026-10-24",
+   "start": "2026-10-24T19:40:27",
+   "end": "2026-10-24T19:45:31",
+   "course_key": "dpc_sodgrass_gsp",
+   "course": "TPC Sawgrass",
+   "holes_played": 1,
+   "players": [
+    {
+     "name": "Manu Singh",
+     "total": 1,
+     "to_par": -3,
+     "holes_played": 1,
+     "holes_out": 0
+    },
+    {
+     "name": "Shiv Whorra",
+     "total": 2,
+     "to_par": -2,
+     "holes_played": 1,
+     "holes_out": 0
+    },
+    {
+     "name": "Nikhil Varma",
+     "total": 1,
+     "to_par": -3,
+     "holes_played": 1,
+     "holes_out": 0
+    },
+    {
+     "name": "Sagar Mittal",
+     "total": 1,
+     "to_par": -3,
+     "holes_played": 1,
+     "holes_out": 0
+    }
+   ],
+   "test": true,
+   "reasons": [
+    "only 1 hole",
+    "1 hole played; a round needs 9 or more",
+    "Manu Singh did not finish hole 1",
+    "Shiv Whorra did not finish hole 1",
+    "Nikhil Varma did not finish hole 1",
+    "Sagar Mittal did not finish hole 1"
+   ],
+   "notes": [
+    "24 Oct 19:40, TPC Sawgrass: test data -- only 1 hole.",
+    "Manu Singh, 24 Oct 19:40, TPC Sawgrass, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
+    "Shiv Whorra, 24 Oct 19:40, TPC Sawgrass, hole 1: the last counted stroke (2) did not hole out, so the hole is unfinished; the card shows 2.",
+    "Nikhil Varma, 24 Oct 19:40, TPC Sawgrass, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
+    "Sagar Mittal, 24 Oct 19:40, TPC Sawgrass, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
+   ]
+  },
+  {
+   "id": "55678320-3c06-43bf-aed2-da185dfeb169",
+   "label": "24 Oct 18:58, Sanctuary Moon",
+   "date": "2026-10-24",
+   "start": "2026-10-24T18:58:23",
+   "end": "2026-10-24T19:36:15",
+   "course_key": "Sanctuary_Moon_GSP",
+   "course": "Sanctuary Moon",
+   "holes_played": 2,
+   "players": [
+    {
+     "name": "Sagar Mittal",
+     "total": 8,
+     "to_par": -1,
+     "holes_played": 2,
+     "holes_out": 1
+    },
+    {
+     "name": "Manu Singh",
+     "total": 9,
+     "to_par": 0,
+     "holes_played": 2,
+     "holes_out": 1
+    },
+    {
+     "name": "Nikhil Varma",
+     "total": 11,
+     "to_par": 2,
+     "holes_played": 2,
+     "holes_out": 1
+    },
+    {
+     "name": "Shiv Whorra",
+     "total": 9,
+     "to_par": 0,
+     "holes_played": 2,
+     "holes_out": 1
+    }
+   ],
+   "test": false,
+   "reasons": [
+    "2 holes played; a round needs 9 or more",
+    "Sagar Mittal did not finish hole 2",
+    "Manu Singh did not finish hole 2",
+    "Nikhil Varma did not finish hole 2",
+    "Shiv Whorra did not finish hole 2"
+   ],
+   "notes": [
+    "Sagar Mittal, 24 Oct 18:58, Sanctuary Moon, hole 1: gimme given from 7.8 ft, and the gimme entry carries its own swing (4.8 mph) rather than copying the putt before it.",
+    "Sagar Mittal, 24 Oct 18:58, Sanctuary Moon, hole 2: the last counted stroke (2) did not hole out, so the hole is unfinished; the card shows 2.",
+    "Manu Singh, 24 Oct 18:58, Sanctuary Moon, hole 2: the last counted stroke (4) did not hole out, so the hole is unfinished; the card shows 4.",
+    "Manu Singh, 24 Oct 18:58, Sanctuary Moon, hole 2: no entry for stroke(s) 2.",
+    "Nikhil Varma, 24 Oct 18:58, Sanctuary Moon, hole 2: the last counted stroke (5) did not hole out, so the hole is unfinished; the card shows 5.",
+    "Nikhil Varma, 24 Oct 18:58, Sanctuary Moon, hole 2: no entry for stroke(s) 2.",
+    "Shiv Whorra, 24 Oct 18:58, Sanctuary Moon, hole 2: the last counted stroke (4) did not hole out, so the hole is unfinished; the card shows 4.",
+    "Shiv Whorra, 24 Oct 18:58, Sanctuary Moon, hole 2: no entry for stroke(s) 2."
+   ]
+  },
+  {
+   "id": "72715d5c-c82b-4ecd-bd4c-90710be75526",
+   "label": "24 Oct 17:40, Bethpage Black",
+   "date": "2026-10-24",
+   "start": "2026-10-24T17:40:01",
+   "end": "2026-10-24T18:51:59",
+   "course_key": "bethpage_black_v2_gsp",
+   "course": "Bethpage Black",
+   "holes_played": 4,
+   "players": [
+    {
+     "name": "Shiv Whorra",
+     "total": 23,
+     "to_par": 11,
+     "holes_played": 4,
+     "holes_out": 4
+    },
+    {
+     "name": "Adit Whorra",
+     "total": 14,
+     "to_par": 5,
+     "holes_played": 3,
+     "holes_out": 3
+    },
+    {
+     "name": "Manu Singh",
+     "total": 12,
+     "to_par": 0,
+     "holes_played": 4,
+     "holes_out": 4
+    },
+    {
+     "name": "Nikhil Varma",
+     "total": 20,
+     "to_par": 8,
+     "holes_played": 4,
+     "holes_out": 4
+    },
+    {
+     "name": "Sagar Mittal",
+     "total": 19,
+     "to_par": 10,
+     "holes_played": 3,
+     "holes_out": 3
+    }
+   ],
+   "test": false,
+   "reasons": [
+    "4 holes played; a round needs 9 or more",
+    "Adit Whorra did not finish hole 17",
+    "Sagar Mittal did not finish hole 3"
+   ],
+   "notes": [
+    "Nikhil Varma, 24 Oct 17:40, Bethpage Black, hole 14: gimme given from 9.6 ft, and the gimme entry carries its own swing (5.0 mph) rather than copying the putt before it."
+   ]
+  },
+  {
+   "id": "908ab474-1093-4293-97a0-4ff1934f6357",
+   "label": "23 Oct 21:54, Backwoods Chip n Putt",
+   "date": "2026-10-23",
+   "start": "2026-10-23T21:54:52",
+   "end": "2026-10-23T22:01:30",
+   "course_key": "BackwoodsPar3_gsp",
+   "course": "Backwoods Chip n Putt",
+   "holes_played": 2,
+   "players": [
+    {
+     "name": "Shiv Whorra",
+     "total": 4,
+     "to_par": -2,
+     "holes_played": 2,
+     "holes_out": 1
+    },
+    {
+     "name": "Sanjiv Whorra",
+     "total": 6,
+     "to_par": 0,
+     "holes_played": 2,
+     "holes_out": 1
+    }
+   ],
+   "test": false,
+   "reasons": [
+    "2 holes played; a round needs 9 or more",
+    "Shiv Whorra did not finish hole 2",
+    "Sanjiv Whorra did not finish hole 2"
+   ],
+   "notes": [
+    "Shiv Whorra, 23 Oct 21:54, Backwoods Chip n Putt, hole 2: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
+    "Sanjiv Whorra, 23 Oct 21:54, Backwoods Chip n Putt, hole 1: no entry for stroke(s) 2.",
+    "Sanjiv Whorra, 23 Oct 21:54, Backwoods Chip n Putt, hole 2: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
+   ]
+  },
+  {
+   "id": "28e58ea4-07d9-40d5-8577-cff2a82ca387",
+   "label": "23 Oct 21:05, The Idaho Club",
+   "date": "2026-10-23",
+   "start": "2026-10-23T21:05:54",
+   "end": "2026-10-23T21:06:38",
+   "course_key": "The_Idaho_Club_GSP",
+   "course": "The Idaho Club",
+   "holes_played": 1,
+   "players": [
+    {
+     "name": "Shiv Whorra",
+     "total": 3,
+     "to_par": -1,
+     "holes_played": 1,
+     "holes_out": 0
+    }
+   ],
+   "test": true,
+   "reasons": [
+    "only 1 hole",
+    "launch numbers are whole numbers (3 of 3 ball speeds), typed rather than measured",
+    "1 hole played; a round needs 9 or more",
+    "Shiv Whorra did not finish hole 1"
+   ],
+   "notes": [
+    "23 Oct 21:05, The Idaho Club: test data -- only 1 hole; launch numbers are whole numbers (3 of 3 ball speeds), typed rather than measured.",
+    "Shiv Whorra, 23 Oct 21:05, The Idaho Club, hole 1: the last counted stroke (3) did not hole out, so the hole is unfinished; the card shows 3."
+   ]
+  },
+  {
+   "id": "139357c4-413c-4715-a8bd-a38724436a5a",
+   "label": "23 Oct 20:51, Backwoods Chip n Putt",
+   "date": "2026-10-23",
+   "start": "2026-10-23T20:51:56",
+   "end": "2026-10-23T20:52:58",
+   "course_key": "BackwoodsPar3_gsp",
+   "course": "Backwoods Chip n Putt",
+   "holes_played": 1,
+   "players": [
+    {
+     "name": "Shiv Whorra",
+     "total": 3,
+     "to_par": 0,
+     "holes_played": 1,
+     "holes_out": 1
+    },
+    {
+     "name": "Adit Whorra",
+     "total": 3,
+     "to_par": 0,
+     "holes_played": 1,
+     "holes_out": 1
+    }
+   ],
+   "test": true,
+   "reasons": [
+    "only 1 hole",
+    "1 hole played; a round needs 9 or more"
+   ],
+   "notes": [
+    "23 Oct 20:51, Backwoods Chip n Putt: test data -- only 1 hole."
+   ]
+  },
+  {
+   "id": "bbaa84eb-29b6-4813-a62d-f11e059be5ba",
+   "label": "23 Oct 20:11, Backwoods Chip n Putt",
+   "date": "2026-10-23",
+   "start": "2026-10-23T20:11:51",
+   "end": "2026-10-23T20:12:12",
+   "course_key": "BackwoodsPar3_gsp",
+   "course": "Backwoods Chip n Putt",
+   "holes_played": 1,
+   "players": [
+    {
+     "name": "Shiv Whorra",
+     "total": 1,
+     "to_par": -2,
+     "holes_played": 1,
+     "holes_out": 0
+    },
+    {
+     "name": "Adit Whorra",
+     "total": 1,
+     "to_par": -2,
+     "holes_played": 1,
+     "holes_out": 0
+    }
+   ],
+   "test": true,
+   "reasons": [
+    "only 1 hole",
+    "1 hole played; a round needs 9 or more",
+    "Shiv Whorra did not finish hole 1",
+    "Adit Whorra did not finish hole 1"
+   ],
+   "notes": [
+    "23 Oct 20:11, Backwoods Chip n Putt: test data -- only 1 hole.",
+    "Shiv Whorra, 23 Oct 20:11, Backwoods Chip n Putt, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
+    "Adit Whorra, 23 Oct 20:11, Backwoods Chip n Putt, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
+   ]
+  },
+  {
+   "id": "66aedbcc-2ccf-4643-ba60-e768f9e31bcc",
+   "label": "23 Oct 19:46, The Idaho Club",
+   "date": "2026-10-23",
+   "start": "2026-10-23T19:46:22",
+   "end": "2026-10-23T19:58:49",
+   "course_key": "The_Idaho_Club_GSP",
+   "course": "The Idaho Club",
+   "holes_played": 1,
+   "players": [
+    {
+     "name": "Shiv Whorra",
+     "total": 4,
+     "to_par": 0,
+     "holes_played": 1,
+     "holes_out": 0
+    }
+   ],
+   "test": true,
+   "reasons": [
+    "only 1 hole",
+    "launch numbers are whole numbers (13 of 13 ball speeds), typed rather than measured",
+    "1 hole played; a round needs 9 or more",
+    "Shiv Whorra did not finish hole 1"
+   ],
+   "notes": [
+    "23 Oct 19:46, The Idaho Club: test data -- only 1 hole; launch numbers are whole numbers (13 of 13 ball speeds), typed rather than measured.",
+    "Shiv Whorra, 23 Oct 19:46, The Idaho Club, hole 1: the last counted stroke (4) did not hole out, so the hole is unfinished; the card shows 4."
+   ]
+  },
+  {
+   "id": "1335ae4d-9e12-4b2d-bb25-d618a1a75d3f",
+   "label": "23 Oct 19:40, Moonwalk Par 3's",
+   "date": "2026-10-23",
+   "start": "2026-10-23T19:40:33",
+   "end": "2026-10-23T19:41:03",
+   "course_key": "LunarPar3_gsp",
+   "course": "Moonwalk Par 3's",
+   "holes_played": 1,
+   "players": [
+    {
+     "name": "Adit Whorra",
+     "total": 1,
+     "to_par": -2,
+     "holes_played": 1,
+     "holes_out": 0
+    },
+    {
+     "name": "Shiv Whorra",
+     "total": 2,
+     "to_par": -1,
+     "holes_played": 1,
+     "holes_out": 1
+    }
+   ],
+   "test": true,
+   "reasons": [
+    "only 1 hole",
+    "launch numbers are whole numbers (3 of 3 ball speeds), typed rather than measured",
+    "1 hole played; a round needs 9 or more",
+    "Adit Whorra did not finish hole 3"
+   ],
+   "notes": [
+    "23 Oct 19:40, Moonwalk Par 3's: test data -- only 1 hole; launch numbers are whole numbers (3 of 3 ball speeds), typed rather than measured.",
+    "Adit Whorra, 23 Oct 19:40, Moonwalk Par 3's, hole 3: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
+   ]
+  },
+  {
+   "id": "494f767e-7ab0-4fd6-9d7f-7475b5b17292",
+   "label": "23 Oct 19:37, Moonwalk Par 3's",
+   "date": "2026-10-23",
+   "start": "2026-10-23T19:37:31",
+   "end": "2026-10-23T19:38:00",
+   "course_key": "LunarPar3_gsp",
+   "course": "Moonwalk Par 3's",
+   "holes_played": 1,
+   "players": [
+    {
+     "name": "Adit Whorra",
+     "total": 2,
+     "to_par": -1,
+     "holes_played": 1,
+     "holes_out": 1
+    },
+    {
+     "name": "Shiv Whorra",
+     "total": 1,
+     "to_par": -2,
+     "holes_played": 1,
+     "holes_out": 0
+    }
+   ],
+   "test": true,
+   "reasons": [
+    "only 1 hole",
+    "launch numbers are whole numbers (3 of 3 ball speeds), typed rather than measured",
+    "1 hole played; a round needs 9 or more",
+    "Shiv Whorra did not finish hole 2"
+   ],
+   "notes": [
+    "23 Oct 19:37, Moonwalk Par 3's: test data -- only 1 hole; launch numbers are whole numbers (3 of 3 ball speeds), typed rather than measured.",
+    "Shiv Whorra, 23 Oct 19:37, Moonwalk Par 3's, hole 2: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
+   ]
+  },
+  {
+   "id": "8008aaeb-86f2-4777-93ba-f22095f94d44",
+   "label": "23 Oct 19:26, Moonwalk Par 3's",
+   "date": "2026-10-23",
+   "start": "2026-10-23T19:26:27",
+   "end": "2026-10-23T19:26:57",
+   "course_key": "LunarPar3_gsp",
+   "course": "Moonwalk Par 3's",
+   "holes_played": 1,
+   "players": [
+    {
+     "name": "Adit Whorra",
+     "total": 2,
+     "to_par": -1,
+     "holes_played": 1,
+     "holes_out": 1
+    },
+    {
+     "name": "Shiv Whorra",
+     "total": 2,
+     "to_par": -1,
+     "holes_played": 1,
+     "holes_out": 1
+    }
+   ],
+   "test": true,
+   "reasons": [
+    "only 1 hole",
+    "launch numbers are whole numbers (4 of 4 ball speeds), typed rather than measured",
+    "1 hole played; a round needs 9 or more"
+   ],
+   "notes": [
+    "23 Oct 19:26, Moonwalk Par 3's: test data -- only 1 hole; launch numbers are whole numbers (4 of 4 ball speeds), typed rather than measured."
+   ]
+  },
+  {
+   "id": "bf108dfe-8492-45d4-9079-091c81b6d49c",
+   "label": "23 Oct 19:19, Backwoods Chip n Putt",
+   "date": "2026-10-23",
+   "start": "2026-10-23T19:19:12",
+   "end": "2026-10-23T19:19:12",
+   "course_key": "BackwoodsPar3_gsp",
+   "course": "Backwoods Chip n Putt",
+   "holes_played": 1,
+   "players": [
+    {
+     "name": "Shiv Whorra",
+     "total": 1,
+     "to_par": -2,
+     "holes_played": 1,
+     "holes_out": 0
+    }
+   ],
+   "test": true,
+   "reasons": [
+    "only 1 hole",
+    "1 hole played; a round needs 9 or more",
+    "Shiv Whorra did not finish hole 1"
+   ],
+   "notes": [
+    "23 Oct 19:19, Backwoods Chip n Putt: test data -- only 1 hole.",
+    "Shiv Whorra, 23 Oct 19:19, Backwoods Chip n Putt, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
+   ]
+  },
+  {
+   "id": "e67c7956-cafc-4741-9b3f-012815266e56",
+   "label": "23 Oct 15:29, Backwoods Chip n Putt",
+   "date": "2026-10-23",
+   "start": "2026-10-23T15:29:48",
+   "end": "2026-10-23T15:29:48",
+   "course_key": "BackwoodsPar3_gsp",
+   "course": "Backwoods Chip n Putt",
+   "holes_played": 1,
+   "players": [
+    {
+     "name": "Shiv Whorra",
+     "total": 1,
+     "to_par": -2,
+     "holes_played": 1,
+     "holes_out": 0
+    }
+   ],
+   "test": true,
+   "reasons": [
+    "only 1 hole",
+    "1 hole played; a round needs 9 or more",
+    "Shiv Whorra did not finish hole 1"
+   ],
+   "notes": [
+    "23 Oct 15:29, Backwoods Chip n Putt: test data -- only 1 hole.",
+    "Shiv Whorra, 23 Oct 15:29, Backwoods Chip n Putt, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
+   ]
+  },
+  {
+   "id": "8e7ffdb5-48a9-43a4-b8ea-536259ef8ecf",
+   "label": "23 Oct 15:26, Backwoods Chip n Putt",
+   "date": "2026-10-23",
+   "start": "2026-10-23T15:26:29",
+   "end": "2026-10-23T15:26:29",
+   "course_key": "BackwoodsPar3_gsp",
+   "course": "Backwoods Chip n Putt",
+   "holes_played": 1,
+   "players": [
+    {
+     "name": "Shiv Whorra",
+     "total": 1,
+     "to_par": -2,
+     "holes_played": 1,
+     "holes_out": 0
+    }
+   ],
+   "test": true,
+   "reasons": [
+    "only 1 hole",
+    "1 hole played; a round needs 9 or more",
+    "Shiv Whorra did not finish hole 1"
+   ],
+   "notes": [
+    "23 Oct 15:26, Backwoods Chip n Putt: test data -- only 1 hole.",
+    "Shiv Whorra, 23 Oct 15:26, Backwoods Chip n Putt, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
+   ]
+  },
+  {
+   "id": "1dfcf853-4704-4032-b340-c41bc55ef2eb",
+   "label": "23 Oct 15:15, Backwoods Chip n Putt",
+   "date": "2026-10-23",
+   "start": "2026-10-23T15:15:58",
+   "end": "2026-10-23T15:23:55",
+   "course_key": "BackwoodsPar3_gsp",
+   "course": "Backwoods Chip n Putt",
+   "holes_played": 1,
+   "players": [
+    {
+     "name": "Shiv Whorra",
+     "total": 7,
+     "to_par": 4,
+     "holes_played": 1,
+     "holes_out": 0
+    }
+   ],
+   "test": true,
+   "reasons": [
+    "only 1 hole",
+    "launch numbers are whole numbers (9 of 10 ball speeds), typed rather than measured",
+    "1 hole played; a round needs 9 or more",
+    "Shiv Whorra did not finish hole 1"
+   ],
+   "notes": [
+    "23 Oct 15:15, Backwoods Chip n Putt: test data -- only 1 hole; launch numbers are whole numbers (9 of 10 ball speeds), typed rather than measured.",
+    "Shiv Whorra, 23 Oct 15:15, Backwoods Chip n Putt, hole 1: the last counted stroke (7) did not hole out, so the hole is unfinished; the card shows 7.",
+    "Shiv Whorra, 23 Oct 15:15, Backwoods Chip n Putt, hole 1: no entry for stroke(s) 4, 5."
+   ]
+  },
+  {
+   "id": "501d7fe1-882a-419b-8e54-2f217448f085",
+   "label": "23 Oct 15:12, Backwoods Chip n Putt",
+   "date": "2026-10-23",
+   "start": "2026-10-23T15:12:58",
+   "end": "2026-10-23T15:12:58",
+   "course_key": "BackwoodsPar3_gsp",
+   "course": "Backwoods Chip n Putt",
+   "holes_played": 1,
+   "players": [
+    {
+     "name": "Shiv Whorra",
+     "total": 1,
+     "to_par": -2,
+     "holes_played": 1,
+     "holes_out": 0
+    }
+   ],
+   "test": true,
+   "reasons": [
+    "only 1 hole",
+    "1 hole played; a round needs 9 or more",
+    "Shiv Whorra did not finish hole 1"
+   ],
+   "notes": [
+    "23 Oct 15:12, Backwoods Chip n Putt: test data -- only 1 hole.",
+    "Shiv Whorra, 23 Oct 15:12, Backwoods Chip n Putt, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
+   ]
+  },
+  {
+   "id": "27092d48-423e-4cc7-99f1-9e39c0f5ac4d",
+   "label": "23 Oct 15:05, Backwoods Chip n Putt",
+   "date": "2026-10-23",
+   "start": "2026-10-23T15:05:47",
+   "end": "2026-10-23T15:08:44",
+   "course_key": "BackwoodsPar3_gsp",
+   "course": "Backwoods Chip n Putt",
+   "holes_played": 2,
+   "players": [
+    {
+     "name": "Shiv Whorra",
+     "total": 5,
+     "to_par": -1,
+     "holes_played": 2,
+     "holes_out": 1
+    }
+   ],
+   "test": false,
+   "reasons": [
+    "2 holes played; a round needs 9 or more",
+    "Shiv Whorra did not finish hole 2"
+   ],
+   "notes": [
+    "Shiv Whorra, 23 Oct 15:05, Backwoods Chip n Putt, hole 2: the last counted stroke (2) did not hole out, so the hole is unfinished; the card shows 2.",
+    "Shiv Whorra, 23 Oct 15:05, Backwoods Chip n Putt, hole 2: stroke 1 is flagged holed and gimme with the ball 55.3 yd (166 ft) from the pin, but play went on to stroke 2. Scored by the rule as 2; if that stroke ended the hole it is 1."
+   ]
+  },
+  {
+   "id": "a1ff1641-8102-4683-8bad-419685dd9fe5",
+   "label": "23 Oct 14:51, Backwoods Chip n Putt",
+   "date": "2026-10-23",
+   "start": "2026-10-23T14:51:17",
+   "end": "2026-10-23T14:51:17",
+   "course_key": "BackwoodsPar3_gsp",
+   "course": "Backwoods Chip n Putt",
+   "holes_played": 1,
+   "players": [
+    {
+     "name": "Shiv Whorra",
+     "total": 1,
+     "to_par": -2,
+     "holes_played": 1,
+     "holes_out": 0
+    }
+   ],
+   "test": true,
+   "reasons": [
+    "only 1 hole",
+    "1 hole played; a round needs 9 or more",
+    "Shiv Whorra did not finish hole 1"
+   ],
+   "notes": [
+    "23 Oct 14:51, Backwoods Chip n Putt: test data -- only 1 hole.",
+    "Shiv Whorra, 23 Oct 14:51, Backwoods Chip n Putt, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
+   ]
+  },
+  {
+   "id": "2499580d-4e00-4d2b-acbf-baf682829345",
+   "label": "23 Oct 14:44, Backwoods Chip n Putt",
+   "date": "2026-10-23",
+   "start": "2026-10-23T14:44:43",
+   "end": "2026-10-23T14:44:43",
+   "course_key": "BackwoodsPar3_gsp",
+   "course": "Backwoods Chip n Putt",
+   "holes_played": 1,
+   "players": [
+    {
+     "name": "Shiv Whorra",
+     "total": 1,
+     "to_par": -2,
+     "holes_played": 1,
+     "holes_out": 0
+    }
+   ],
+   "test": true,
+   "reasons": [
+    "only 1 hole",
+    "1 hole played; a round needs 9 or more",
+    "Shiv Whorra did not finish hole 1"
+   ],
+   "notes": [
+    "23 Oct 14:44, Backwoods Chip n Putt: test data -- only 1 hole.",
+    "Shiv Whorra, 23 Oct 14:44, Backwoods Chip n Putt, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
+   ]
+  },
+  {
+   "id": "bc7aa1ba-d8b5-4c73-a106-40eaed12388f",
+   "label": "23 Oct 13:26, Augusta National",
+   "date": "2026-10-23",
+   "start": "2026-10-23T13:26:28",
+   "end": "2026-10-23T13:26:28",
+   "course_key": "georgiacc_v2_gsp",
+   "course": "Augusta National",
+   "holes_played": 1,
+   "players": [
+    {
+     "name": "Shiv Whorra",
+     "total": 1,
+     "to_par": -3,
+     "holes_played": 1,
+     "holes_out": 0
+    }
+   ],
+   "test": true,
+   "reasons": [
+    "only 1 hole",
+    "1 hole played; a round needs 9 or more",
+    "Shiv Whorra did not finish hole 1"
+   ],
+   "notes": [
+    "23 Oct 13:26, Augusta National: test data -- only 1 hole.",
+    "Shiv Whorra, 23 Oct 13:26, Augusta National, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
+   ]
+  },
+  {
+   "id": "fbb1c0d4-93b0-47ba-a6c1-3f41800b4297",
+   "label": "23 Oct 13:17, Backwoods Chip n Putt",
+   "date": "2026-10-23",
+   "start": "2026-10-23T13:17:04",
+   "end": "2026-10-23T13:17:04",
+   "course_key": "BackwoodsPar3_gsp",
+   "course": "Backwoods Chip n Putt",
+   "holes_played": 1,
+   "players": [
+    {
+     "name": "Shiv Whorra",
+     "total": 1,
+     "to_par": -2,
+     "holes_played": 1,
+     "holes_out": 0
+    }
+   ],
+   "test": true,
+   "reasons": [
+    "only 1 hole",
+    "1 hole played; a round needs 9 or more",
+    "Shiv Whorra did not finish hole 1"
+   ],
+   "notes": [
+    "23 Oct 13:17, Backwoods Chip n Putt: test data -- only 1 hole.",
+    "Shiv Whorra, 23 Oct 13:17, Backwoods Chip n Putt, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
+   ]
+  },
+  {
+   "id": "30f02f8f-9396-4133-924e-4b020dac5f98",
+   "label": "23 Oct 02:19, Top of the Rock",
+   "date": "2026-10-23",
+   "start": "2026-10-23T02:19:34",
+   "end": "2026-10-23T02:19:34",
+   "course_key": "topoftherock_gsp",
+   "course": "Top of the Rock",
+   "holes_played": 2,
+   "players": [
+    {
+     "name": "Shiv Whorra",
+     "total": 7,
+     "to_par": 1,
+     "holes_played": 2,
+     "holes_out": 1
+    },
+    {
+     "name": "Adit Whorra",
+     "total": 7,
+     "to_par": 1,
+     "holes_played": 2,
+     "holes_out": 2
+    }
+   ],
+   "test": false,
+   "reasons": [
+    "2 holes played; a round needs 9 or more",
+    "Shiv Whorra did not finish hole 2"
+   ],
+   "notes": [
+    "Shiv Whorra, 23 Oct 02:19, Top of the Rock, hole 2: the last counted stroke (3) did not hole out, so the hole is unfinished; the card shows 3.",
+    "Shiv Whorra, 23 Oct 02:19, Top of the Rock, hole 2: stroke 2 is flagged holed and gimme with the ball 2.2 yd (7 ft) from the pin, but play went on to stroke 3. Scored by the rule as 3; if that stroke ended the hole it is 2.",
+    "Adit Whorra, 23 Oct 02:19, Top of the Rock, hole 1: gimme given from 9.3 ft, and the gimme entry carries its own swing (5.5 mph) rather than copying the putt before it.",
+    "Shiv Whorra, 23 Oct 02:19, Top of the Rock, hole 2, stroke 3: putter shot of 104.6 yd at 81 mph, landed in wood, mulliganed; left out of putter distances (wrong club selected in GSPro?)."
+   ]
+  }
+ ]
+}

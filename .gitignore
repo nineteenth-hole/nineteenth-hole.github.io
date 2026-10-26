@@ -1,3 +1,8 @@
 .DS_Store
 *.bak
 *.bak-*
+
+# Each re-shot course photograph keeps the frame it replaced beside it, so a bad
+# automatic choice can be put back. They are a restore source on the sim laptop,
+# not part of the site, and committing them would double the photo payload.
+course-details/*/photo.original.jpg

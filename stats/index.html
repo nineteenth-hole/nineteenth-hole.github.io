@@ -1,0 +1,763 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<meta name="robots" content="noindex,nofollow">
+<title>The Scorebook</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Archivo:wght@400;500&display=swap">
+<script>
+/* The Course Book opens dark whatever the device thinks, and remembers a viewer who
+   asked for paper. Same key, so a choice made there holds here. Set before paint. */
+(function(){
+  var kept = null;
+  try{ kept = localStorage.getItem("coursebook-theme"); }catch(e){}
+  document.documentElement.setAttribute("data-theme", kept === "light" ? "light" : "dark");
+})();
+</script>
+<style>
+/* The Course Book's tokens, unchanged: two faces, one scale, dark first, paper on request. */
+:root{
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --fs-mark:10.5px;
+  --fs-ui:13px;
+  --fs-prose:16px;
+  --fs-entry:clamp(20px,2.5vw,24px);
+  --fs-feature:clamp(25px,3.2vw,32px);
+  --fs-opener:clamp(30px,4.6vw,40px);
+  --track-mark:.16em;
+  --track-ui:.08em;
+  --track-tight:-.018em;
+
+  --paper:#0E120F;
+  --panel:#151A15;
+  --card:#151B16;
+  --ink:#E8E4D7;
+  --ink-soft:#9AA69A;
+  --rule:#2B332B;
+  --rule-soft:#222A23;
+  --band:#163326;
+  --band-ink:#EFEADC;
+  --band-soft:#A2B5A6;
+  --brass:#D4B274;
+  --brass-bright:#E3C68F;
+  --sel-bg:#D4B274;
+  --sel-ink:#121712;
+  --motif:rgba(212,178,116,.13);
+  --plate-a:#1A2F24;
+  --plate-b:#0C1611;
+  --bar-bg:#191F1A;
+  --bar-h:58px;
+  color-scheme:dark;
+}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){
+  --paper:#F7F4ED;
+  --panel:#EBE6D9;
+  --card:#FDFCF8;
+  --ink:#14251B;
+  --ink-soft:#56665A;
+  --rule:#D4CCBA;
+  --rule-soft:#E2DACA;
+  --band:#17382A;
+  --band-ink:#EEEADD;
+  --band-soft:#A9BCAE;
+  --brass:#7E5E22;
+  --brass-bright:#9A7533;
+  --sel-bg:#17382A;
+  --sel-ink:#F3EFE3;
+  --motif:rgba(201,164,94,.15);
+  --plate-a:#1C3728;
+  --plate-b:#102017;
+  --bar-bg:#FAF8F2;
+  color-scheme:light;
+}}
+:root[data-theme="light"]{
+  --paper:#F7F4ED;
+  --panel:#EBE6D9;
+  --card:#FDFCF8;
+  --ink:#14251B;
+  --ink-soft:#56665A;
+  --rule:#D4CCBA;
+  --rule-soft:#E2DACA;
+  --band:#17382A;
+  --band-ink:#EEEADD;
+  --band-soft:#A9BCAE;
+  --brass:#7E5E22;
+  --brass-bright:#9A7533;
+  --sel-bg:#17382A;
+  --sel-ink:#F3EFE3;
+  --motif:rgba(201,164,94,.15);
+  --plate-a:#1C3728;
+  --plate-b:#102017;
+  --bar-bg:#FAF8F2;
+  color-scheme:light;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + var(--bar-h) + 18px);
+  -webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:var(--fs-prose);
+  line-height:1.5}
+h1,h2,h3{margin:0;font-weight:400;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+img{display:block;max-width:100%}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--brass-bright);outline-offset:3px}
+.sheet{max-width:1180px;margin-inline:auto;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px))}
+.mark{font-size:var(--fs-mark);letter-spacing:var(--track-mark);text-transform:uppercase}
+.soft{color:var(--ink-soft)}
+.num{font-variant-numeric:tabular-nums}
+
+/* ---------- masthead: the Course Book's band ---------- */
+.cover{position:relative;overflow:hidden;background:var(--band);color:var(--band-ink)}
+.cover::before{content:"";position:absolute;inset:-220% -12% -220% 34%;pointer-events:none;
+  background:repeating-radial-gradient(ellipse 62% 40% at 72% 52%,var(--motif) 0 1px,transparent 1px 21px)}
+.cover-in{position:relative;padding-block:11px 14px;display:flex;align-items:flex-end;
+  justify-content:space-between;gap:12px}
+.cover-t{min-width:0}
+.runhead{display:flex;flex-wrap:wrap;gap:4px 14px;color:var(--band-soft)}
+.runhead a{text-decoration:none;border-bottom:1px solid rgba(239,234,220,.35)}
+.runhead a:hover{color:var(--band-ink)}
+.cover h1{font-family:var(--serif);font-size:var(--fs-entry);line-height:1.12;
+  letter-spacing:var(--track-tight);margin-top:4px}
+.theme{flex:none;min-height:40px;padding:0 14px;border:1px solid rgba(239,234,220,.55);border-radius:999px;
+  background:transparent;color:var(--band-ink);font:500 var(--fs-ui)/1 var(--sans);letter-spacing:var(--track-ui);
+  text-transform:uppercase;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.theme:hover{border-color:var(--band-ink)}
+
+/* ---------- the bar: where to go, and how fresh it is ---------- */
+.bar{position:sticky;top:0;z-index:20;background:var(--bar-bg);border-bottom:1px solid var(--rule);
+  padding-top:env(safe-area-inset-top,0px)}
+.bar-in{display:flex;align-items:center;gap:6px 16px;min-height:var(--bar-h);flex-wrap:wrap;padding-block:8px}
+.jump{display:flex;gap:6px;flex-wrap:wrap;min-width:0}
+.jump a{display:inline-flex;align-items:center;min-height:40px;padding:0 13px;border:1px solid var(--rule);
+  border-radius:999px;text-decoration:none;font:500 var(--fs-ui)/1 var(--sans);letter-spacing:var(--track-ui);
+  text-transform:uppercase;white-space:nowrap}
+.jump a:hover{border-color:var(--brass)}
+.jump a[aria-current="page"]{background:var(--sel-bg);border-color:var(--sel-bg);color:var(--sel-ink)}
+.fresh{margin-left:auto;color:var(--ink-soft);font-variant-numeric:tabular-nums}
+/* a phone gets one row of links that scrolls sideways inside the bar, not a bar two rows deep */
+@media (max-width:620px){
+  .fresh{display:none}
+  .bar-in{flex-wrap:nowrap;padding-right:0}
+  .jump{flex:1 1 auto;flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;
+    padding-right:16px}
+  .jump::-webkit-scrollbar{display:none}
+  .jump a{padding:0 12px}
+}
+
+/* ---------- section openers, as in the book ---------- */
+.group{margin-top:clamp(36px,6vw,68px)}
+.group:first-child{margin-top:clamp(24px,4vw,40px)}
+.opener{border-top:2px solid var(--ink);padding-top:12px;display:flex;align-items:baseline;
+  justify-content:space-between;gap:6px 16px;flex-wrap:wrap}
+.opener-t{display:flex;align-items:baseline;gap:clamp(10px,1.4vw,18px);min-width:0}
+.opener-i{flex:none;font-family:var(--serif);font-size:var(--fs-opener);line-height:1.08;color:var(--brass);opacity:.75}
+.opener h2{font-family:var(--serif);font-size:var(--fs-opener);line-height:1.08;letter-spacing:var(--track-tight)}
+.opener-n{color:var(--brass);font-variant-numeric:tabular-nums;white-space:nowrap}
+.gloss{font-family:var(--serif);font-size:var(--fs-prose);line-height:1.45;color:var(--ink-soft);
+  max-width:60ch;margin-top:9px}
+
+.rack{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));
+  gap:clamp(16px,2.4vw,28px);margin-top:clamp(18px,2.6vw,28px)}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:2px;min-width:0}
+.card-in{padding:16px 17px 18px}
+.name{font-family:var(--serif);font-size:var(--fs-entry);line-height:1.14;letter-spacing:var(--track-tight);
+  overflow-wrap:anywhere}
+.eyebrow{display:flex;flex-wrap:wrap;gap:2px 10px;color:var(--brass);margin-bottom:7px}
+.eyebrow .soft{color:var(--ink-soft)}
+.meta{font-size:var(--fs-ui);color:var(--ink-soft);line-height:1.4;margin-top:5px}
+.meta .sep{opacity:.5;padding-inline:5px}
+
+/* ---------- round cards ---------- */
+a.round{display:flex;flex-direction:column;text-decoration:none;transition:border-color .15s}
+a.round:hover{border-color:var(--brass)}
+.who{list-style:none;margin:14px 0 0;padding:0;border-top:1px solid var(--rule-soft)}
+.who li{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding-block:8px;
+  border-bottom:1px solid var(--rule-soft);font-size:var(--fs-ui)}
+.who .pn{min-width:0;overflow-wrap:anywhere}
+.who .ps{flex:none;font-variant-numeric:tabular-nums;white-space:nowrap}
+.who .ps b{font-weight:500;font-size:var(--fs-prose)}
+.why{font-size:var(--fs-ui);color:var(--ink-soft);line-height:1.4;margin-top:10px}
+.open-card{margin-top:auto;padding-top:12px;color:var(--brass)}
+
+/* ---------- the round itself ---------- */
+.back{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:18px;text-decoration:none;
+  color:var(--brass)}
+.back:hover{text-decoration:underline;text-underline-offset:4px}
+.plate{margin-top:8px;aspect-ratio:800/280;max-height:280px;width:100%;overflow:hidden;
+  background:linear-gradient(165deg,var(--plate-a),var(--plate-b));border:1px solid var(--rule);border-radius:2px}
+.plate img{width:100%;height:100%;object-fit:cover}
+.rhead{margin-top:14px}
+.rhead h2{font-family:var(--serif);font-size:var(--fs-feature);line-height:1.1;letter-spacing:var(--track-tight);
+  overflow-wrap:anywhere}
+.rhead .eyebrow{margin-bottom:5px}
+.pcard{margin-top:clamp(18px,2.6vw,28px)}
+.phead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 16px}
+.ptotal{font-variant-numeric:tabular-nums;white-space:nowrap}
+.ptotal b{font-family:var(--serif);font-size:var(--fs-feature);font-weight:400;line-height:1}
+.ptotal span{color:var(--brass);margin-left:6px;font-size:var(--fs-prose)}
+.facts{display:flex;flex-wrap:wrap;gap:2px 14px;margin-top:6px;font-size:var(--fs-ui);color:var(--ink-soft);
+  font-variant-numeric:tabular-nums}
+.facts b{color:var(--ink);font-weight:500}
+
+/* ---------- tables: wide ones scroll inside their own box, never the page ---------- */
+.tbox{margin-top:14px;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;
+  border:1px solid var(--rule);border-radius:2px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:var(--fs-ui);font-variant-numeric:tabular-nums}
+th,td{padding:9px 10px;border-bottom:1px solid var(--rule-soft);white-space:nowrap}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+thead th{font-weight:500;font-size:var(--fs-mark);letter-spacing:var(--track-mark);text-transform:uppercase;
+  color:var(--ink-soft);text-align:left;border-bottom:1px solid var(--rule)}
+td.r,th.r{text-align:right}
+td.c,th.c{text-align:center}
+.wrap{white-space:normal;min-width:9em}
+
+/* the scorecard: a green header band, par in brass, the row label pinned left */
+.sc th,.sc td{text-align:center;min-width:42px;padding:8px 6px}
+.sc thead th{background:var(--band);color:var(--band-ink);border-bottom:0;letter-spacing:var(--track-ui)}
+.sc th[scope="row"]{position:sticky;left:0;z-index:1;background:var(--card);text-align:left;
+  padding-left:12px;padding-right:12px;min-width:84px;border-right:1px solid var(--rule);
+  font-weight:500;font-size:var(--fs-mark);letter-spacing:var(--track-mark);text-transform:uppercase;color:var(--ink-soft)}
+.sc thead th:first-child{position:sticky;left:0;z-index:2;background:var(--band);text-align:left;padding-left:12px}
+.sc .tot{border-left:1px solid var(--rule);font-weight:500}
+.sc thead .tot{border-left-color:rgba(239,234,220,.25)}
+.sc .par td{color:var(--brass)}
+.sc .score td{font-size:var(--fs-prose)}
+.sc .run td{color:var(--ink-soft)}
+.mk{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;position:relative}
+.mk.birdie{border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--brass)}
+.mk.eagle{border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--brass),inset 0 0 0 4px var(--card),inset 0 0 0 5.5px var(--brass)}
+.mk.bogey{box-shadow:inset 0 0 0 1px var(--ink-soft)}
+.mk.double{box-shadow:inset 0 0 0 1px var(--ink-soft),inset 0 0 0 4px var(--card),inset 0 0 0 5px var(--ink-soft)}
+.mk sup{position:absolute;top:-2px;right:-6px;font-size:11px;color:var(--brass);line-height:1}
+.key{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin-top:10px;font-size:var(--fs-ui);
+  color:var(--ink-soft)}
+.key span{display:inline-flex;align-items:center;gap:6px}
+.key .mk{width:22px;height:22px;font-size:11px;font-style:normal;color:var(--ink)}
+
+/* shot by shot */
+details.shots{margin-top:12px;border-top:1px solid var(--rule-soft)}
+details.shots summary{display:flex;align-items:center;gap:8px;min-height:44px;cursor:pointer;color:var(--brass);
+  list-style:none}
+details.shots summary::-webkit-details-marker{display:none}
+details.shots summary::before{content:"+";display:inline-flex;width:18px;justify-content:center;font-size:16px}
+details.shots[open] summary::before{content:"\2212"}
+.hole-h{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;margin-top:12px;padding-bottom:5px;
+  border-bottom:1px solid var(--rule-soft)}
+.hole-h b{font-family:var(--serif);font-weight:400;font-size:18px}
+ol.sl{list-style:none;margin:0;padding:0}
+ol.sl li{display:grid;grid-template-columns:26px 40px minmax(0,1fr);gap:4px 8px;padding:7px 0;
+  border-bottom:1px solid var(--rule-soft);font-size:var(--fs-ui);font-variant-numeric:tabular-nums}
+ol.sl .sn{color:var(--ink-soft)}
+ol.sl .cl{font-weight:500}
+ol.sl .ds{min-width:0;overflow-wrap:anywhere}
+ol.sl li.mull .cl,ol.sl li.mull .ds .what{text-decoration:line-through;text-decoration-color:var(--ink-soft);opacity:.7}
+.pill{display:inline-block;margin-left:6px;padding:1px 7px;border:1px solid var(--rule);border-radius:999px;
+  font-size:var(--fs-mark);letter-spacing:var(--track-ui);text-transform:uppercase;color:var(--ink-soft);
+  text-decoration:none;white-space:nowrap}
+.pill.gold{border-color:var(--brass);color:var(--brass)}
+
+/* ---------- players ---------- */
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(132px,46%),1fr));margin-top:14px;
+  border-top:1px solid var(--rule-soft);border-left:1px solid var(--rule-soft)}
+.tile{padding:11px 12px 12px;min-width:0;border-right:1px solid var(--rule-soft);border-bottom:1px solid var(--rule-soft)}
+.tile .mark{color:var(--ink-soft);display:block}
+.tile b{display:block;margin-top:4px;font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.05;
+  font-variant-numeric:tabular-nums}
+.tile i{display:block;margin-top:4px;font-style:normal;font-size:var(--fs-ui);color:var(--ink-soft);line-height:1.3;
+  overflow-wrap:anywhere}
+.sub-h{margin-top:18px;color:var(--brass)}
+@media (max-width:480px){.clabel{display:none}th,td{padding-left:7px;padding-right:7px}}
+.empty{margin-top:12px;font-size:var(--fs-ui);color:var(--ink-soft);line-height:1.45}
+
+/* ---------- leaderboards ---------- */
+.board h3{font-family:var(--serif);font-size:var(--fs-entry);line-height:1.15;letter-spacing:var(--track-tight)}
+.board .gloss{margin-top:4px;font-size:var(--fs-ui);font-family:var(--sans)}
+.board td.rank{color:var(--brass);width:2em}
+.board tr.lead td{font-weight:500}
+.board a{text-decoration:none;border-bottom:1px solid var(--rule)}
+.board a:hover{border-bottom-color:var(--brass)}
+
+/* ---------- notes ---------- */
+.notes{margin:16px 0 0;padding:0;list-style:none;max-width:78ch}
+.notes li{position:relative;padding:10px 0 10px 22px;border-bottom:1px solid var(--rule-soft);
+  font-size:var(--fs-ui);line-height:1.5}
+.notes li::before{content:"";position:absolute;left:4px;top:17px;width:6px;height:6px;border-radius:50%;
+  background:var(--brass)}
+details.rules{margin-top:14px;max-width:78ch}
+details.rules summary{min-height:44px;display:flex;align-items:center;cursor:pointer;color:var(--brass)}
+details.rules ul{margin:0;padding-left:20px;font-size:var(--fs-ui);color:var(--ink-soft);line-height:1.5}
+details.rules li{margin-bottom:6px}
+
+.status-msg{margin-top:40px;font-family:var(--serif);font-size:var(--fs-entry);color:var(--ink-soft)}
+.status-msg small{display:block;margin-top:8px;font-family:var(--sans);font-size:var(--fs-ui)}
+
+.colophon{margin-top:clamp(48px,7vw,88px);border-top:1px solid var(--rule)}
+.colophon-in{padding-block:22px calc(34px + env(safe-area-inset-bottom,0px));display:flex;flex-wrap:wrap;
+  gap:6px 18px;justify-content:space-between;color:var(--ink-soft)}
+
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{.bar,.theme{display:none}}
+</style>
+</head>
+<body>
+
+<header class="cover">
+  <div class="sheet cover-in">
+    <div class="cover-t">
+      <p class="runhead mark"><span>GSPro rounds</span><a href="../">The Course Book</a></p>
+      <h1>The Scorebook</h1>
+    </div>
+    <button class="theme" id="theme" type="button">Light</button>
+  </div>
+</header>
+
+<nav class="bar" aria-label="Sections">
+  <div class="sheet bar-in">
+    <div class="jump">
+      <a href="#rounds" data-sec="rounds">Rounds</a>
+      <a href="#players" data-sec="players">Players</a>
+      <a href="#boards" data-sec="boards">Leaderboards</a>
+      <a href="#notes" data-sec="notes">Notes</a>
+    </div>
+    <p class="fresh mark" id="fresh"></p>
+  </div>
+</nav>
+
+<main class="sheet" id="app">
+  <p class="status-msg">Reading the card&hellip;</p>
+</main>
+
+<footer class="colophon">
+  <div class="sheet colophon-in mark">
+    <span id="colo">Drawn from GSPro&rsquo;s own round file</span>
+    <span>Private &middot; not linked from the Course Book</span>
+  </div>
+</footer>
+
+<script>
+"use strict";
+(function(){
+  var app = document.getElementById("app");
+  var DATA = null;
+  var MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  var ROMAN = ["I","II","III","IV","V"];
+
+  /* ---------- light or dark, shared with the Course Book ---------- */
+  var THEME_KEY = "coursebook-theme";
+  var themeBtn = document.getElementById("theme");
+  function currentTheme(){
+    return document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark";
+  }
+  function showTheme(){
+    var light = currentTheme() === "light";
+    themeBtn.textContent = light ? "Dark" : "Light";
+    themeBtn.setAttribute("aria-label", light ? "Switch to the dark page" : "Switch to the light page");
+  }
+  themeBtn.addEventListener("click", function(){
+    var next = currentTheme() === "light" ? "dark" : "light";
+    document.documentElement.setAttribute("data-theme", next);
+    try{ localStorage.setItem(THEME_KEY, next); }catch(e){}
+    showTheme();
+  });
+  showTheme();
+
+  /* ---------- small formatters ---------- */
+  function esc(s){
+    return String(s === null || s === undefined ? "" : s).replace(/[&<>"']/g, function(c){
+      return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c];
+    });
+  }
+  function isNum(x){ return typeof x === "number" && isFinite(x); }
+  function fmtDate(iso, year){
+    if(!iso) return "";
+    var p = iso.slice(0,10).split("-");
+    return Number(p[2]) + " " + MONTHS[Number(p[1]) - 1] + (year ? " " + p[0] : "");
+  }
+  function fmtTime(iso){ return iso ? iso.slice(11,16) : ""; }
+  function signed(x, dp){
+    if(!isNum(x)) return "–";
+    var s = dp ? Math.abs(x).toFixed(dp) : String(Math.abs(x));
+    if(x > 0) return "+" + s;
+    if(x < 0) return "−" + s;
+    return dp ? s : "E";
+  }
+  function toPar(n){ return signed(n, 0); }
+  function dist(yards){
+    if(!isNum(yards)) return "–";
+    return yards < 10 ? Math.round(yards * 3) + " ft" : Math.round(yards) + " yd";
+  }
+  function feet(yards){ return isNum(yards) ? Math.round(yards * 3) + " ft" : "–"; }
+  function yd(x){
+    if(!isNum(x)) return "–";
+    return (x >= 10 ? Math.round(x) : x.toFixed(1)) + " yd";
+  }
+  function dec(x, dp){ return isNum(x) ? x.toFixed(dp) : "–"; }
+  function plural(n, one, many){ return n + " " + (n === 1 ? one : (many || one + "s")); }
+  function clubName(c){
+    var named = {DR:"Driver", PW:"Pitching wedge", GW:"Gap wedge", SW:"Sand wedge", LW:"Lob wedge", PT:"Putter"};
+    if(named[c]) return named[c];
+    var m = /^([IWH])(\d)$/.exec(c || "");
+    return m ? m[2] + " " + {I:"iron", W:"wood", H:"hybrid"}[m[1]] : (c || "?");
+  }
+  function roundById(id){
+    for(var i = 0; i < DATA.rounds.length; i++) if(DATA.rounds[i].id === id) return DATA.rounds[i];
+    return null;
+  }
+  function roundHref(id){ return "#round/" + encodeURIComponent(id); }
+
+  function opener(id, i, title, count, gloss){
+    return '<section class="group" id="' + id + '" aria-labelledby="' + id + '-h">' +
+      '<header class="opener"><div class="opener-t"><span class="opener-i" aria-hidden="true">' + ROMAN[i] +
+      '</span><h2 id="' + id + '-h">' + esc(title) + '</h2></div>' +
+      (count ? '<span class="opener-n mark">' + esc(count) + '</span>' : "") + '</header>' +
+      (gloss ? '<p class="gloss">' + gloss + '</p>' : "");
+  }
+
+  /* ---------- I. rounds ---------- */
+  // Only proper rounds reach the JSON's "rounds": 9 holes or more, every hole finished by everyone.
+  function roundCard(r){
+    var who = r.players.map(function(p){
+      return '<li><span class="pn">' + esc(p.name) + '</span><span class="ps"><b>' + p.total +
+        '</b> <span class="soft">' + toPar(p.to_par) + '</span></span></li>';
+    }).join("");
+    return '<a class="card round" href="' + roundHref(r.id) + '">' +
+      '<div class="card-in" style="display:flex;flex-direction:column;height:100%">' +
+      '<p class="eyebrow mark"><span>' + esc(fmtDate(r.date, true)) + '</span><span class="soft">' +
+      esc(fmtTime(r.start)) + '</span></p>' +
+      '<h3 class="name">' + esc(r.course) + '</h3>' +
+      '<p class="meta num">' + (r.course_holes ? r.holes_played + " of " + r.course_holes + " holes" :
+        plural(r.holes_played, "hole")) + '<span class="sep">&middot;</span>par ' + r.par +
+      (r.location ? '<span class="sep">&middot;</span>' + esc(r.location) : "") + '</p>' +
+      '<ul class="who">' + who + '</ul>' +
+      '<p class="open-card mark">Open the card &rarr;</p>' +
+      '</div></a>';
+  }
+
+  function roundsSection(){
+    var n = DATA.rounds.length;
+    var body = n ? '<div class="rack">' + DATA.rounds.map(roundCard).join("") + '</div>' :
+      '<p class="empty">Rounds appear here once a full 9 or 18 is played.</p>';
+    return opener("rounds", 0, "Rounds", n ? plural(n, "round") : "",
+      n ? "Every full round, newest first. Open one for the hole-by-hole card and every shot." : "") +
+      body + '</section>';
+  }
+
+  /* ---------- the card for one round ---------- */
+  function markClass(toPar){
+    if(!isNum(toPar)) return "";
+    if(toPar <= -2) return "eagle";
+    if(toPar === -1) return "birdie";
+    if(toPar === 1) return "bogey";
+    if(toPar >= 2) return "double";
+    return "par";
+  }
+  var MARK_WORD = {eagle:"eagle or better", birdie:"birdie", par:"par", bogey:"bogey", double:"double bogey or worse"};
+
+  function scorecard(r, p){
+    var byHole = {};
+    p.holes.forEach(function(h){ byHole[h.n] = h; });
+    var holes = r.holes.map(function(h){ return h.n; });
+    var front = holes.filter(function(n){ return n <= 9; });
+    var back = holes.filter(function(n){ return n > 9; });
+    var split = front.length && back.length;
+    // columns: hole numbers, with OUT / IN subtotals only when both nines were played
+    var cols = [];
+    front.forEach(function(n){ cols.push({n:n}); });
+    if(split) cols.push({sum:front, label:"Out"});
+    back.forEach(function(n){ cols.push({n:n}); });
+    if(split) cols.push({sum:back, label:"In"});
+    cols.push({sum:holes, label:"Tot", tot:true});
+
+    function parOf(n){ var h = byHole[n]; if(h) return h.par; for(var i = 0; i < r.holes.length; i++) if(r.holes[i].n === n) return r.holes[i].par; return null; }
+    function sum(list, f){
+      var s = 0, any = false;
+      list.forEach(function(n){ var v = f(n); if(isNum(v)){ s += v; any = true; } });
+      return any ? s : null;
+    }
+    var running = 0, runs = {};
+    holes.forEach(function(n){ var h = byHole[n]; if(h && isNum(h.to_par)){ running += h.to_par; runs[n] = running; } });
+
+    function row(label, cls, cell, sumCell){
+      return '<tr class="' + cls + '"><th scope="row">' + label + '</th>' + cols.map(function(c){
+        var v = c.sum ? sumCell(c) : cell(c.n);
+        return '<td' + (c.sum ? ' class="tot"' : "") + '>' + v + '</td>';
+      }).join("") + '</tr>';
+    }
+    var dash = '<span class="soft">–</span>';
+    var head = '<tr><th scope="col">Hole</th>' + cols.map(function(c){
+      return '<th scope="col"' + (c.sum ? ' class="tot"' : "") + '>' + (c.sum ? c.label : c.n) + '</th>';
+    }).join("") + '</tr>';
+    var body =
+      row("Par", "par", function(n){ var v = parOf(n); return isNum(v) ? v : dash; },
+        function(c){ var v = sum(c.sum, function(n){ return byHole[n] ? parOf(n) : null; }); return isNum(v) ? v : dash; }) +
+      row("Score", "score", function(n){
+          var h = byHole[n];
+          if(!h) return dash;
+          var k = markClass(h.to_par);
+          return '<span class="mk ' + k + '" title="' + esc(MARK_WORD[k] || "") + (h.holed_out ? "" : ", not holed out") +
+            '">' + h.strokes + (h.holed_out ? "" : '<sup aria-label="not holed out">*</sup>') + '</span>';
+        },
+        function(c){ var v = sum(c.sum, function(n){ return byHole[n] ? byHole[n].strokes : null; }); return isNum(v) ? v : dash; }) +
+      row("To par", "run", function(n){ return n in runs ? toPar(runs[n]) : dash; },
+        function(c){ var v = sum(c.sum, function(n){ return byHole[n] ? byHole[n].to_par : null; }); return isNum(v) ? toPar(v) : dash; }) +
+      row("Putts", "", function(n){ var h = byHole[n]; return h ? h.putts : dash; },
+        function(c){ var v = sum(c.sum, function(n){ return byHole[n] ? byHole[n].putts : null; }); return isNum(v) ? v : dash; }) +
+      row("Mulligans", "", function(n){ var h = byHole[n]; return h && h.mulligans ? h.mulligans : dash; },
+        function(c){ var v = sum(c.sum, function(n){ return byHole[n] ? byHole[n].mulligans : null; }); return v ? v : dash; }) +
+      row("Gimme", "", function(n){
+          var h = byHole[n];
+          return h && h.gimme ? (isNum(h.gimme_ft) ? Math.round(h.gimme_ft) + "′" : "✓") : dash;
+        },
+        function(c){ var v = sum(c.sum, function(n){ return byHole[n] && byHole[n].gimme ? 1 : 0; }); return v ? v : dash; });
+    return '<div class="tbox"><table class="sc"><caption class="mark" style="position:absolute;left:-9999px">' +
+      esc(p.name) + ' scorecard</caption><thead>' + head + '</thead><tbody>' + body + '</tbody></table></div>';
+  }
+
+  function shotLine(s){
+    var what, bits = [];
+    if(s.copy){
+      what = "conceded from " + dist(s.left);
+    }else if(s.putt){
+      what = (isNum(s.total) ? dist(s.total) + " putt" : "putt") + (isNum(s.from) ? " from " + dist(s.from) : "");
+    }else{
+      what = yd(s.total) + (isNum(s.from) ? " from " + dist(s.from) : "");
+    }
+    var after = s.holed ? "" : (isNum(s.left) ? " → " + dist(s.left) + " left" : "");
+    if(s.landed && !s.putt && !s.copy) bits.push('<span class="soft">landed ' + esc(s.landed) + '</span>');
+    if(isNum(s.speed) && !s.copy) bits.push('<span class="soft">' + Math.round(s.speed) + ' mph</span>');
+    var pills = "";
+    if(s.holed && !s.gimme) pills += '<span class="pill gold">holed</span>';
+    if(s.gimme) pills += '<span class="pill gold">gimme</span>';
+    if(s.mulligan) pills += '<span class="pill">mulligan</span>';
+    return '<li class="' + (s.mulligan ? "mull" : "") + '"><span class="sn">' + (s.s || "") + '</span>' +
+      '<span class="cl" title="' + esc(clubName(s.club)) + '">' + esc(s.club || "?") + '</span>' +
+      '<span class="ds"><span class="what">' + esc(what + after) + '</span>' + pills +
+      (bits.length ? '<br>' + bits.join(' <span class="soft">&middot;</span> ') : "") + '</span></li>';
+  }
+
+  function shotsBlock(p){
+    var html = p.holes.map(function(h){
+      return '<div class="hole-h"><b>Hole ' + h.n + '</b><span class="mark soft">par ' + h.par + '</span>' +
+        '<span class="mark">' + h.strokes + (h.holed_out ? "" : "*") + ' · ' + toPar(h.to_par) + '</span>' +
+        (h.holed_out ? "" : '<span class="mark soft">not holed out</span>') + '</div>' +
+        '<ol class="sl">' + h.shots.map(shotLine).join("") + '</ol>';
+    }).join("");
+    return '<details class="shots"><summary class="mark">Shot by shot</summary>' + html + '</details>';
+  }
+
+  function renderRound(r){
+    var when = fmtDate(r.date, true) + ", " + fmtTime(r.start) + (r.end && r.end !== r.start ? "–" + fmtTime(r.end) : "");
+    var plate = (r.image ? '<div class="plate"><img src="../' + esc(r.image) + '" alt="" loading="lazy"></div>' : "") +
+      '<div class="rhead"><p class="eyebrow mark"><span>' + esc(when) + '</span></p><h2>' + esc(r.course) + '</h2>' +
+      '<p class="meta num">' + (r.course_holes ? r.holes_played + " of " + r.course_holes + " holes" : plural(r.holes_played, "hole")) +
+      '<span class="sep">&middot;</span>par ' + r.par + (r.location ? '<span class="sep">&middot;</span>' + esc(r.location) : "") +
+      '</p></div>';
+    var cards = r.players.map(function(p){
+      return '<article class="card pcard"><div class="card-in">' +
+        '<div class="phead"><h3 class="name">' + esc(p.name) + '</h3><p class="ptotal"><b>' + p.total +
+        '</b><span>' + toPar(p.to_par) + '</span></p></div>' +
+        '<p class="facts"><span><b>' + plural(p.holes_played, "hole") + '</b></span>' +
+        '<span><b>' + p.putts + '</b> putts</span><span><b>' + p.mulligans + '</b> mulligans</span>' +
+        '<span><b>' + p.gimmes + '</b> gimmes</span></p>' +
+        scorecard(r, p) + shotsBlock(p) + '</div></article>';
+    }).join("");
+    var key = '<p class="key"><span><i class="mk birdie">2</i>birdie</span><span><i class="mk par">3</i>par</span>' +
+      '<span><i class="mk bogey">4</i>bogey</span><span><i class="mk double">5</i>double or worse</span>' +
+      '<span>Gimme row: length conceded, in feet</span></p>';
+    var notes = r.notes || [];
+    var nb = notes.length ? '<h3 class="mark sub-h" style="margin-top:28px">Notes on this round</h3><ul class="notes">' +
+      notes.map(function(n){ return '<li>' + esc(n.replace(r.label + ", ", "").replace(r.label + ": ", "")) + '</li>'; }).join("") + '</ul>' : "";
+    app.innerHTML = '<a class="back mark" href="#rounds">&larr; All rounds</a>' + plate + key + cards + nb;
+    document.title = r.course + ", " + fmtDate(r.date) + " – The Scorebook";
+    window.scrollTo(0, 0);
+  }
+
+  /* ---------- II. players ---------- */
+  function tile(label, value, sub){
+    return '<div class="tile"><span class="mark">' + esc(label) + '</span><b>' + value + '</b>' +
+      (sub ? '<i>' + sub + '</i>' : "") + '</div>';
+  }
+  function clubTable(clubs){
+    if(!clubs.length) return '<p class="empty">No shots with a distance yet.</p>';
+    return '<div class="tbox"><table><thead><tr><th scope="col">Club</th><th scope="col" class="r">Shots</th>' +
+      '<th scope="col" class="r">Avg</th><th scope="col" class="r">Max</th><th scope="col" class="r">Ball spd</th>' +
+      '</tr></thead><tbody>' + clubs.map(function(c){
+        var isPutter = c.club === "PT";
+        return '<tr><td><b style="font-weight:500">' + esc(c.club) + '</b> <span class="soft clabel">' + esc(c.label) + '</span></td>' +
+          '<td class="r">' + c.count + (c.mulligans ? ' <span class="soft" title="mulliganed swings included">(' + c.mulligans + 'm)</span>' : "") + '</td>' +
+          '<td class="r">' + (isPutter ? feet(c.avg_total) : yd(c.avg_total)) + '</td>' +
+          '<td class="r">' + (isPutter ? feet(c.max_total) : yd(c.max_total)) + '</td>' +
+          '<td class="r">' + (isNum(c.avg_ball_speed) ? Math.round(c.avg_ball_speed) + " mph" : "\u2013") + '</td></tr>';
+      }).join("") + '</tbody></table></div>';
+  }
+  function clubBlock(clubs, shots){
+    return '<h4 class="mark sub-h" style="margin-bottom:0;font-weight:400">Club distances &middot; ' +
+      'from every shot, practice included</h4>' + clubTable(clubs) +
+      '<p class="empty" style="margin-top:8px">' + plural(shots, "shot") + '. Total yards as GSPro measured them; ' +
+      '(m) = mulliganed swings, which count here. Test shots are left out.</p>';
+  }
+  function playerCard(p){
+    var head = '<p class="eyebrow mark">' + (p.rounds_played ? '<span>' + plural(p.rounds_played, "round") +
+      '</span><span>' + plural(p.holes_played, "hole") + '</span>' : '<span class="soft">No full rounds yet</span>') +
+      '</p><h3 class="name">' + esc(p.name) + '</h3>';
+    var tiles = "";
+    if(p.rounds_played){
+      var b = p.best_round, put = p.putting;
+      var parAvgs = Object.keys(p.avg_by_par).map(function(k){
+        var v = p.avg_by_par[k];
+        return tile("Par " + k + " average", dec(v.avg, 2), plural(v.holes, "hole"));
+      }).join("");
+      tiles = '<div class="tiles">' +
+        tile("To par per round", signed(p.avg_to_par_per_round, 1), "average over " + plural(p.rounds_played, "round")) +
+        tile("To par per hole", signed(p.to_par_per_hole, 2), p.strokes + " strokes, " + toPar(p.to_par)) +
+        parAvgs +
+        (b ? tile("Best round", b.total + ' <small class="soft" style="font-size:16px">' + toPar(b.to_par) + '</small>',
+          '<a href="' + roundHref(b.round_id) + '">' + esc(b.course) + '</a>, ' + esc(fmtDate(b.date)) + ", " + plural(b.holes, "hole")) : "") +
+        tile("Putts per hole", dec(put.putts_per_hole, 2), plural(put.holes, "hole")) +
+        tile("One-putts", put.one_putts, "") +
+        tile("Three-putts", put.three_putts, "three or more") +
+        tile("Mulligans \u00b7 gimmes", p.mulligans + ' <small class="soft" style="font-size:16px">\u00b7</small> ' + p.gimmes,
+          "taken \u00b7 given") + '</div>';
+    }
+    return '<article class="card"><div class="card-in">' + head + tiles + clubBlock(p.clubs, p.shots) + '</div></article>';
+  }
+  function playersSection(){
+    var unknown = DATA.practice_unknown || [];
+    var shots = unknown.reduce(function(a, c){ return a + c.count; }, 0);
+    var range = unknown.length ? '<article class="card"><div class="card-in"><p class="eyebrow mark"><span class="soft">' +
+      'Range, nobody named</span></p><h3 class="name">Practice</h3>' + clubBlock(unknown, shots) + '</div></article>' : "";
+    return opener("players", 1, "Players", plural(DATA.players.length, "player"),
+      "Scoring numbers come from full rounds only. Club distances use every real shot, practice included.") +
+      (DATA.players.length || range ? '<div class="rack">' + DATA.players.map(playerCard).join("") + range + '</div>' :
+        '<p class="empty">Nobody yet.</p>') + '</section>';
+  }
+
+  /* ---------- III. leaderboards ---------- */
+  function boardTable(cols, rows, empty){
+    if(!rows.length) return '<p class="empty">' + empty + '</p>';
+    return '<div class="tbox"><table><thead><tr><th scope="col">#</th>' + cols.map(function(c){
+      return '<th scope="col"' + (c.r ? ' class="r"' : "") + '>' + c.h + '</th>';
+    }).join("") + '</tr></thead><tbody>' + rows.map(function(e, i){
+      return '<tr' + (i === 0 ? ' class="lead"' : "") + '><td class="rank">' + (i + 1) + '</td>' + cols.map(function(c){
+        return '<td' + (c.r ? ' class="r"' : "") + (c.wrap ? ' class="wrap"' : "") + '>' + c.v(e) + '</td>';
+      }).join("") + '</tr>';
+    }).join("") + '</tbody></table></div>';
+  }
+  function board(title, gloss, table){
+    return '<article class="card board"><div class="card-in"><h3>' + esc(title) + '</h3>' +
+      (gloss ? '<p class="gloss">' + gloss + '</p>' : "") + table + '</div></article>';
+  }
+  function where(e){
+    return e.course ? '<a href="' + roundHref(e.round_id) + '">' + esc(e.course) + '</a>' + (e.hole ? ", hole " + e.hole : "") : "range";
+  }
+  function boardsSection(){
+    var L = DATA.leaderboards;
+    if(!DATA.rounds.length){
+      return opener("boards", 2, "Leaderboards", "", "") +
+        '<p class="empty">Leaderboards start with the first full 9 or 18.</p></section>';
+    }
+    var low = L.low_round.map(function(c){
+      return board("Low round \u00b7 " + c.course, "Ranked on score to par.",
+        boardTable([
+          {h:"Player", v:function(e){ return esc(e.player); }},
+          {h:"Score", r:true, v:function(e){ return '<a href="' + roundHref(e.round_id) + '">' + e.total + '</a>'; }},
+          {h:"To par", r:true, v:function(e){ return toPar(e.to_par); }},
+          {h:"Holes", r:true, v:function(e){ return e.holes; }},
+          {h:"Date", r:true, v:function(e){ return esc(fmtDate(e.date)); }}
+        ], c.entries, ""));
+    }).join("");
+    var ctp = board("Closest to the pin", "Tee shots on par 3s, mulligans not counted.",
+      boardTable([
+        {h:"Player", v:function(e){ return esc(e.player); }},
+        {h:"Left", r:true, v:function(e){ return e.holed ? "holed" : dist(e.left); }},
+        {h:"Club", v:function(e){ return esc(e.club || "?"); }},
+        {h:"Where", wrap:true, v:where}
+      ], L.closest_to_pin, "No par-3 tee shots yet."));
+    var tee = board("Longest tee shot", "Any club off the tee, total yards.",
+      boardTable([
+        {h:"Player", v:function(e){ return esc(e.player); }},
+        {h:"Total", r:true, v:function(e){ return yd(e.total); }},
+        {h:"Club", v:function(e){ return esc(e.club || "?"); }},
+        {h:"Where", wrap:true, v:where}
+      ], L.longest_tee_shot, "No tee shots yet."));
+    var drive = board("Longest drive", "Driver only, total yards, mulligans not counted.",
+      boardTable([
+        {h:"Player", v:function(e){ return esc(e.player); }},
+        {h:"Total", r:true, v:function(e){ return yd(e.total); }},
+        {h:"Where", wrap:true, v:where},
+        {h:"Date", r:true, v:function(e){ return esc(fmtDate(e.date)); }}
+      ], L.longest_drive, "No driver shots in a full round yet."));
+    return opener("boards", 2, "Leaderboards", "", "Full rounds only; mulligans never count.") +
+      '<div class="rack">' + low + ctp + tee + drive + '</div></section>';
+  }
+
+  /* ---------- IV. notes ---------- */
+  function notesSection(){
+    var src = DATA.source;
+    var gloss = "What looked odd in the data when this page was made. " +
+      esc(src.gspro_shots) + " GSPro shots, " + esc(src.bridge_shots) + " SimBridge rows" +
+      (src.bridge_demo ? " (" + esc(src.bridge_demo) + " demo)" : "") + ", " + esc(src.practice_shots) + " range shots.";
+    return opener("notes", 3, "Notes on the data", plural(DATA.notes.length, "note"), gloss) +
+      (DATA.notes.length ? '<ul class="notes">' + DATA.notes.map(function(n){ return '<li>' + esc(n) + '</li>'; }).join("") + '</ul>' :
+        '<p class="empty">Nothing looked wrong.</p>') +
+      '<details class="rules"><summary class="mark">How it is counted</summary><ul>' +
+      DATA.rules.map(function(n){ return '<li>' + esc(n) + '</li>'; }).join("") + '</ul></details></section>';
+  }
+
+  function renderHome(){
+    app.innerHTML = roundsSection() + playersSection() + boardsSection() + notesSection();
+    document.title = "The Scorebook";
+  }
+
+  /* ---------- routing: #round/<id> is a card, anything else is the book ---------- */
+  var onHome = false;
+  function route(){
+    if(!DATA) return;
+    var h = decodeURIComponent(location.hash.slice(1));
+    var links = document.querySelectorAll(".jump a");
+    if(h.indexOf("round/") === 0){
+      var r = roundById(h.slice(6));
+      if(r){
+        onHome = false;
+        for(var i = 0; i < links.length; i++) links[i].removeAttribute("aria-current");
+        renderRound(r);
+        return;
+      }
+    }
+    if(!onHome){ renderHome(); onHome = true; }
+    for(var j = 0; j < links.length; j++){
+      if(links[j].getAttribute("data-sec") === h) links[j].setAttribute("aria-current", "page");
+      else links[j].removeAttribute("aria-current");
+    }
+    var target = h ? document.getElementById(h) : null;
+    if(target) target.scrollIntoView();
+  }
+  window.addEventListener("hashchange", route);
+
+  function fail(msg){
+    app.innerHTML = '<p class="status-msg">The scores did not load.<small>' + esc(msg) +
+      ' The page reads stats.json beside it, so it has to be opened from a web server, not straight from disk.</small></p>';
+  }
+
+  fetch("stats.json", {cache: "no-store"}).then(function(res){
+    if(!res.ok) throw new Error("stats.json: HTTP " + res.status + ".");
+    return res.json();
+  }).then(function(d){
+    DATA = d;
+    document.getElementById("fresh").textContent = "Updated " + fmtDate(d.generated, true) + ", " + fmtTime(d.generated);
+    document.getElementById("colo").textContent = "Drawn from GSPro’s own round file · " +
+      plural(d.source.gspro_shots, "shot") + " · updated " + fmtDate(d.generated, true);
+    route();
+  }).catch(function(e){ fail(e && e.message ? e.message : String(e)); });
+})();
+</script>
+</body>
+</html>

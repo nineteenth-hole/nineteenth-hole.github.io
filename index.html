@@ -696,6 +696,21 @@ body.reading .bar,body.reading .jump{display:none}
 .cv-plate img{width:100%;height:100%;aspect-ratio:16/9;object-fit:cover}
 /* the drawn plate stands in at the same size when there is no photograph */
 .cv-plate .plate{position:relative;aspect-ratio:16/9}
+/* the course's name over its photograph, on a soft dark band so it reads on any picture (23 Oct) */
+.cv-plate{position:relative}
+.cv-cap{position:absolute;inset:auto 0 0 0;padding:44px 18px 14px;pointer-events:none;
+  background:linear-gradient(to top,rgba(8,12,9,.78),rgba(8,12,9,.35) 60%,transparent);color:#F2EEE2}
+.cv-cap b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(20px,2.6vw,30px);
+  line-height:1.1;letter-spacing:var(--track-tight);text-shadow:0 1px 8px rgba(0,0,0,.45)}
+.cv-cap span{display:block;margin-top:3px;font-size:var(--fs-mark);letter-spacing:var(--track-mark);
+  text-transform:uppercase;opacity:.85}
+/* signature holes: GSPro flyover frames of each course's best-known holes, when we have them */
+.cv-holes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:12px}
+.cv-hole{margin:0;position:relative;border:1px solid var(--rule);border-radius:3px;overflow:hidden;background:var(--plate-b)}
+.cv-hole img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+.cv-hole figcaption{position:absolute;inset:auto 0 0 0;padding:26px 12px 9px;color:#F2EEE2;font-size:var(--fs-ui);
+  background:linear-gradient(to top,rgba(8,12,9,.75),transparent)}
+.cv-hole figcaption b{font-family:var(--serif);font-weight:400;font-size:18px;margin-right:6px}
 .cv-head{display:flex;flex-direction:column;gap:9px;min-width:0}
 /* the marks line is shared with the card, where it carries its own nudge up
    against the name; here the column's own gap already sets it */
@@ -1737,7 +1752,9 @@ function lead(c, d){
       : "");
 
   return '<div class="cv-lead">' +
-    '<figure class="cv-plate">' + plate + "</figure>" +
+    '<figure class="cv-plate">' + plate + (photo ? '<figcaption class="cv-cap" aria-hidden="true"><b>' + esc(c.name) +
+      "</b>" + (c.location || (d && d.location) ? "<span>" + esc(c.location || (d && d.location)) + "</span>" : "") +
+      "</figcaption>" : "") + "</figure>" +
     '<div class="cv-head">' +
       (kick ? '<p class="cv-kicker">' + kick + "</p>" : "") +
       '<h1 class="cv-name" id="cv-h">' + esc(c.name) + "</h1>" +
@@ -1802,11 +1819,31 @@ function detailHTML(c, d){
       "<th>Yards</th><th>Metres</th><th>Rating</th><th>Slope</th></tr></thead><tbody>" + teeRows +
       '</tbody></table></div><p class="cv-note">Each player\'s tee is picked on GSPro\'s Players' +
       " tab when the round is set up.</p></section>" +
+    '<section class="cv-sec" id="cv-holes-sec" hidden><h2>Signature holes</h2><div class="cv-holes" id="cv-holes"></div></section>' +
     '<section class="cv-sec"><h2>Hole by hole (yards)</h2>' + holeTable(d) + "</section>" +
     // GSPro's printed scorecard used to be shown here as a picture. It is every
     // number the Tees and Hole-by-hole tables above already draw, so it was 45 MB
     // of duplication. The tables are searchable and read properly on a phone.
     (file ? '<p class="cv-file">Course file<span class="sep">&middot;</span>' + file + "</p>" : "");
+}
+
+// Signature holes: course-details/<id>/holes/holes.json lists the holes photographed in GSPro
+// (Grab-CoursePhoto.ps1 -Iconic). No file, no section - most courses have none yet.
+function loadHoles(c, d){
+  if(!d.id) return;
+  fetch("course-details/" + d.id + "/holes/holes.json").then(r => r.ok ? r.json() : null).then(list => {
+    if(!list || !list.length || openSlug !== c._slug) return;
+    const byN = {}; (d.scorecard || []).forEach(h => { byN[h.n] = h; });
+    const longest = d.tees && d.tees[0] ? (d.tees[0].tee === "Par 3" ? "Par3" : d.tees[0].tee) : null;
+    $("cv-holes").innerHTML = [].concat(list).map(h => {
+      const sc = byN[h.hole] || {};
+      const yd = longest && sc.yd ? sc.yd[longest] : null;
+      return '<figure class="cv-hole"><img loading="lazy" src="course-details/' + esc(d.id) + "/" + esc(h.file) +
+        '" alt="Hole ' + esc(h.hole) + '" width="1200" height="750"><figcaption><b>' + esc(h.hole) + "</b>" +
+        (sc.par ? "Par " + esc(sc.par) : "") + (yd ? " &middot; " + n0(yd) + " yd" : "") + "</figcaption></figure>";
+    }).join("");
+    $("cv-holes-sec").hidden = false;
+  }).catch(() => {});
 }
 
 // ---- the two views, and the history between them ----
@@ -1864,6 +1901,7 @@ async function showCourse(c){
   // the reader may have gone back, or on to another course, while that landed
   if(openSlug !== c._slug) return;
   cvIn.innerHTML = detailHTML(c, d);
+  if(d) loadHoles(c, d);
   // the hidden book cannot be measured, so its lone-card pass waits for its
   // own photographs; the course's one photograph needs nothing.
 }

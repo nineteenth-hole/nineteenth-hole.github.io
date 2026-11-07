@@ -598,11 +598,23 @@ details.rules li{margin-bottom:6px}
           '<td class="r">' + (isNum(c.avg_ball_speed) ? Math.round(c.avg_ball_speed) + " mph" : "\u2013") + '</td></tr>';
       }).join("") + '</tbody></table></div>';
   }
-  function clubBlock(clubs, shots){
+  // 86f6676 (data review 7 Nov, N9): the table holds only full swings whose ball speed fits the club selected,
+  // so the heading and the count say that, and the swings left out ("unsure") are listed with the reason.
+  function unsureNote(unsure){
+    if(!unsure || !unsure.length) return "";
+    return '<p class="empty" style="margin-top:6px">Left out, club not sure: ' + unsure.map(function(u){
+      var where = u.from_practice === u.shots ? (u.shots === 1 ? "range swing" : "range swings") : (u.shots === 1 ? "swing" : "swings");
+      return '<b style="font-weight:500">' + esc(u.label || clubName(u.club)) + '</b> ' + u.shots + ' ' + where +
+        (u.why ? ' <span class="soft">(' + esc(u.why) + ')</span>' : "");
+    }).join("; ") + '.</p>';
+  }
+  function clubBlock(clubs, unsure){
+    var swings = clubs.reduce(function(a, c){ return a + (c.count || 0); }, 0);
     return '<h4 class="mark sub-h" style="margin-bottom:0;font-weight:400">Club distances &middot; ' +
-      'from every shot, practice included</h4>' + clubTable(clubs) +
-      '<p class="empty" style="margin-top:8px">' + plural(shots, "shot") + '. Total yards as GSPro measured them; ' +
-      '(m) = mulliganed swings, which count here. Test shots are left out.</p>';
+      'swings that fit the club, practice included</h4>' + clubTable(clubs) +
+      '<p class="empty" style="margin-top:8px">' + (swings ? plural(swings, "shot") + ' in the table. ' : '') + 'Total yards as GSPro measured them; ' +
+      '(m) = mulliganed swings, which count here. Chips and pitches, swings whose ball speed doesn\u2019t fit the club ' +
+      'and test shots are left out.</p>' + unsureNote(unsure);
   }
   function playerCard(p){
     var head = '<p class="eyebrow mark">' + (p.rounds_played ? '<span>' + plural(p.rounds_played, "round") +
@@ -627,15 +639,14 @@ details.rules li{margin-bottom:6px}
         tile("Mulligans \u00b7 gimmes", p.mulligans + ' <small class="soft" style="font-size:16px">\u00b7</small> ' + p.gimmes,
           "taken \u00b7 given") + '</div>';
     }
-    return '<article class="card"><div class="card-in">' + head + tiles + clubBlock(p.clubs, p.shots) + '</div></article>';
+    return '<article class="card"><div class="card-in">' + head + tiles + clubBlock(p.clubs, p.clubs_unsure) + '</div></article>';
   }
   function playersSection(){
     var unknown = DATA.practice_unknown || [];
-    var shots = unknown.reduce(function(a, c){ return a + c.count; }, 0);
     var range = unknown.length ? '<article class="card"><div class="card-in"><p class="eyebrow mark"><span class="soft">' +
-      'Range, nobody named</span></p><h3 class="name">Practice</h3>' + clubBlock(unknown, shots) + '</div></article>' : "";
+      'Range, nobody named</span></p><h3 class="name">Practice</h3>' + clubBlock(unknown, DATA.practice_unknown_unsure) + '</div></article>' : "";
     return opener("players", 1, "Players", plural(DATA.players.length, "player"),
-      "Scoring numbers come from full rounds only. Club distances use every real shot, practice included.") +
+      "Scoring numbers come from full rounds only. Club distances use every real swing that fits its club, practice included.") +
       (DATA.players.length || range ? '<div class="rack">' + DATA.players.map(playerCard).join("") + range + '</div>' :
         '<p class="empty">Nobody yet.</p>') + '</section>';
   }

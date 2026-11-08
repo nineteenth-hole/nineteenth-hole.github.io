@@ -6,7 +6,7 @@
  },
  "source": {
   "gspro_shots": 1605,
-  "bridge_shots": 1215,
+  "bridge_shots": 1216,
   "bridge_demo": 4,
   "practice_shots": 100
  },
@@ -12651,11 +12651,11 @@
   "A hole's score is the highest stroke number among the player's counted entries; GSPro's gimme entry already carries the conceded stroke. Mulligans are not counted on the card.",
   "To par compares strokes with the par of the holes played, so a 9-hole round is scored against 9 holes.",
   "Putts are the putter strokes from the green plus every gimme (a conceded putt counts as a putt, after a chip too), as on the deck's card.",
-  "Club distances come from every real shot, practice and one-hole rounds included: GSPro's total yards and its carry, mulligans in. Test shots (typed-in launch numbers, the bridge's test shots), gimme entries that copy the putt before them, a putter swung like an iron, GSPro's ShotResult 2 entries (another player's swing copied), the launch monitor's all-zero reads and fantasy or low-gravity courses are left out, and club by club numbers are hidden for evenings when clubs were not selected in GSPro (24 Oct).",
-  "Fantasy and low-gravity courses (Sanctuary Moon) are left out of every stat. Only finished holes count.",
+  "Club distances come from every real shot, practice and one-hole rounds included: GSPro's total yards and its carry, mulligans in. Test shots (typed-in launch numbers, the bridge's test shots), gimme entries that copy the putt before them, a putter swung like an iron, GSPro's ShotResult 2 entries (another player's swing copied), the launch monitor's all-zero reads and gimmick or low-gravity courses are left out, and club by club numbers are hidden for evenings when clubs were not selected in GSPro (24 Oct).",
+  "Invented courses with normal golf count like real ones. Gimmick courses (mini golf, putt-putt, novelty venues, the space courses such as Sanctuary Moon) and any low-gravity round are left out of every stat. Only finished holes count.",
   "From 26 Oct a hole ends at the round's auto-concede limit, par + 4 by the house rule when the round's set-up names none; earlier rounds stand as GSPro scored them.",
   "Putting on 24 and 25 Oct: putt camera calibration was off; distances read long.",
-  "Leaderboards use proper rounds only; mulligans never count there, and longest drives never come from a fantasy or low-gravity course."
+  "Leaderboards use proper rounds only; mulligans never count there, and longest drives never come from a gimmick or low-gravity course."
  ],
  "notes": [
   "137 of 747 real GSPro shots have no SimBridge match."
@@ -14205,7 +14205,6 @@
    "reasons": [
     "launch numbers are whole numbers (8 of 14 ball speeds), typed rather than measured",
     "while the deck was in TEST MODE (projector check off)",
-    "fantasy course: not counted in the stats",
     "1 hole played; a round needs 9 or more"
    ],
    "notes": [

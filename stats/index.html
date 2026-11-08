@@ -590,7 +590,7 @@ details.rules li{margin-bottom:6px}
   function clubTable(clubs){
     if(!clubs.length) return '<p class="empty">No shots with a distance yet.</p>';
     return '<div class="tbox"><table><thead><tr><th scope="col">Club</th><th scope="col" class="r">Shots</th>' +
-      '<th scope="col" class="r">Avg</th><th scope="col" class="r">Max</th><th scope="col" class="r">Ball spd</th>' +
+      '<th scope="col" class="r" title="The middle total of the swings (no water balls): half go further, half shorter">Typical</th><th scope="col" class="r">Max</th><th scope="col" class="r">Ball spd</th>' +
       '</tr></thead><tbody>' + clubs.map(function(c){
         var isPutter = c.club === "PT";
         return '<tr><td><b style="font-weight:500">' + esc(c.club) + '</b> <span class="soft clabel">' + esc(c.label) + '</span></td>' +

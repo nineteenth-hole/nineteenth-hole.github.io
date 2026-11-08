@@ -5,17 +5,18 @@
   "all_holes_finished": true
  },
  "source": {
-  "gspro_shots": 1605,
-  "bridge_shots": 1216,
+  "gspro_shots": 1686,
+  "bridge_shots": 1289,
   "bridge_demo": 4,
-  "practice_shots": 100
+  "practice_shots": 111
  },
  "counts": {
   "rounds": 1,
   "shown": 9,
-  "excluded": 101,
+  "excluded": 23,
+  "test_rounds": 83,
   "players": 8,
-  "shots": 555
+  "shots": 551
  },
  "rounds": [
   {
@@ -68,6 +69,9 @@
    "test_reasons": [],
    "short": false,
    "concede_cap": 4,
+   "assist": null,
+   "assist_from": null,
+   "serious": false,
    "players": [
     {
      "name": "Adit Whorra",
@@ -991,6 +995,9 @@
    "test_reasons": [],
    "short": false,
    "concede_cap": 4,
+   "assist": "On",
+   "assist_from": "default",
+   "serious": false,
    "players": [
     {
      "name": "Adit Whorra",
@@ -1334,6 +1341,9 @@
    "test_reasons": [],
    "short": false,
    "concede_cap": 4,
+   "assist": null,
+   "assist_from": null,
+   "serious": false,
    "players": [
     {
      "name": "Shiv Whorra",
@@ -2519,6 +2529,9 @@
    "test_reasons": [],
    "short": false,
    "concede_cap": null,
+   "assist": "On",
+   "assist_from": "default",
+   "serious": false,
    "players": [
     {
      "name": "Sanjiv Whorra",
@@ -3901,6 +3914,9 @@
    "test_reasons": [],
    "short": false,
    "concede_cap": null,
+   "assist": null,
+   "assist_from": null,
+   "serious": false,
    "players": [
     {
      "name": "Sagar Mittal",
@@ -6789,6 +6805,9 @@
    "test_reasons": [],
    "short": false,
    "concede_cap": null,
+   "assist": null,
+   "assist_from": null,
+   "serious": false,
    "players": [
     {
      "name": "Sagar Mittal",
@@ -8528,6 +8547,9 @@
    "test_reasons": [],
    "short": false,
    "concede_cap": null,
+   "assist": null,
+   "assist_from": null,
+   "serious": false,
    "players": [
     {
      "name": "Sagar Mittal",
@@ -9466,6 +9488,9 @@
    "test_reasons": [],
    "short": false,
    "concede_cap": null,
+   "assist": null,
+   "assist_from": null,
+   "serious": false,
    "players": [
     {
      "name": "Shiv Whorra",
@@ -11314,6 +11339,9 @@
    "test_reasons": [],
    "short": false,
    "concede_cap": null,
+   "assist": null,
+   "assist_from": null,
+   "serious": false,
    "players": [
     {
      "name": "Shiv Whorra",
@@ -11681,129 +11709,46 @@
     "putts_per_hole": null,
     "one_putts": 0,
     "three_putts": 0,
-    "note": null
+    "note": null,
+    "by_assist": {}
    },
    "shots": 100,
    "clubs": [
     {
-     "club": "DR",
-     "label": "Driver",
-     "count": 4,
-     "avg_total": 155.1,
-     "max_total": 157.7,
-     "avg_ball_speed": 109.4,
-     "avg_carry": 131.9,
-     "avg_club_speed": 84.0,
-     "from_rounds": 4,
-     "from_practice": 0,
-     "mulligans": 2,
-     "part_shots": 0,
-     "unsure_club": 2
-    },
-    {
      "club": "W3",
      "label": "3 wood",
-     "count": 5,
-     "avg_total": 141.3,
+     "count": 4,
+     "avg_total": 139.0,
      "max_total": 164.8,
-     "avg_ball_speed": 110.7,
-     "avg_carry": 127.1,
-     "avg_club_speed": 84.4,
-     "from_rounds": 5,
+     "total_swings": 4,
+     "avg_ball_speed": 115.9,
+     "avg_carry": 130.3,
+     "median_carry": 129.0,
+     "avg_club_speed": 84.6,
+     "from_rounds": 4,
      "from_practice": 0,
-     "mulligans": 2,
+     "mulligans": 1,
      "part_shots": 0,
-     "unsure_club": 1
-    },
-    {
-     "club": "I8",
-     "label": "8 iron",
-     "count": 1,
-     "avg_total": 143.9,
-     "max_total": 143.9,
-     "avg_ball_speed": 97.8,
-     "avg_carry": null,
-     "avg_club_speed": null,
-     "from_rounds": 1,
-     "from_practice": 0,
-     "mulligans": 0,
-     "part_shots": 0,
-     "unsure_club": 0
-    },
-    {
-     "club": "I9",
-     "label": "9 iron",
-     "count": 3,
-     "avg_total": 129.7,
-     "max_total": 132.6,
-     "avg_ball_speed": 90.0,
-     "avg_carry": 126.0,
-     "avg_club_speed": 73.0,
-     "from_rounds": 2,
-     "from_practice": 1,
-     "mulligans": 0,
-     "part_shots": 1,
-     "unsure_club": 1
+     "unsure_club": 2,
+     "mishits": 0
     },
     {
      "club": "PW",
      "label": "Pitching wedge",
-     "count": 5,
-     "avg_total": 90.2,
-     "max_total": 108.6,
-     "avg_ball_speed": 76.1,
-     "avg_carry": 97.5,
-     "avg_club_speed": 69.7,
-     "from_rounds": 5,
-     "from_practice": 0,
-     "mulligans": 1,
-     "part_shots": 0,
-     "unsure_club": 1
-    },
-    {
-     "club": "GW",
-     "label": "Gap wedge",
-     "count": 1,
-     "avg_total": 95.5,
-     "max_total": 95.5,
-     "avg_ball_speed": 80.3,
-     "avg_carry": 91.5,
-     "avg_club_speed": 76.1,
-     "from_rounds": 1,
-     "from_practice": 0,
-     "mulligans": 0,
-     "part_shots": 0,
-     "unsure_club": 0
-    },
-    {
-     "club": "SW",
-     "label": "Sand wedge",
-     "count": 4,
-     "avg_total": 92.8,
-     "max_total": 106.2,
-     "avg_ball_speed": 70.4,
-     "avg_carry": 84.0,
-     "avg_club_speed": 70.1,
-     "from_rounds": 4,
-     "from_practice": 0,
-     "mulligans": 0,
-     "part_shots": 1,
-     "unsure_club": 0
-    },
-    {
-     "club": "LW",
-     "label": "Lob wedge",
      "count": 3,
-     "avg_total": 79.6,
-     "max_total": 97.7,
-     "avg_ball_speed": 65.7,
-     "avg_carry": 75.0,
-     "avg_club_speed": 62.6,
+     "avg_total": 101.9,
+     "max_total": 108.0,
+     "total_swings": 3,
+     "avg_ball_speed": 82.0,
+     "avg_carry": 102.7,
+     "median_carry": 105.8,
+     "avg_club_speed": 70.6,
      "from_rounds": 3,
      "from_practice": 0,
-     "mulligans": 0,
-     "part_shots": 25,
-     "unsure_club": 1
+     "mulligans": 1,
+     "part_shots": 2,
+     "unsure_club": 1,
+     "mishits": 0
     },
     {
      "club": "PT",
@@ -11811,14 +11756,17 @@
      "count": 27,
      "avg_total": 8.2,
      "max_total": 23.6,
+     "total_swings": 27,
      "avg_ball_speed": 7.8,
      "avg_carry": null,
+     "median_carry": null,
      "avg_club_speed": null,
      "from_rounds": 27,
      "from_practice": 0,
      "mulligans": 4,
      "part_shots": 0,
-     "unsure_club": 0
+     "unsure_club": 0,
+     "mishits": 0
     }
    ],
    "clubs_hidden": [
@@ -11832,15 +11780,15 @@
     {
      "club": "DR",
      "label": "Driver",
-     "shots": 2,
-     "why": "ball speed (70-71 mph) doesn't fit the Driver",
+     "shots": 4,
+     "why": "ball speed (70-108 mph) doesn't fit the Driver",
      "from_practice": 1
     },
     {
      "club": "W3",
      "label": "3 wood",
-     "shots": 1,
-     "why": "ball speed (80 mph) doesn't fit the 3 wood",
+     "shots": 2,
+     "why": "ball speed (80-90 mph) doesn't fit the 3 wood",
      "from_practice": 0
     },
     {
@@ -11853,8 +11801,8 @@
     {
      "club": "I9",
      "label": "9 iron",
-     "shots": 1,
-     "why": "ball speed (102 mph) doesn't fit the 9 iron",
+     "shots": 2,
+     "why": "ball speed (97-102 mph) doesn't fit the 9 iron",
      "from_practice": 0
     },
     {
@@ -11870,6 +11818,38 @@
      "shots": 1,
      "why": "ball speed (95 mph) doesn't fit the Lob wedge",
      "from_practice": 0
+    }
+   ],
+   "clubs_few": [
+    {
+     "club": "DR",
+     "label": "Driver",
+     "shots": 2
+    },
+    {
+     "club": "I8",
+     "label": "8 iron",
+     "shots": 1
+    },
+    {
+     "club": "I9",
+     "label": "9 iron",
+     "shots": 2
+    },
+    {
+     "club": "GW",
+     "label": "Gap wedge",
+     "shots": 1
+    },
+    {
+     "club": "SW",
+     "label": "Sand wedge",
+     "shots": 2
+    },
+    {
+     "club": "LW",
+     "label": "Lob wedge",
+     "shots": 1
     }
    ]
   },
@@ -11912,99 +11892,72 @@
     "putts_per_hole": 1.56,
     "one_putts": 4,
     "three_putts": 1,
-    "note": "24 Oct: putt camera calibration was off; distances read long."
+    "note": "24 Oct: putt camera calibration was off; distances read long.",
+    "by_assist": {
+     "unknown": {
+      "holes": 9,
+      "putts": 14,
+      "putts_per_hole": 1.56,
+      "one_putts": 4,
+      "three_putts": 1
+     }
+    }
    },
-   "shots": 175,
+   "shots": 172,
    "clubs": [
-    {
-     "club": "I6",
-     "label": "6 iron",
-     "count": 1,
-     "avg_total": 140.5,
-     "max_total": 140.5,
-     "avg_ball_speed": 92.9,
-     "avg_carry": 126.2,
-     "avg_club_speed": 70.0,
-     "from_rounds": 1,
-     "from_practice": 0,
-     "mulligans": 0,
-     "part_shots": 3,
-     "unsure_club": 0
-    },
     {
      "club": "I7",
      "label": "7 iron",
-     "count": 5,
-     "avg_total": 130.2,
+     "count": 3,
+     "avg_total": 127.8,
      "max_total": 157.1,
-     "avg_ball_speed": 91.9,
-     "avg_carry": 116.0,
-     "avg_club_speed": 73.0,
-     "from_rounds": 5,
+     "total_swings": 3,
+     "avg_ball_speed": 92.9,
+     "avg_carry": 108.6,
+     "median_carry": 108.6,
+     "avg_club_speed": 77.5,
+     "from_rounds": 3,
      "from_practice": 0,
      "mulligans": 0,
      "part_shots": 0,
-     "unsure_club": 0
+     "unsure_club": 2,
+     "mishits": 0
     },
     {
      "club": "I9",
      "label": "9 iron",
-     "count": 5,
-     "avg_total": 92.5,
+     "count": 4,
+     "avg_total": 129.4,
      "max_total": 137.6,
-     "avg_ball_speed": 90.8,
-     "avg_carry": 120.8,
-     "avg_club_speed": 74.0,
-     "from_rounds": 5,
+     "total_swings": 3,
+     "avg_ball_speed": 89.3,
+     "avg_carry": 119.0,
+     "median_carry": 121.8,
+     "avg_club_speed": 73.9,
+     "from_rounds": 4,
      "from_practice": 0,
      "mulligans": 1,
      "part_shots": 0,
-     "unsure_club": 0
-    },
-    {
-     "club": "PW",
-     "label": "Pitching wedge",
-     "count": 1,
-     "avg_total": 93.8,
-     "max_total": 93.8,
-     "avg_ball_speed": 62.0,
-     "avg_carry": 86.9,
-     "avg_club_speed": 65.6,
-     "from_rounds": 1,
-     "from_practice": 0,
-     "mulligans": 0,
-     "part_shots": 1,
-     "unsure_club": 0
-    },
-    {
-     "club": "SW",
-     "label": "Sand wedge",
-     "count": 2,
-     "avg_total": 92.6,
-     "max_total": 93.4,
-     "avg_ball_speed": 66.3,
-     "avg_carry": 87.0,
-     "avg_club_speed": 73.4,
-     "from_rounds": 2,
-     "from_practice": 0,
-     "mulligans": 0,
-     "part_shots": 1,
-     "unsure_club": 0
+     "unsure_club": 1,
+     "mishits": 0
     },
     {
      "club": "PT",
      "label": "Putter",
-     "count": 18,
+     "count": 15,
      "avg_total": 6.9,
      "max_total": 17.5,
-     "avg_ball_speed": 6.8,
+     "total_swings": 15,
+     "avg_ball_speed": 6.7,
      "avg_carry": null,
+     "median_carry": null,
      "avg_club_speed": null,
-     "from_rounds": 18,
+     "from_rounds": 15,
      "from_practice": 0,
      "mulligans": 0,
      "part_shots": 0,
-     "unsure_club": 0
+     "unsure_club": 0,
+     "mishits": 0
     }
    ],
    "clubs_hidden": [
@@ -12021,6 +11974,32 @@
      "shots": 29,
      "why": "the range stayed on DR while other clubs were hit",
      "from_practice": 29
+    },
+    {
+     "club": "I7",
+     "label": "7 iron",
+     "shots": 2,
+     "why": "ball speed (76-104 mph) doesn't fit the 7 iron",
+     "from_practice": 0
+    },
+    {
+     "club": "I9",
+     "label": "9 iron",
+     "shots": 1,
+     "why": "ball speed (96 mph) doesn't fit the 9 iron",
+     "from_practice": 0
+    }
+   ],
+   "clubs_few": [
+    {
+     "club": "I6",
+     "label": "6 iron",
+     "shots": 1
+    },
+    {
+     "club": "SW",
+     "label": "Sand wedge",
+     "shots": 1
     }
    ]
   },
@@ -12063,7 +12042,16 @@
     "putts_per_hole": 1.56,
     "one_putts": 4,
     "three_putts": 0,
-    "note": "24 Oct: putt camera calibration was off; distances read long."
+    "note": "24 Oct: putt camera calibration was off; distances read long.",
+    "by_assist": {
+     "unknown": {
+      "holes": 9,
+      "putts": 14,
+      "putts_per_hole": 1.56,
+      "one_putts": 4,
+      "three_putts": 0
+     }
+    }
    },
    "shots": 92,
    "clubs": [],
@@ -12074,7 +12062,8 @@
      "why": "Clubs were not selected in GSPro on 24 Oct, so the club on each shot is GSPro's suggestion rather than the club swung."
     }
    ],
-   "clubs_unsure": []
+   "clubs_unsure": [],
+   "clubs_few": []
   },
   {
    "name": "Nikhil Varma",
@@ -12094,7 +12083,8 @@
     "putts_per_hole": null,
     "one_putts": 0,
     "three_putts": 0,
-    "note": null
+    "note": null,
+    "by_assist": {}
    },
    "shots": 28,
    "clubs": [],
@@ -12105,7 +12095,8 @@
      "why": "Clubs were not selected in GSPro on 24 Oct, so the club on each shot is GSPro's suggestion rather than the club swung."
     }
    ],
-   "clubs_unsure": []
+   "clubs_unsure": [],
+   "clubs_few": []
   },
   {
    "name": "Sagar Mittal",
@@ -12146,7 +12137,16 @@
     "putts_per_hole": 1.89,
     "one_putts": 4,
     "three_putts": 2,
-    "note": "24 Oct: putt camera calibration was off; distances read long."
+    "note": "24 Oct: putt camera calibration was off; distances read long.",
+    "by_assist": {
+     "unknown": {
+      "holes": 9,
+      "putts": 17,
+      "putts_per_hole": 1.89,
+      "one_putts": 4,
+      "three_putts": 2
+     }
+    }
    },
    "shots": 88,
    "clubs": [],
@@ -12157,7 +12157,8 @@
      "why": "Clubs were not selected in GSPro on 24 Oct, so the club on each shot is GSPro's suggestion rather than the club swung."
     }
    ],
-   "clubs_unsure": []
+   "clubs_unsure": [],
+   "clubs_few": []
   },
   {
    "name": "Sanjiv Whorra",
@@ -12177,69 +12178,28 @@
     "putts_per_hole": null,
     "one_putts": 0,
     "three_putts": 0,
-    "note": null
+    "note": null,
+    "by_assist": {}
    },
    "shots": 34,
    "clubs": [
-    {
-     "club": "I9",
-     "label": "9 iron",
-     "count": 1,
-     "avg_total": 74.7,
-     "max_total": 74.7,
-     "avg_ball_speed": 68.9,
-     "avg_carry": 32.5,
-     "avg_club_speed": 53.9,
-     "from_rounds": 1,
-     "from_practice": 0,
-     "mulligans": 1,
-     "part_shots": 0,
-     "unsure_club": 0
-    },
-    {
-     "club": "SW",
-     "label": "Sand wedge",
-     "count": 2,
-     "avg_total": 59.6,
-     "max_total": 73.4,
-     "avg_ball_speed": 62.5,
-     "avg_carry": 53.5,
-     "avg_club_speed": 60.1,
-     "from_rounds": 2,
-     "from_practice": 0,
-     "mulligans": 1,
-     "part_shots": 2,
-     "unsure_club": 2
-    },
-    {
-     "club": "LW",
-     "label": "Lob wedge",
-     "count": 1,
-     "avg_total": 68.8,
-     "max_total": 68.8,
-     "avg_ball_speed": 65.6,
-     "avg_carry": 47.5,
-     "avg_club_speed": 50.6,
-     "from_rounds": 1,
-     "from_practice": 0,
-     "mulligans": 0,
-     "part_shots": 13,
-     "unsure_club": 0
-    },
     {
      "club": "PT",
      "label": "Putter",
      "count": 9,
      "avg_total": 4.6,
      "max_total": 8.2,
+     "total_swings": 9,
      "avg_ball_speed": 5.2,
      "avg_carry": null,
+     "median_carry": null,
      "avg_club_speed": null,
      "from_rounds": 9,
      "from_practice": 0,
      "mulligans": 0,
      "part_shots": 0,
-     "unsure_club": 0
+     "unsure_club": 0,
+     "mishits": 0
     }
    ],
    "clubs_hidden": [],
@@ -12257,6 +12217,20 @@
      "shots": 2,
      "why": "ball speed (79-83 mph) doesn't fit the Sand wedge",
      "from_practice": 0
+    },
+    {
+     "club": "LW",
+     "label": "Lob wedge",
+     "shots": 1,
+     "why": "ball speed (66 mph) doesn't fit the Lob wedge",
+     "from_practice": 0
+    }
+   ],
+   "clubs_few": [
+    {
+     "club": "SW",
+     "label": "Sand wedge",
+     "shots": 2
     }
    ]
   },
@@ -12278,43 +12252,33 @@
     "putts_per_hole": null,
     "one_putts": 0,
     "three_putts": 0,
-    "note": null
+    "note": null,
+    "by_assist": {}
    },
-   "shots": 11,
-   "clubs": [
+   "shots": 10,
+   "clubs": [],
+   "clubs_hidden": [],
+   "clubs_unsure": [
     {
      "club": "LW",
      "label": "Lob wedge",
-     "count": 4,
-     "avg_total": 35.1,
-     "max_total": 77.3,
-     "avg_ball_speed": 68.1,
-     "avg_carry": 47.4,
-     "avg_club_speed": 56.4,
-     "from_rounds": 4,
-     "from_practice": 0,
-     "mulligans": 3,
-     "part_shots": 3,
-     "unsure_club": 0
+     "shots": 1,
+     "why": "ball speed (76 mph) doesn't fit the Lob wedge",
+     "from_practice": 0
+    }
+   ],
+   "clubs_few": [
+    {
+     "club": "LW",
+     "label": "Lob wedge",
+     "shots": 1
     },
     {
      "club": "PT",
      "label": "Putter",
-     "count": 3,
-     "avg_total": 9.4,
-     "max_total": 13.9,
-     "avg_ball_speed": 8.7,
-     "avg_carry": null,
-     "avg_club_speed": null,
-     "from_rounds": 3,
-     "from_practice": 0,
-     "mulligans": 1,
-     "part_shots": 0,
-     "unsure_club": 0
+     "shots": 2
     }
-   ],
-   "clubs_hidden": [],
-   "clubs_unsure": []
+   ]
   },
   {
    "name": "Ashwin Hoon",
@@ -12334,84 +12298,64 @@
     "putts_per_hole": null,
     "one_putts": 0,
     "three_putts": 0,
-    "note": null
+    "note": null,
+    "by_assist": {}
    },
    "shots": 4,
-   "clubs": [
+   "clubs": [],
+   "clubs_hidden": [],
+   "clubs_unsure": [
     {
      "club": "I9",
      "label": "9 iron",
-     "count": 1,
-     "avg_total": 48.3,
-     "max_total": 48.3,
-     "avg_ball_speed": 75.0,
-     "avg_carry": 75.8,
-     "avg_club_speed": 57.3,
-     "from_rounds": 1,
-     "from_practice": 0,
-     "mulligans": 0,
-     "part_shots": 0,
-     "unsure_club": 0
+     "shots": 1,
+     "why": "ball speed (75 mph) doesn't fit the 9 iron",
+     "from_practice": 0
     },
     {
      "club": "LW",
      "label": "Lob wedge",
-     "count": 1,
-     "avg_total": 58.0,
-     "max_total": 58.0,
-     "avg_ball_speed": 81.9,
-     "avg_carry": 54.3,
-     "avg_club_speed": 65.6,
-     "from_rounds": 1,
-     "from_practice": 0,
-     "mulligans": 0,
-     "part_shots": 1,
-     "unsure_club": 0
-    },
+     "shots": 1,
+     "why": "ball speed (82 mph) doesn't fit the Lob wedge",
+     "from_practice": 0
+    }
+   ],
+   "clubs_few": [
     {
      "club": "PT",
      "label": "Putter",
-     "count": 1,
-     "avg_total": 2.0,
-     "max_total": 2.0,
-     "avg_ball_speed": 3.1,
-     "avg_carry": null,
-     "avg_club_speed": null,
-     "from_rounds": 1,
-     "from_practice": 0,
-     "mulligans": 0,
-     "part_shots": 0,
-     "unsure_club": 0
+     "shots": 1
     }
-   ],
-   "clubs_hidden": [],
-   "clubs_unsure": []
+   ]
   }
  ],
  "practice_unknown": [
   {
    "club": "DR",
    "label": "Driver",
-   "count": 7,
-   "avg_total": 84.7,
+   "count": 5,
+   "avg_total": 88.2,
    "max_total": 95.2,
-   "avg_ball_speed": 69.4,
-   "avg_carry": 77.9,
-   "avg_club_speed": 68.9,
+   "total_swings": 5,
+   "avg_ball_speed": 71.0,
+   "avg_carry": 82.0,
+   "median_carry": 82.6,
+   "avg_club_speed": 68.6,
    "from_rounds": 0,
-   "from_practice": 7,
+   "from_practice": 5,
    "mulligans": 0,
    "part_shots": 5,
-   "unsure_club": 1
+   "unsure_club": 3,
+   "mishits": 0
   }
  ],
  "practice_unknown_unsure": [
   {
    "club": "DR",
    "label": "Driver",
-   "shots": 1,
-   "why": "ball speed (96 mph) doesn't fit the Driver",
-   "from_practice": 1
+   "shots": 3,
+   "why": "ball speed (62-96 mph) doesn't fit the Driver",
+   "from_practice": 3
   },
   {
    "club": "PW",
@@ -12655,2053 +12599,13 @@
   "Invented courses with normal golf count like real ones. Gimmick courses (mini golf, putt-putt, novelty venues, the space courses such as Sanctuary Moon) and any low-gravity round are left out of every stat. Only finished holes count.",
   "From 26 Oct a hole ends at the round's auto-concede limit, par + 4 by the house rule when the round's set-up names none; earlier rounds stand as GSPro scored them.",
   "Putting on 24 and 25 Oct: putt camera calibration was off; distances read long.",
+  "Putting Assistance is on for family rounds. A serious round (assistance off) is labelled, and each player's putting is also given apart for assisted and serious rounds.",
   "Leaderboards use proper rounds only; mulligans never count there, and longest drives never come from a gimmick or low-gravity course."
  ],
  "notes": [
-  "137 of 747 real GSPro shots have no SimBridge match."
+  "137 of 758 real GSPro shots have no SimBridge match."
  ],
  "excluded": [
-  {
-   "id": "17494f70-6419-4768-b282-a9171f13a3e3",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 1,
-     "to_par": -2,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Sanjiv Whorra",
-     "total": 2,
-     "to_par": -1,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Mohit Chawla",
-     "total": 1,
-     "to_par": -2,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 2,
-     "to_par": -1,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (6 of 6 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 5",
-    "Sanjiv Whorra did not finish hole 5",
-    "Mohit Chawla did not finish hole 5",
-    "Adit Whorra did not finish hole 5"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch numbers are whole numbers (6 of 6 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Shiv Whorra, 7 Nov, Pebble Beach, hole 5: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Sanjiv Whorra, 7 Nov, Pebble Beach, hole 5: the last counted stroke (2) did not hole out, so the hole is unfinished; the card shows 2.",
-    "Mohit Chawla, 7 Nov, Pebble Beach, hole 5: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Adit Whorra, 7 Nov, Pebble Beach, hole 5: the last counted stroke (2) did not hole out, so the hole is unfinished; the card shows 2."
-   ]
-  },
-  {
-   "id": "18df40d5-68d6-43a9-9728-f8f0a547a735",
-   "label": "7 Nov, Payne's Valley 19th",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "paynes_valley_19th",
-   "course": "Payne's Valley 19th",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 7,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 7,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 1
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (7 of 7 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more"
-   ],
-   "notes": [
-    "7 Nov, Payne's Valley 19th: test data -- launch numbers are whole numbers (7 of 7 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off)."
-   ]
-  },
-  {
-   "id": "f7ea7a12-3454-4313-92bf-0ba6f91ac1fb",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 2,
-     "to_par": -2,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 5,
-     "to_par": 1,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (6 of 6 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 1",
-    "Adit Whorra did not finish hole 1"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch numbers are whole numbers (6 of 6 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Shiv Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (2) did not hole out, so the hole is unfinished; the card shows 2.",
-    "Adit Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (5) did not hole out, so the hole is unfinished; the card shows 5."
-   ]
-  },
-  {
-   "id": "ceefa29a-9737-41d4-ab8a-46a811ede979",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 2,
-     "to_par": -1,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Sanjiv Whorra",
-     "total": 3,
-     "to_par": 0,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Mohit Chawla",
-     "total": 1,
-     "to_par": -2,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 2,
-     "to_par": -1,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (8 of 8 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 5",
-    "Sanjiv Whorra did not finish hole 5",
-    "Mohit Chawla did not finish hole 5",
-    "Adit Whorra did not finish hole 5"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch numbers are whole numbers (8 of 8 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Shiv Whorra, 7 Nov, Pebble Beach, hole 5: the last counted stroke (2) did not hole out, so the hole is unfinished; the card shows 2.",
-    "Sanjiv Whorra, 7 Nov, Pebble Beach, hole 5: the last counted stroke (3) did not hole out, so the hole is unfinished; the card shows 3.",
-    "Mohit Chawla, 7 Nov, Pebble Beach, hole 5: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Adit Whorra, 7 Nov, Pebble Beach, hole 5: the last counted stroke (2) did not hole out, so the hole is unfinished; the card shows 2."
-   ]
-  },
-  {
-   "id": "cca460e9-8c68-432c-997c-35e8a2152354",
-   "label": "7 Nov, Payne's Valley 19th",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "paynes_valley_19th",
-   "course": "Payne's Valley 19th",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 4,
-     "to_par": 1,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 7,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 1
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (7 of 7 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more"
-   ],
-   "notes": [
-    "7 Nov, Payne's Valley 19th: test data -- launch numbers are whole numbers (7 of 7 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off)."
-   ]
-  },
-  {
-   "id": "27aef7a3-335c-40fc-9160-af0ac29f191c",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 8,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 8,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 1
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (3 of 3 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch numbers are whole numbers (3 of 3 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off)."
-   ]
-  },
-  {
-   "id": "cf435966-fb50-488c-8aaf-fca346ca8fdb",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 4,
-     "to_par": 0,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Sanjiv Whorra",
-     "total": 8,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Mohit Chawla",
-     "total": 5,
-     "to_par": 1,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 7,
-     "to_par": 3,
-     "holes_played": 1,
-     "holes_out": 1
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (14 of 18 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch numbers are whole numbers (14 of 18 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Sanjiv Whorra, 7 Nov, Pebble Beach, hole 1: no entry for stroke(s) 2."
-   ]
-  },
-  {
-   "id": "ad8d8241-5bc2-444b-96df-f1ad3310a641",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 1,
-     "to_par": -2,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 1,
-     "to_par": -2,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Mohit Chawla",
-     "total": 2,
-     "to_par": -1,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Sanjiv Whorra",
-     "total": 2,
-     "to_par": -1,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (6 of 6 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 5",
-    "Adit Whorra did not finish hole 5",
-    "Mohit Chawla did not finish hole 5",
-    "Sanjiv Whorra did not finish hole 5"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch numbers are whole numbers (6 of 6 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Shiv Whorra, 7 Nov, Pebble Beach, hole 5: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Adit Whorra, 7 Nov, Pebble Beach, hole 5: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Mohit Chawla, 7 Nov, Pebble Beach, hole 5: the last counted stroke (2) did not hole out, so the hole is unfinished; the card shows 2.",
-    "Sanjiv Whorra, 7 Nov, Pebble Beach, hole 5: the last counted stroke (2) did not hole out, so the hole is unfinished; the card shows 2."
-   ]
-  },
-  {
-   "id": "dd3d16e0-eed3-4b95-99b4-1b793b1e65e5",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 4,
-     "to_par": 1,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Sanjiv Whorra",
-     "total": 4,
-     "to_par": 1,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Mohit Chawla",
-     "total": 4,
-     "to_par": 1,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 4,
-     "to_par": 1,
-     "holes_played": 1,
-     "holes_out": 1
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (10 of 12 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch numbers are whole numbers (10 of 12 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off)."
-   ]
-  },
-  {
-   "id": "21b11d43-3972-4589-aaa3-e091923addcb",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 2,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 2,
-     "to_par": 0,
-     "holes_played": 2,
-     "holes_out": 0
-    },
-    {
-     "name": "Kabir Chathrath",
-     "total": 16,
-     "to_par": 8,
-     "holes_played": 2,
-     "holes_out": 2
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (11 of 11 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "2 holes played; a round needs 9 or more",
-    "Shiv Whorra won holes 5, 6 by concession (match play: no stroke score)"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch numbers are whole numbers (11 of 11 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Shiv Whorra, 7 Nov, Pebble Beach, hole 5: won by concession (match play) after 1 stroke: no stroke score, so the round is not a stroke round.",
-    "Shiv Whorra, 7 Nov, Pebble Beach, hole 5: stroke 0 is flagged holed with the ball 16.1 yd (48 ft) from the pin, but play went on to stroke 1. Scored by the rule as 1; if that stroke ended the hole it is 0.",
-    "Shiv Whorra, 7 Nov, Pebble Beach, hole 6: won by concession (match play) after 1 stroke: no stroke score, so the round is not a stroke round.",
-    "Shiv Whorra, 7 Nov, Pebble Beach, hole 6: stroke 0 is flagged holed with the ball 186.3 yd (559 ft) from the pin, but play went on to stroke 1. Scored by the rule as 1; if that stroke ended the hole it is 0."
-   ]
-  },
-  {
-   "id": "e9e82f9e-bf6d-4ae1-b51c-1ddd59eb4d2a",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 3,
-     "to_par": 0,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Manu Singh",
-     "total": 5,
-     "to_par": 2,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Sanjiv Whorra",
-     "total": 5,
-     "to_par": 2,
-     "holes_played": 1,
-     "holes_out": 1
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (8 of 10 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch numbers are whole numbers (8 of 10 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off)."
-   ]
-  },
-  {
-   "id": "b8ea8340-1cbd-424e-bf17-428494f39db9",
-   "label": "7 Nov, Payne's Valley 19th",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "paynes_valley_19th",
-   "course": "Payne's Valley 19th",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 5,
-     "to_par": 2,
-     "holes_played": 1,
-     "holes_out": 1
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (4 of 5 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more"
-   ],
-   "notes": [
-    "7 Nov, Payne's Valley 19th: test data -- launch numbers are whole numbers (4 of 5 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off)."
-   ]
-  },
-  {
-   "id": "519db4ed-462a-4656-9bfd-f3eae1db7a6a",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 2,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 15,
-     "to_par": 6,
-     "holes_played": 2,
-     "holes_out": 2
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 12,
-     "to_par": 3,
-     "holes_played": 2,
-     "holes_out": 2
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (15 of 18 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "2 holes played; a round needs 9 or more"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch numbers are whole numbers (15 of 18 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Adit Whorra, 7 Nov, Pebble Beach, hole 1: gimme given from 6.7 ft.",
-    "Adit Whorra, 7 Nov, Pebble Beach, hole 1: no entry for stroke(s) 7."
-   ]
-  },
-  {
-   "id": "88296187-e0b8-4d65-b4b1-575469d390ce",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 2,
-     "to_par": -2,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch angles are whole numbers (8 of 8), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 1",
-    "Adit Whorra did not finish hole 1"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch angles are whole numbers (8 of 8), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Shiv Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Adit Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (2) did not hole out, so the hole is unfinished; the card shows 2."
-   ]
-  },
-  {
-   "id": "16630127-c338-45de-aea4-d0e4bb6f3dbf",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 2,
-     "to_par": -2,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 2,
-     "to_par": -2,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch angles are whole numbers (11 of 11), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 1",
-    "Adit Whorra did not finish hole 1"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch angles are whole numbers (11 of 11), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Shiv Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (2) did not hole out, so the hole is unfinished; the card shows 2.",
-    "Adit Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (2) did not hole out, so the hole is unfinished; the card shows 2."
-   ]
-  },
-  {
-   "id": "77f48f44-a77f-4954-849b-18dc8b5cece1",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 4,
-     "to_par": 0,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 8,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 1
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (26 of 26 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 1"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch numbers are whole numbers (26 of 26 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Shiv Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (4) did not hole out, so the hole is unfinished; the card shows 4.",
-    "Adit Whorra, 7 Nov, Pebble Beach, hole 1: no entry for stroke(s) 6."
-   ]
-  },
-  {
-   "id": "b9d02f39-dbf0-4193-96d9-938e338bd6ed",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (2 of 2 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 1"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch numbers are whole numbers (2 of 2 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Shiv Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
-   ]
-  },
-  {
-   "id": "c6f164a0-e283-407c-b2c6-ebde6985cb6d",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Nikhil Varma",
-     "total": 2,
-     "to_par": -2,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Atul Kumar",
-     "total": 2,
-     "to_par": -2,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Sanjiv Whorra",
-     "total": 3,
-     "to_par": -1,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Shiv Whorra",
-     "total": 3,
-     "to_par": -1,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (10 of 10 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more",
-    "Nikhil Varma did not finish hole 1",
-    "Atul Kumar did not finish hole 1",
-    "Sanjiv Whorra did not finish hole 1",
-    "Shiv Whorra did not finish hole 1"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch numbers are whole numbers (10 of 10 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Nikhil Varma, 7 Nov, Pebble Beach, hole 1: the last counted stroke (2) did not hole out, so the hole is unfinished; the card shows 2.",
-    "Atul Kumar, 7 Nov, Pebble Beach, hole 1: the last counted stroke (2) did not hole out, so the hole is unfinished; the card shows 2.",
-    "Sanjiv Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (3) did not hole out, so the hole is unfinished; the card shows 3.",
-    "Shiv Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (3) did not hole out, so the hole is unfinished; the card shows 3."
-   ]
-  },
-  {
-   "id": "e9d5ad74-a6ea-4709-bfe6-23286f7fb52f",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Nikhil Varma",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Atul Kumar",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Sanjiv Whorra",
-     "total": 2,
-     "to_par": -2,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (4 of 4 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more",
-    "Nikhil Varma did not finish hole 1",
-    "Atul Kumar did not finish hole 1",
-    "Sanjiv Whorra did not finish hole 1"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch numbers are whole numbers (4 of 4 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Nikhil Varma, 7 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Atul Kumar, 7 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Sanjiv Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (2) did not hole out, so the hole is unfinished; the card shows 2."
-   ]
-  },
-  {
-   "id": "43c80cf3-6abb-42a6-a6a4-53140f9edda3",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 4,
-     "to_par": 0,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 4,
-     "to_par": 0,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (8 of 8 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 1",
-    "Adit Whorra did not finish hole 1"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch numbers are whole numbers (8 of 8 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Shiv Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (4) did not hole out, so the hole is unfinished; the card shows 4.",
-    "Adit Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (4) did not hole out, so the hole is unfinished; the card shows 4."
-   ]
-  },
-  {
-   "id": "b7aa6b0e-1c60-4ffc-9009-686ffa464208",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Kabir Chathrath",
-     "total": 3,
-     "to_par": -1,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Sanjiv Whorra",
-     "total": 3,
-     "to_par": -1,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Mohit Chawla",
-     "total": 3,
-     "to_par": -1,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Shiv Whorra",
-     "total": 3,
-     "to_par": -1,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (12 of 12 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more",
-    "Kabir Chathrath did not finish hole 1",
-    "Sanjiv Whorra did not finish hole 1",
-    "Mohit Chawla did not finish hole 1",
-    "Shiv Whorra did not finish hole 1"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch numbers are whole numbers (12 of 12 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Kabir Chathrath, 7 Nov, Pebble Beach, hole 1: the last counted stroke (3) did not hole out, so the hole is unfinished; the card shows 3.",
-    "Sanjiv Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (3) did not hole out, so the hole is unfinished; the card shows 3.",
-    "Mohit Chawla, 7 Nov, Pebble Beach, hole 1: the last counted stroke (3) did not hole out, so the hole is unfinished; the card shows 3.",
-    "Shiv Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (3) did not hole out, so the hole is unfinished; the card shows 3."
-   ]
-  },
-  {
-   "id": "a750f80a-df1f-4743-b854-e883afa11afb",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Kabir Chathrath",
-     "total": 5,
-     "to_par": 1,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Sanjiv Whorra",
-     "total": 6,
-     "to_par": 2,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Mohit Chawla",
-     "total": 7,
-     "to_par": 3,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Shiv Whorra",
-     "total": 5,
-     "to_par": 1,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (16 of 21 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more",
-    "Kabir Chathrath did not finish hole 1",
-    "Shiv Whorra did not finish hole 1"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch numbers are whole numbers (16 of 21 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Kabir Chathrath, 7 Nov, Pebble Beach, hole 1: the last counted stroke (5) did not hole out, so the hole is unfinished; the card shows 5.",
-    "Sanjiv Whorra, 7 Nov, Pebble Beach, hole 1: gimme given from 14.9 ft.",
-    "Shiv Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (5) did not hole out, so the hole is unfinished; the card shows 5."
-   ]
-  },
-  {
-   "id": "31cfb678-790a-40e6-b397-ddb5b9990686",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 4,
-     "to_par": 0,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 4,
-     "to_par": 0,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (8 of 8 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 1",
-    "Adit Whorra did not finish hole 1"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch numbers are whole numbers (8 of 8 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Shiv Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (4) did not hole out, so the hole is unfinished; the card shows 4.",
-    "Adit Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (4) did not hole out, so the hole is unfinished; the card shows 4."
-   ]
-  },
-  {
-   "id": "3371aafa-f168-4f93-b482-7b08cb776872",
-   "label": "7 Nov, Putt Warehouse",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "putt_warehouse_gsp",
-   "course": "Putt Warehouse",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 1,
-     "to_par": -2,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (16 of 16 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "fantasy course: not counted in the stats",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 1"
-   ],
-   "notes": [
-    "7 Nov, Putt Warehouse: test data -- launch numbers are whole numbers (16 of 16 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Shiv Whorra, 7 Nov, Putt Warehouse, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
-   ]
-  },
-  {
-   "id": "178bcd99-9e8e-4821-861d-b6a372680499",
-   "label": "7 Nov, Putt Warehouse",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "putt_warehouse_gsp",
-   "course": "Putt Warehouse",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 2,
-     "to_par": -1,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (65 of 65 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "fantasy course: not counted in the stats",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 1"
-   ],
-   "notes": [
-    "7 Nov, Putt Warehouse: test data -- launch numbers are whole numbers (65 of 65 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Shiv Whorra, 7 Nov, Putt Warehouse, hole 1: the last counted stroke (2) did not hole out, so the hole is unfinished; the card shows 2."
-   ]
-  },
-  {
-   "id": "2552d404-8f07-4f2d-aaf7-c7069db2769e",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (2 of 2 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 1",
-    "Adit Whorra did not finish hole 1"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch numbers are whole numbers (2 of 2 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Shiv Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Adit Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
-   ]
-  },
-  {
-   "id": "691a61f4-f170-44b9-8053-499b2a2f13d4",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Atul Kumar",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Sanjiv Whorra",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (4 of 4 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 1",
-    "Atul Kumar did not finish hole 1",
-    "Sanjiv Whorra did not finish hole 1",
-    "Adit Whorra did not finish hole 1"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch numbers are whole numbers (4 of 4 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Shiv Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Atul Kumar, 7 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Sanjiv Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Adit Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
-   ]
-  },
-  {
-   "id": "a00eb256-a8f3-4f20-8f00-94bd4e4d5433",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 2,
-     "to_par": -2,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 2,
-     "to_par": -2,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Sanjiv Whorra",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Atul Kumar",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (6 of 6 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 1",
-    "Adit Whorra did not finish hole 1",
-    "Sanjiv Whorra did not finish hole 1",
-    "Atul Kumar did not finish hole 1"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch numbers are whole numbers (6 of 6 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Shiv Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (2) did not hole out, so the hole is unfinished; the card shows 2.",
-    "Adit Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (2) did not hole out, so the hole is unfinished; the card shows 2.",
-    "Sanjiv Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Atul Kumar, 7 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
-   ]
-  },
-  {
-   "id": "8b61f22d-0b29-4392-87c6-28d7d3fc1cc3",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Sanjiv Whorra",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 2,
-     "to_par": -2,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Atul Kumar",
-     "total": 2,
-     "to_par": -2,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (4 of 4 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 1",
-    "Sanjiv Whorra did not finish hole 1",
-    "Adit Whorra did not finish hole 1",
-    "Atul Kumar did not finish hole 1"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch numbers are whole numbers (4 of 4 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Shiv Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Sanjiv Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Adit Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (2) did not hole out, so the hole is unfinished; the card shows 2.",
-    "Adit Whorra, 7 Nov, Pebble Beach, hole 1: no entry for stroke(s) 1.",
-    "Atul Kumar, 7 Nov, Pebble Beach, hole 1: the last counted stroke (2) did not hole out, so the hole is unfinished; the card shows 2.",
-    "Atul Kumar, 7 Nov, Pebble Beach, hole 1: no entry for stroke(s) 1."
-   ]
-  },
-  {
-   "id": "f0018300-e2d2-4abd-967a-10b53c4de28d",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (2 of 2 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 1",
-    "Adit Whorra did not finish hole 1"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch numbers are whole numbers (2 of 2 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Shiv Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Adit Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
-   ]
-  },
-  {
-   "id": "ab984767-63b9-42fd-94d1-1c58ddb3bcb0",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (2 of 2 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 1",
-    "Adit Whorra did not finish hole 1"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch numbers are whole numbers (2 of 2 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Shiv Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Adit Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
-   ]
-  },
-  {
-   "id": "3e0f4472-d356-4537-add7-d38cd7ab0a44",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 2,
-     "to_par": -2,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Atul Kumar",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Sanjiv Whorra",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (5 of 5 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 1",
-    "Atul Kumar did not finish hole 1",
-    "Sanjiv Whorra did not finish hole 1",
-    "Adit Whorra did not finish hole 1"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch numbers are whole numbers (5 of 5 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Shiv Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (2) did not hole out, so the hole is unfinished; the card shows 2.",
-    "Atul Kumar, 7 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Sanjiv Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Adit Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
-   ]
-  },
-  {
-   "id": "56fcab9a-7dc3-41a2-9d0e-b231965faa9a",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Sanjiv Whorra",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Atul Kumar",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (4 of 4 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 1",
-    "Adit Whorra did not finish hole 1",
-    "Sanjiv Whorra did not finish hole 1",
-    "Atul Kumar did not finish hole 1"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch numbers are whole numbers (4 of 4 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Shiv Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Adit Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Sanjiv Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Atul Kumar, 7 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
-   ]
-  },
-  {
-   "id": "008e88f7-d540-4e7b-9434-e61d56975c71",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Mohit Chawla",
-     "total": 3,
-     "to_par": -1,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (6 of 6 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 1",
-    "Adit Whorra did not finish hole 1",
-    "Mohit Chawla did not finish hole 1"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch numbers are whole numbers (6 of 6 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Shiv Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Adit Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Mohit Chawla, 7 Nov, Pebble Beach, hole 1: the last counted stroke (3) did not hole out, so the hole is unfinished; the card shows 3."
-   ]
-  },
-  {
-   "id": "2a21974c-9723-4392-aabb-26bd02775794",
-   "label": "7 Nov, Whispering Pines",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "whispering_pines_gsp",
-   "course": "Whispering Pines",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 7,
-     "to_par": 3,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 7,
-     "to_par": 3,
-     "holes_played": 1,
-     "holes_out": 1
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (8 of 14 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more"
-   ],
-   "notes": [
-    "7 Nov, Whispering Pines: test data -- launch numbers are whole numbers (8 of 14 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off)."
-   ]
-  },
-  {
-   "id": "ae969adf-cba4-4cae-9e5f-8974aabea29a",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Nikhil Varma",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (2 of 2 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 1",
-    "Nikhil Varma did not finish hole 1"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch numbers are whole numbers (2 of 2 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Shiv Whorra, 7 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Nikhil Varma, 7 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
-   ]
-  },
-  {
-   "id": "a42c81e6-3bfa-4145-a4e7-aec908c5a52e",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 8,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Kabir Chathrath",
-     "total": 7,
-     "to_par": 3,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Sanjiv Whorra",
-     "total": 7,
-     "to_par": 3,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Mohit Chawla",
-     "total": 7,
-     "to_par": 3,
-     "holes_played": 1,
-     "holes_out": 1
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (16 of 28 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch numbers are whole numbers (16 of 28 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off)."
-   ]
-  },
-  {
-   "id": "c0919b5a-c94c-4c3d-ab0b-b449bb231689",
-   "label": "7 Nov, Pebble Beach",
-   "date": "2026-11-07",
-   "start": "2026-11-07",
-   "end": "2026-11-07",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 2,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 11,
-     "to_par": 2,
-     "holes_played": 2,
-     "holes_out": 1
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 8,
-     "to_par": -1,
-     "holes_played": 2,
-     "holes_out": 1
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (14 of 17 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "2 holes played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 2",
-    "Adit Whorra did not finish hole 2"
-   ],
-   "notes": [
-    "7 Nov, Pebble Beach: test data -- launch numbers are whole numbers (14 of 17 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Shiv Whorra, 7 Nov, Pebble Beach, hole 2: the last counted stroke (3) did not hole out, so the hole is unfinished; the card shows 3.",
-    "Adit Whorra, 7 Nov, Pebble Beach, hole 2: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
-   ]
-  },
-  {
-   "id": "eb25bb56-e15d-4961-a4d8-c5e0de17dd56",
-   "label": "6 Nov, Pebble Beach",
-   "date": "2026-11-06",
-   "start": "2026-11-06",
-   "end": "2026-11-06",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 8,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 1
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (2 of 2 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more"
-   ],
-   "notes": [
-    "6 Nov, Pebble Beach: test data -- launch numbers are whole numbers (2 of 2 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off)."
-   ]
-  },
-  {
-   "id": "b85ad910-35ba-4101-a5ab-782023351da9",
-   "label": "6 Nov, Pebble Beach",
-   "date": "2026-11-06",
-   "start": "2026-11-06",
-   "end": "2026-11-06",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Kabir Chathrath",
-     "total": 4,
-     "to_par": 0,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Mohit Chawla",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Sanjiv Whorra",
-     "total": 3,
-     "to_par": -1,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (9 of 9 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 1",
-    "Kabir Chathrath did not finish hole 1",
-    "Mohit Chawla did not finish hole 1",
-    "Sanjiv Whorra did not finish hole 1"
-   ],
-   "notes": [
-    "6 Nov, Pebble Beach: test data -- launch numbers are whole numbers (9 of 9 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Shiv Whorra, 6 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Kabir Chathrath, 6 Nov, Pebble Beach, hole 1: the last counted stroke (4) did not hole out, so the hole is unfinished; the card shows 4.",
-    "Mohit Chawla, 6 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Sanjiv Whorra, 6 Nov, Pebble Beach, hole 1: the last counted stroke (3) did not hole out, so the hole is unfinished; the card shows 3."
-   ]
-  },
-  {
-   "id": "79b36a9a-1e78-4bf9-8b6b-7e91bf0954b6",
-   "label": "6 Nov, Pebble Beach",
-   "date": "2026-11-06",
-   "start": "2026-11-06",
-   "end": "2026-11-06",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 2,
-     "to_par": -2,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (3 of 3 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 1",
-    "Adit Whorra did not finish hole 1"
-   ],
-   "notes": [
-    "6 Nov, Pebble Beach: test data -- launch numbers are whole numbers (3 of 3 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Shiv Whorra, 6 Nov, Pebble Beach, hole 1: the last counted stroke (2) did not hole out, so the hole is unfinished; the card shows 2.",
-    "Adit Whorra, 6 Nov, Pebble Beach, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
-   ]
-  },
-  {
-   "id": "3d63bd15-95fe-443d-b473-4a85e20341e5",
-   "label": "6 Nov, Pebble Beach",
-   "date": "2026-11-06",
-   "start": "2026-11-06",
-   "end": "2026-11-06",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 3,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 24,
-     "to_par": 11,
-     "holes_played": 3,
-     "holes_out": 3
-    },
-    {
-     "name": "Kabir Chathrath",
-     "total": 22,
-     "to_par": 9,
-     "holes_played": 3,
-     "holes_out": 3
-    },
-    {
-     "name": "Mohit Chawla",
-     "total": 25,
-     "to_par": 12,
-     "holes_played": 3,
-     "holes_out": 3
-    },
-    {
-     "name": "Sanjiv Whorra",
-     "total": 25,
-     "to_par": 12,
-     "holes_played": 3,
-     "holes_out": 3
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (20 of 22 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "3 holes played; a round needs 9 or more"
-   ],
-   "notes": [
-    "6 Nov, Pebble Beach: test data -- launch numbers are whole numbers (20 of 22 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Kabir Chathrath, 6 Nov, Pebble Beach, hole 2, stroke 1: putter shot of 242.4 yd at 140 mph, landed in fairway, mulliganed; left out of putter distances (wrong club selected in GSPro?)."
-   ]
-  },
-  {
-   "id": "fac81aee-9513-41fe-a335-a85955da73e1",
-   "label": "6 Nov, Georgia Threes",
-   "date": "2026-11-06",
-   "start": "2026-11-06",
-   "end": "2026-11-06",
-   "course_key": "georgia_threes_gsp",
-   "course": "Georgia Threes",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 7,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 7,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 1
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (14 of 14 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more"
-   ],
-   "notes": [
-    "6 Nov, Georgia Threes: test data -- launch numbers are whole numbers (14 of 14 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off)."
-   ]
-  },
-  {
-   "id": "ca756b1a-3475-48fe-98d2-0865680e9f3a",
-   "label": "6 Nov, Georgia Threes",
-   "date": "2026-11-06",
-   "start": "2026-11-06",
-   "end": "2026-11-06",
-   "course_key": "georgia_threes_gsp",
-   "course": "Georgia Threes",
-   "holes_played": 2,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 6,
-     "to_par": 0,
-     "holes_played": 2,
-     "holes_out": 2
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (2 of 4 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "2 holes played; a round needs 9 or more"
-   ],
-   "notes": [
-    "6 Nov, Georgia Threes: test data -- launch numbers are whole numbers (2 of 4 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off)."
-   ]
-  },
-  {
-   "id": "1adce4cb-df84-45e6-a8f9-18a5dcd12d6c",
-   "label": "6 Nov, Georgia Threes",
-   "date": "2026-11-06",
-   "start": "2026-11-06",
-   "end": "2026-11-06",
-   "course_key": "georgia_threes_gsp",
-   "course": "Georgia Threes",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 3,
-     "to_par": 0,
-     "holes_played": 1,
-     "holes_out": 1
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (1 of 2 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more"
-   ],
-   "notes": [
-    "6 Nov, Georgia Threes: test data -- launch numbers are whole numbers (1 of 2 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off)."
-   ]
-  },
-  {
-   "id": "c8795e27-566f-49ea-a0f4-8561b2591eb1",
-   "label": "6 Nov, Georgia Threes",
-   "date": "2026-11-06",
-   "start": "2026-11-06",
-   "end": "2026-11-06",
-   "course_key": "georgia_threes_gsp",
-   "course": "Georgia Threes",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 3,
-     "to_par": 0,
-     "holes_played": 1,
-     "holes_out": 1
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (1 of 2 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more"
-   ],
-   "notes": [
-    "6 Nov, Georgia Threes: test data -- launch numbers are whole numbers (1 of 2 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off)."
-   ]
-  },
-  {
-   "id": "a47505f1-94f7-4a98-83d2-e72fdf75ef45",
-   "label": "6 Nov, Georgia Threes",
-   "date": "2026-11-06",
-   "start": "2026-11-06",
-   "end": "2026-11-06",
-   "course_key": "georgia_threes_gsp",
-   "course": "Georgia Threes",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 7,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 4,
-     "to_par": 1,
-     "holes_played": 1,
-     "holes_out": 1
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (5 of 8 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more"
-   ],
-   "notes": [
-    "6 Nov, Georgia Threes: test data -- launch numbers are whole numbers (5 of 8 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off).",
-    "Shiv Whorra, 6 Nov, Georgia Threes, hole 3: no entry for stroke(s) 2."
-   ]
-  },
-  {
-   "id": "79bc7985-fdd7-4da2-823f-af75e7444488",
-   "label": "6 Nov, Georgia Threes",
-   "date": "2026-11-06",
-   "start": "2026-11-06",
-   "end": "2026-11-06",
-   "course_key": "georgia_threes_gsp",
-   "course": "Georgia Threes",
-   "holes_played": 2,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 6,
-     "to_par": 0,
-     "holes_played": 2,
-     "holes_out": 2
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 10,
-     "to_par": 4,
-     "holes_played": 2,
-     "holes_out": 2
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (14 of 18 ball speeds), typed rather than measured",
-    "while the deck was in TEST MODE (projector check off)",
-    "2 holes played; a round needs 9 or more"
-   ],
-   "notes": [
-    "6 Nov, Georgia Threes: test data -- launch numbers are whole numbers (14 of 18 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off)."
-   ]
-  },
   {
    "id": "96fd0173-51d6-4753-9fa9-0f7d4ad1b090",
    "label": "4 Nov, Georgia Threes",
@@ -14827,6 +12731,7 @@
    ],
    "test": false,
    "reasons": [
+    "fantasy course: not counted in the stats",
     "1 hole played; a round needs 9 or more"
    ],
    "notes": []
@@ -14881,682 +12786,6 @@
     "Adit Whorra, 30 Oct, Top of the Rock, hole 4: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
     "Ashwin Hoon, 30 Oct, Top of the Rock, hole 4: no entry for stroke(s) 2.",
     "Anil Mehra, 30 Oct, Top of the Rock, hole 4: no entry for stroke(s) 2."
-   ]
-  },
-  {
-   "id": "f82ec176-8544-49b8-ad07-13fc4f073260",
-   "label": "28 Oct, Harbour Town Golf Links",
-   "date": "2026-10-28",
-   "start": "2026-10-28",
-   "end": "2026-10-28",
-   "course_key": "HarbourTown_GSP",
-   "course": "Harbour Town Golf Links",
-   "holes_played": 3,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 25,
-     "to_par": 12,
-     "holes_played": 3,
-     "holes_out": 3
-    },
-    {
-     "name": "Sanjiv Whorra",
-     "total": 25,
-     "to_par": 12,
-     "holes_played": 3,
-     "holes_out": 3
-    },
-    {
-     "name": "Manu Singh",
-     "total": 25,
-     "to_par": 12,
-     "holes_played": 3,
-     "holes_out": 3
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 25,
-     "to_par": 12,
-     "holes_played": 3,
-     "holes_out": 3
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "while the deck was in TEST MODE (projector check off)",
-    "3 holes played; a round needs 9 or more"
-   ],
-   "notes": [
-    "28 Oct, Harbour Town Golf Links: test data -- while the deck was in TEST MODE (projector check off)."
-   ]
-  },
-  {
-   "id": "fd77eb3c-26a8-4b99-872c-5b4dd73599a9",
-   "label": "28 Oct, Harbour Town Golf Links",
-   "date": "2026-10-28",
-   "start": "2026-10-28",
-   "end": "2026-10-28",
-   "course_key": "HarbourTown_GSP",
-   "course": "Harbour Town Golf Links",
-   "holes_played": 3,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 25,
-     "to_par": 12,
-     "holes_played": 3,
-     "holes_out": 3
-    },
-    {
-     "name": "Sanjiv Whorra",
-     "total": 25,
-     "to_par": 12,
-     "holes_played": 3,
-     "holes_out": 3
-    },
-    {
-     "name": "Manu Singh",
-     "total": 25,
-     "to_par": 12,
-     "holes_played": 3,
-     "holes_out": 3
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 25,
-     "to_par": 12,
-     "holes_played": 3,
-     "holes_out": 3
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "while the deck was in TEST MODE (projector check off)",
-    "3 holes played; a round needs 9 or more"
-   ],
-   "notes": [
-    "28 Oct, Harbour Town Golf Links: test data -- while the deck was in TEST MODE (projector check off)."
-   ]
-  },
-  {
-   "id": "2cbb16d2-20f1-45bc-99af-cba1e521b5b3",
-   "label": "28 Oct, Backwoods Chip n Putt",
-   "date": "2026-10-28",
-   "start": "2026-10-28",
-   "end": "2026-10-28",
-   "course_key": "BackwoodsPar3_gsp",
-   "course": "Backwoods Chip n Putt",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 7,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 7,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 1
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "while the deck was in TEST MODE (projector check off)",
-    "fantasy course: not counted in the stats",
-    "1 hole played; a round needs 9 or more"
-   ],
-   "notes": [
-    "28 Oct, Backwoods Chip n Putt: test data -- while the deck was in TEST MODE (projector check off)."
-   ]
-  },
-  {
-   "id": "56ef4a44-7865-409c-b7ec-f6173241d5ba",
-   "label": "28 Oct, Pebble Beach",
-   "date": "2026-10-28",
-   "start": "2026-10-28",
-   "end": "2026-10-28",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 3,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 25,
-     "to_par": 12,
-     "holes_played": 3,
-     "holes_out": 3
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 25,
-     "to_par": 12,
-     "holes_played": 3,
-     "holes_out": 3
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "while the deck was in TEST MODE (projector check off)",
-    "3 holes played; a round needs 9 or more"
-   ],
-   "notes": [
-    "28 Oct, Pebble Beach: test data -- while the deck was in TEST MODE (projector check off)."
-   ]
-  },
-  {
-   "id": "04c801b6-ff4c-4add-9281-7d706d48681e",
-   "label": "28 Oct, Harbour Town Golf Links",
-   "date": "2026-10-28",
-   "start": "2026-10-28",
-   "end": "2026-10-28",
-   "course_key": "HarbourTown_GSP",
-   "course": "Harbour Town Golf Links",
-   "holes_played": 9,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 72,
-     "to_par": 36,
-     "holes_played": 9,
-     "holes_out": 9
-    },
-    {
-     "name": "Sanjiv Whorra",
-     "total": 72,
-     "to_par": 36,
-     "holes_played": 9,
-     "holes_out": 9
-    },
-    {
-     "name": "Manu Singh",
-     "total": 72,
-     "to_par": 36,
-     "holes_played": 9,
-     "holes_out": 9
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 72,
-     "to_par": 36,
-     "holes_played": 9,
-     "holes_out": 9
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "while the deck was in TEST MODE (projector check off)"
-   ],
-   "notes": [
-    "28 Oct, Harbour Town Golf Links: test data -- while the deck was in TEST MODE (projector check off)."
-   ]
-  },
-  {
-   "id": "1bb64dbe-8e13-4832-aca5-d96f8dfb4a6a",
-   "label": "27 Oct, Pebble Beach",
-   "date": "2026-10-27",
-   "start": "2026-10-27",
-   "end": "2026-10-28",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 9,
-   "players": [
-    {
-     "name": "Adit Whorra",
-     "total": 72,
-     "to_par": 36,
-     "holes_played": 9,
-     "holes_out": 9
-    },
-    {
-     "name": "Shiv Whorra",
-     "total": 72,
-     "to_par": 36,
-     "holes_played": 9,
-     "holes_out": 9
-    },
-    {
-     "name": "Manu Singh",
-     "total": 72,
-     "to_par": 36,
-     "holes_played": 9,
-     "holes_out": 9
-    },
-    {
-     "name": "Sanjiv Whorra",
-     "total": 72,
-     "to_par": 36,
-     "holes_played": 9,
-     "holes_out": 9
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "while the deck was in TEST MODE (projector check off)"
-   ],
-   "notes": [
-    "27 Oct, Pebble Beach: test data -- while the deck was in TEST MODE (projector check off)."
-   ]
-  },
-  {
-   "id": "a9fd1fcc-9e31-45f4-9156-9d130331becb",
-   "label": "27 Oct, Torrey Pines (North)",
-   "date": "2026-10-27",
-   "start": "2026-10-27",
-   "end": "2026-10-27",
-   "course_key": "TorreyPines-North_gsp",
-   "course": "Torrey Pines (North)",
-   "holes_played": 10,
-   "players": [
-    {
-     "name": "Manu Singh",
-     "total": 39,
-     "to_par": 20,
-     "holes_played": 10,
-     "holes_out": 5
-    },
-    {
-     "name": "Shiv Whorra",
-     "total": 49,
-     "to_par": 24,
-     "holes_played": 10,
-     "holes_out": 6
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "while the deck was in TEST MODE (projector check off)",
-    "Manu Singh won holes 1, 3, 5, 7, 9 by concession (match play: no stroke score)",
-    "Shiv Whorra won holes 2, 4, 6, 8 by concession (match play: no stroke score)"
-   ],
-   "notes": [
-    "27 Oct, Torrey Pines (North): test data -- while the deck was in TEST MODE (projector check off).",
-    "Manu Singh, 27 Oct, Torrey Pines (North), hole 1: won by concession (match play) after 0 strokes: no stroke score, so the round is not a stroke round.",
-    "Manu Singh, 27 Oct, Torrey Pines (North), hole 3: won by concession (match play) after 0 strokes: no stroke score, so the round is not a stroke round.",
-    "Manu Singh, 27 Oct, Torrey Pines (North), hole 5: won by concession (match play) after 0 strokes: no stroke score, so the round is not a stroke round.",
-    "Manu Singh, 27 Oct, Torrey Pines (North), hole 7: won by concession (match play) after 0 strokes: no stroke score, so the round is not a stroke round.",
-    "Manu Singh, 27 Oct, Torrey Pines (North), hole 9: won by concession (match play) after 0 strokes: no stroke score, so the round is not a stroke round.",
-    "Shiv Whorra, 27 Oct, Torrey Pines (North), hole 2: won by concession (match play) after 0 strokes: no stroke score, so the round is not a stroke round.",
-    "Shiv Whorra, 27 Oct, Torrey Pines (North), hole 4: won by concession (match play) after 0 strokes: no stroke score, so the round is not a stroke round.",
-    "Shiv Whorra, 27 Oct, Torrey Pines (North), hole 6: won by concession (match play) after 0 strokes: no stroke score, so the round is not a stroke round.",
-    "Shiv Whorra, 27 Oct, Torrey Pines (North), hole 8: won by concession (match play) after 0 strokes: no stroke score, so the round is not a stroke round.",
-    "Shiv Whorra, 27 Oct, Torrey Pines (North), hole 18: stroke 0 is flagged holed with the ball 2707.7 yd (8123 ft) from the pin, but play went on to stroke 8. Scored by the rule as 8; if that stroke ended the hole it is 0."
-   ]
-  },
-  {
-   "id": "8aa3349e-8a9f-44f1-82c4-80e2de10c33c",
-   "label": "27 Oct, Royal Portrush (Dunluce)",
-   "date": "2026-10-27",
-   "start": "2026-10-27",
-   "end": "2026-10-27",
-   "course_key": "Portrush_GM_GSP",
-   "course": "Royal Portrush (Dunluce)",
-   "holes_played": 9,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 72,
-     "to_par": 36,
-     "holes_played": 9,
-     "holes_out": 9
-    },
-    {
-     "name": "Sanjiv Whorra",
-     "total": 72,
-     "to_par": 36,
-     "holes_played": 9,
-     "holes_out": 9
-    },
-    {
-     "name": "Manu Singh",
-     "total": 72,
-     "to_par": 36,
-     "holes_played": 9,
-     "holes_out": 9
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 72,
-     "to_par": 36,
-     "holes_played": 9,
-     "holes_out": 9
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "while the deck was in TEST MODE (projector check off)"
-   ],
-   "notes": [
-    "27 Oct, Royal Portrush (Dunluce): test data -- while the deck was in TEST MODE (projector check off).",
-    "27 Oct, Royal Portrush (Dunluce): 21-minute pause; 14 shots after it: Manu Singh hole 6 stroke 7, I6 2034.6 yd; Adit Whorra hole 6 stroke 7, I6 2034.6 yd; Shiv Whorra hole 8 stroke 8, DR 1346.0 yd; Sanjiv Whorra hole 8 stroke 8, DR 1612.4 yd; ...."
-   ]
-  },
-  {
-   "id": "4b56155d-986a-4057-ae40-16e7799b619c",
-   "label": "27 Oct, Harbour Town Golf Links",
-   "date": "2026-10-27",
-   "start": "2026-10-27",
-   "end": "2026-10-27",
-   "course_key": "HarbourTown_GSP",
-   "course": "Harbour Town Golf Links",
-   "holes_played": 9,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 72,
-     "to_par": 36,
-     "holes_played": 9,
-     "holes_out": 9
-    },
-    {
-     "name": "Sanjiv Whorra",
-     "total": 72,
-     "to_par": 36,
-     "holes_played": 9,
-     "holes_out": 9
-    },
-    {
-     "name": "Manu Singh",
-     "total": 72,
-     "to_par": 36,
-     "holes_played": 9,
-     "holes_out": 9
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 72,
-     "to_par": 36,
-     "holes_played": 9,
-     "holes_out": 9
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "while the deck was in TEST MODE (projector check off)"
-   ],
-   "notes": [
-    "27 Oct, Harbour Town Golf Links: test data -- while the deck was in TEST MODE (projector check off)."
-   ]
-  },
-  {
-   "id": "1108875f-2cab-4d83-a785-b742501af9a0",
-   "label": "27 Oct, Pebble Beach",
-   "date": "2026-10-27",
-   "start": "2026-10-27",
-   "end": "2026-10-27",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 9,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 72,
-     "to_par": 36,
-     "holes_played": 9,
-     "holes_out": 9
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 72,
-     "to_par": 36,
-     "holes_played": 9,
-     "holes_out": 9
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "while the deck was in TEST MODE (projector check off)"
-   ],
-   "notes": [
-    "27 Oct, Pebble Beach: test data -- while the deck was in TEST MODE (projector check off)."
-   ]
-  },
-  {
-   "id": "ddd1dc2e-a2c7-43be-919e-261ae6315e52",
-   "label": "27 Oct, Harbour Town Golf Links",
-   "date": "2026-10-27",
-   "start": "2026-10-27",
-   "end": "2026-10-27",
-   "course_key": "HarbourTown_GSP",
-   "course": "Harbour Town Golf Links",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 8,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 8,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Manu Singh",
-     "total": 8,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Sanjiv Whorra",
-     "total": 8,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 1
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more"
-   ],
-   "notes": [
-    "27 Oct, Harbour Town Golf Links: test data -- while the deck was in TEST MODE (projector check off)."
-   ]
-  },
-  {
-   "id": "76fa51b0-0f8e-40e8-b2b4-3cb81a88a0f9",
-   "label": "27 Oct, Harbour Town Golf Links",
-   "date": "2026-10-27",
-   "start": "2026-10-27",
-   "end": "2026-10-27",
-   "course_key": "HarbourTown_GSP",
-   "course": "Harbour Town Golf Links",
-   "holes_played": 2,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 17,
-     "to_par": 8,
-     "holes_played": 2,
-     "holes_out": 2
-    },
-    {
-     "name": "Sanjiv Whorra",
-     "total": 8,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Manu Singh",
-     "total": 8,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 14,
-     "to_par": 5,
-     "holes_played": 2,
-     "holes_out": 2
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "while the deck was in TEST MODE (projector check off)",
-    "2 holes played; a round needs 9 or more",
-    "Sanjiv Whorra did not finish hole 2",
-    "Manu Singh did not finish hole 2"
-   ],
-   "notes": [
-    "27 Oct, Harbour Town Golf Links: test data -- while the deck was in TEST MODE (projector check off).",
-    "Adit Whorra, 27 Oct, Harbour Town Golf Links, hole 1: score changed to 5 with Edit-Score."
-   ]
-  },
-  {
-   "id": "d0ba2101-f20f-4e0b-beff-96f49ae4e8ec",
-   "label": "27 Oct, Backwoods Chip n Putt",
-   "date": "2026-10-27",
-   "start": "2026-10-27",
-   "end": "2026-10-27",
-   "course_key": "BackwoodsPar3_gsp",
-   "course": "Backwoods Chip n Putt",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 7,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 7,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 1
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "while the deck was in TEST MODE (projector check off)",
-    "fantasy course: not counted in the stats",
-    "1 hole played; a round needs 9 or more"
-   ],
-   "notes": [
-    "27 Oct, Backwoods Chip n Putt: test data -- while the deck was in TEST MODE (projector check off)."
-   ]
-  },
-  {
-   "id": "15ce6e3c-d960-4878-8d80-9b98c87ba78a",
-   "label": "27 Oct, Harbour Town Golf Links",
-   "date": "2026-10-27",
-   "start": "2026-10-27",
-   "end": "2026-10-27",
-   "course_key": "HarbourTown_GSP",
-   "course": "Harbour Town Golf Links",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 8,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 8,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Manu Singh",
-     "total": 8,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Sanjiv Whorra",
-     "total": 8,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 1
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "while the deck was in TEST MODE (projector check off)",
-    "1 hole played; a round needs 9 or more"
-   ],
-   "notes": [
-    "27 Oct, Harbour Town Golf Links: test data -- while the deck was in TEST MODE (projector check off)."
-   ]
-  },
-  {
-   "id": "bae0585e-ce64-4b49-a798-dad2103ae0ab",
-   "label": "27 Oct, Harbour Town Golf Links",
-   "date": "2026-10-27",
-   "start": "2026-10-27",
-   "end": "2026-10-27",
-   "course_key": "HarbourTown_GSP",
-   "course": "Harbour Town Golf Links",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Adit Whorra",
-     "total": 8,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Manu Singh",
-     "total": 8,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 1
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "live QA in TEST MODE (27 Oct)",
-    "1 hole played; a round needs 9 or more"
-   ],
-   "notes": [
-    "27 Oct, Harbour Town Golf Links: test data -- live QA in TEST MODE (27 Oct)."
-   ]
-  },
-  {
-   "id": "220e77a9-7b26-486c-9891-4bbfeb5c14bb",
-   "label": "26 Oct, Pebble Beach",
-   "date": "2026-10-26",
-   "start": "2026-10-26",
-   "end": "2026-10-26",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 8,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 1
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (2 of 2 ball speeds), typed rather than measured",
-    "1 hole played; a round needs 9 or more"
-   ],
-   "notes": [
-    "26 Oct, Pebble Beach: test data -- launch numbers are whole numbers (2 of 2 ball speeds), typed rather than measured.",
-    "Shiv Whorra, 26 Oct, Pebble Beach, hole 1, stroke 1: putter shot of 33.5 yd at 60 mph, landed in rough; left out of putter distances (wrong club selected in GSPro?)."
    ]
   },
   {
@@ -15624,182 +12853,6 @@
     "1 hole played; a round needs 9 or more"
    ],
    "notes": []
-  },
-  {
-   "id": "05b32f11-45d6-4c9e-985b-68ecd8668134",
-   "label": "26 Oct, Pebble Beach",
-   "date": "2026-10-26",
-   "start": "2026-10-26",
-   "end": "2026-10-26",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 5,
-     "to_par": 1,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 8,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 1
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (5 of 5 ball speeds), typed rather than measured",
-    "1 hole played; a round needs 9 or more"
-   ],
-   "notes": [
-    "26 Oct, Pebble Beach: test data -- launch numbers are whole numbers (5 of 5 ball speeds), typed rather than measured.",
-    "Shiv Whorra, 26 Oct, Pebble Beach, hole 1: score changed to 5 with Edit-Score.",
-    "Shiv Whorra, 26 Oct, Pebble Beach, hole 1, stroke 1: putter shot of 33.5 yd at 60 mph, landed in rough; left out of putter distances (wrong club selected in GSPro?).",
-    "Adit Whorra, 26 Oct, Pebble Beach, hole 1, stroke 1: putter shot of 32.0 yd at 60 mph, landed in rough, mulliganed; left out of putter distances (wrong club selected in GSPro?).",
-    "Adit Whorra, 26 Oct, Pebble Beach, hole 1, stroke 1: putter shot of 32.0 yd at 60 mph, landed in rough; left out of putter distances (wrong club selected in GSPro?)."
-   ]
-  },
-  {
-   "id": "6e54c168-7a10-487a-8255-ca279c3bcafc",
-   "label": "26 Oct, Backwoods Chip n Putt",
-   "date": "2026-10-26",
-   "start": "2026-10-26",
-   "end": "2026-10-26",
-   "course_key": "BackwoodsPar3_gsp",
-   "course": "Backwoods Chip n Putt",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Mohit Chawla",
-     "total": 6,
-     "to_par": 3,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Sanjiv Whorra",
-     "total": 0,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Shiv Whorra",
-     "total": 1,
-     "to_par": -2,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (3 of 3 ball speeds), typed rather than measured",
-    "2 shots typed in as a test at the bridge",
-    "fantasy course: not counted in the stats",
-    "1 hole played; a round needs 9 or more",
-    "Sanjiv Whorra did not finish hole 1",
-    "Shiv Whorra did not finish hole 1"
-   ],
-   "notes": [
-    "26 Oct, Backwoods Chip n Putt: test data -- launch numbers are whole numbers (3 of 3 ball speeds), typed rather than measured; 2 shots typed in as a test at the bridge.",
-    "Mohit Chawla, 26 Oct, Backwoods Chip n Putt, hole 1: no entry for stroke(s) 2, 3, 4, 5.",
-    "Sanjiv Whorra, 26 Oct, Backwoods Chip n Putt, hole 1: the last counted stroke (0) did not hole out, so the hole is unfinished; the card shows 0.",
-    "Shiv Whorra, 26 Oct, Backwoods Chip n Putt, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
-   ]
-  },
-  {
-   "id": "128c8d48-fc78-47be-84b8-ac58da880b1b",
-   "label": "26 Oct, Royal Troon",
-   "date": "2026-10-26",
-   "start": "2026-10-26",
-   "end": "2026-10-26",
-   "course_key": "DPCRoyalnoorT_gsp",
-   "course": "Royal Troon",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Sanjiv Whorra",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 1,
-     "to_par": -3,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (2 of 3 ball speeds), typed rather than measured",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 1",
-    "Sanjiv Whorra did not finish hole 1",
-    "Adit Whorra did not finish hole 1"
-   ],
-   "notes": [
-    "26 Oct, Royal Troon: test data -- launch numbers are whole numbers (2 of 3 ball speeds), typed rather than measured.",
-    "Shiv Whorra, 26 Oct, Royal Troon, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Sanjiv Whorra, 26 Oct, Royal Troon, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Adit Whorra, 26 Oct, Royal Troon, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Sanjiv Whorra, 26 Oct, Royal Troon, hole 1, stroke 1: putter shot of 70.8 yd at 60 mph, landed in fairway; left out of putter distances (wrong club selected in GSPro?).",
-    "Adit Whorra, 26 Oct, Royal Troon, hole 1, stroke 1: putter shot of 71.4 yd at 60 mph, landed in fairway; left out of putter distances (wrong club selected in GSPro?)."
-   ]
-  },
-  {
-   "id": "ff23f1b6-5d0e-48e0-9d6b-a44bed1a46e0",
-   "label": "26 Oct, Pebble Beach",
-   "date": "2026-10-26",
-   "start": "2026-10-26",
-   "end": "2026-10-26",
-   "course_key": "pebblebeach_gsp",
-   "course": "Pebble Beach",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 4,
-     "to_par": 0,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 4,
-     "to_par": 0,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (9 of 9 ball speeds), typed rather than measured",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 1",
-    "Adit Whorra did not finish hole 1"
-   ],
-   "notes": [
-    "26 Oct, Pebble Beach: test data -- launch numbers are whole numbers (9 of 9 ball speeds), typed rather than measured.",
-    "Shiv Whorra, 26 Oct, Pebble Beach, hole 1: the last counted stroke (4) did not hole out, so the hole is unfinished; the card shows 4.",
-    "Adit Whorra, 26 Oct, Pebble Beach, hole 1: the last counted stroke (4) did not hole out, so the hole is unfinished; the card shows 4.",
-    "Shiv Whorra, 26 Oct, Pebble Beach, hole 1, stroke 2: putter shot of 32.9 yd at 60 mph, landed in tee; left out of putter distances (wrong club selected in GSPro?).",
-    "Adit Whorra, 26 Oct, Pebble Beach, hole 1, stroke 4: putter shot of 46.7 yd at 60 mph, landed in semirough; left out of putter distances (wrong club selected in GSPro?).",
-    "Shiv Whorra, 26 Oct, Pebble Beach, hole 1, stroke 4: putter shot of 43.0 yd at 60 mph, landed in semirough; left out of putter distances (wrong club selected in GSPro?)."
-   ]
   },
   {
    "id": "d1fa801f-3251-464e-a9c9-48360d485d69",
@@ -16116,287 +13169,6 @@
    "notes": []
   },
   {
-   "id": "908ab474-1093-4293-97a0-4ff1934f6357",
-   "label": "23 Oct, Backwoods Chip n Putt",
-   "date": "2026-10-23",
-   "start": "2026-10-23",
-   "end": "2026-10-23",
-   "course_key": "BackwoodsPar3_gsp",
-   "course": "Backwoods Chip n Putt",
-   "holes_played": 2,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 4,
-     "to_par": -2,
-     "holes_played": 2,
-     "holes_out": 1
-    },
-    {
-     "name": "Sanjiv Whorra",
-     "total": 6,
-     "to_par": 0,
-     "holes_played": 2,
-     "holes_out": 1
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (5 of 9 ball speeds), typed rather than measured",
-    "fantasy course: not counted in the stats",
-    "2 holes played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 2",
-    "Sanjiv Whorra did not finish hole 2"
-   ],
-   "notes": [
-    "23 Oct, Backwoods Chip n Putt: test data -- launch numbers are whole numbers (5 of 9 ball speeds), typed rather than measured.",
-    "Shiv Whorra, 23 Oct, Backwoods Chip n Putt, hole 2: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Sanjiv Whorra, 23 Oct, Backwoods Chip n Putt, hole 1: no entry for stroke(s) 2.",
-    "Sanjiv Whorra, 23 Oct, Backwoods Chip n Putt, hole 2: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
-   ]
-  },
-  {
-   "id": "28e58ea4-07d9-40d5-8577-cff2a82ca387",
-   "label": "23 Oct, The Idaho Club",
-   "date": "2026-10-23",
-   "start": "2026-10-23",
-   "end": "2026-10-23",
-   "course_key": "The_Idaho_Club_GSP",
-   "course": "The Idaho Club",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 3,
-     "to_par": -1,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (2 of 2 ball speeds), typed rather than measured",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 1"
-   ],
-   "notes": [
-    "23 Oct, The Idaho Club: test data -- launch numbers are whole numbers (2 of 2 ball speeds), typed rather than measured.",
-    "Shiv Whorra, 23 Oct, The Idaho Club, hole 1: the last counted stroke (3) did not hole out, so the hole is unfinished; the card shows 3."
-   ]
-  },
-  {
-   "id": "139357c4-413c-4715-a8bd-a38724436a5a",
-   "label": "23 Oct, Backwoods Chip n Putt",
-   "date": "2026-10-23",
-   "start": "2026-10-23",
-   "end": "2026-10-23",
-   "course_key": "BackwoodsPar3_gsp",
-   "course": "Backwoods Chip n Putt",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 3,
-     "to_par": 0,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 3,
-     "to_par": 0,
-     "holes_played": 1,
-     "holes_out": 1
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (2 of 4 ball speeds), typed rather than measured",
-    "fantasy course: not counted in the stats",
-    "1 hole played; a round needs 9 or more"
-   ],
-   "notes": [
-    "23 Oct, Backwoods Chip n Putt: test data -- launch numbers are whole numbers (2 of 4 ball speeds), typed rather than measured."
-   ]
-  },
-  {
-   "id": "bbaa84eb-29b6-4813-a62d-f11e059be5ba",
-   "label": "23 Oct, Backwoods Chip n Putt",
-   "date": "2026-10-23",
-   "start": "2026-10-23",
-   "end": "2026-10-23",
-   "course_key": "BackwoodsPar3_gsp",
-   "course": "Backwoods Chip n Putt",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 1,
-     "to_par": -2,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Adit Whorra",
-     "total": 1,
-     "to_par": -2,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (2 of 2 ball speeds), typed rather than measured",
-    "fantasy course: not counted in the stats",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 1",
-    "Adit Whorra did not finish hole 1"
-   ],
-   "notes": [
-    "23 Oct, Backwoods Chip n Putt: test data -- launch numbers are whole numbers (2 of 2 ball speeds), typed rather than measured.",
-    "Shiv Whorra, 23 Oct, Backwoods Chip n Putt, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1.",
-    "Adit Whorra, 23 Oct, Backwoods Chip n Putt, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
-   ]
-  },
-  {
-   "id": "66aedbcc-2ccf-4643-ba60-e768f9e31bcc",
-   "label": "23 Oct, The Idaho Club",
-   "date": "2026-10-23",
-   "start": "2026-10-23",
-   "end": "2026-10-23",
-   "course_key": "The_Idaho_Club_GSP",
-   "course": "The Idaho Club",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 4,
-     "to_par": 0,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (12 of 12 ball speeds), typed rather than measured",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 1"
-   ],
-   "notes": [
-    "23 Oct, The Idaho Club: test data -- launch numbers are whole numbers (12 of 12 ball speeds), typed rather than measured.",
-    "Shiv Whorra, 23 Oct, The Idaho Club, hole 1: the last counted stroke (4) did not hole out, so the hole is unfinished; the card shows 4."
-   ]
-  },
-  {
-   "id": "1335ae4d-9e12-4b2d-bb25-d618a1a75d3f",
-   "label": "23 Oct, Moonwalk Par 3's",
-   "date": "2026-10-23",
-   "start": "2026-10-23",
-   "end": "2026-10-23",
-   "course_key": "LunarPar3_gsp",
-   "course": "Moonwalk Par 3's",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Adit Whorra",
-     "total": 1,
-     "to_par": -2,
-     "holes_played": 1,
-     "holes_out": 0
-    },
-    {
-     "name": "Shiv Whorra",
-     "total": 2,
-     "to_par": -1,
-     "holes_played": 1,
-     "holes_out": 1
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (2 of 2 ball speeds), typed rather than measured",
-    "fantasy course: not counted in the stats",
-    "1 hole played; a round needs 9 or more",
-    "Adit Whorra did not finish hole 3"
-   ],
-   "notes": [
-    "23 Oct, Moonwalk Par 3's: test data -- launch numbers are whole numbers (2 of 2 ball speeds), typed rather than measured.",
-    "Adit Whorra, 23 Oct, Moonwalk Par 3's, hole 3: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
-   ]
-  },
-  {
-   "id": "494f767e-7ab0-4fd6-9d7f-7475b5b17292",
-   "label": "23 Oct, Moonwalk Par 3's",
-   "date": "2026-10-23",
-   "start": "2026-10-23",
-   "end": "2026-10-23",
-   "course_key": "LunarPar3_gsp",
-   "course": "Moonwalk Par 3's",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Adit Whorra",
-     "total": 2,
-     "to_par": -1,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Shiv Whorra",
-     "total": 1,
-     "to_par": -2,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (2 of 2 ball speeds), typed rather than measured",
-    "fantasy course: not counted in the stats",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 2"
-   ],
-   "notes": [
-    "23 Oct, Moonwalk Par 3's: test data -- launch numbers are whole numbers (2 of 2 ball speeds), typed rather than measured.",
-    "Shiv Whorra, 23 Oct, Moonwalk Par 3's, hole 2: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
-   ]
-  },
-  {
-   "id": "8008aaeb-86f2-4777-93ba-f22095f94d44",
-   "label": "23 Oct, Moonwalk Par 3's",
-   "date": "2026-10-23",
-   "start": "2026-10-23",
-   "end": "2026-10-23",
-   "course_key": "LunarPar3_gsp",
-   "course": "Moonwalk Par 3's",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Adit Whorra",
-     "total": 2,
-     "to_par": -1,
-     "holes_played": 1,
-     "holes_out": 1
-    },
-    {
-     "name": "Shiv Whorra",
-     "total": 2,
-     "to_par": -1,
-     "holes_played": 1,
-     "holes_out": 1
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (2 of 2 ball speeds), typed rather than measured",
-    "fantasy course: not counted in the stats",
-    "1 hole played; a round needs 9 or more"
-   ],
-   "notes": [
-    "23 Oct, Moonwalk Par 3's: test data -- launch numbers are whole numbers (2 of 2 ball speeds), typed rather than measured."
-   ]
-  },
-  {
    "id": "bf108dfe-8492-45d4-9079-091c81b6d49c",
    "label": "23 Oct, Backwoods Chip n Putt",
    "date": "2026-10-23",
@@ -16481,37 +13253,6 @@
    ]
   },
   {
-   "id": "1dfcf853-4704-4032-b340-c41bc55ef2eb",
-   "label": "23 Oct, Backwoods Chip n Putt",
-   "date": "2026-10-23",
-   "start": "2026-10-23",
-   "end": "2026-10-23",
-   "course_key": "BackwoodsPar3_gsp",
-   "course": "Backwoods Chip n Putt",
-   "holes_played": 1,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 7,
-     "to_par": 4,
-     "holes_played": 1,
-     "holes_out": 0
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (8 of 9 ball speeds), typed rather than measured",
-    "fantasy course: not counted in the stats",
-    "1 hole played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 1"
-   ],
-   "notes": [
-    "23 Oct, Backwoods Chip n Putt: test data -- launch numbers are whole numbers (8 of 9 ball speeds), typed rather than measured.",
-    "Shiv Whorra, 23 Oct, Backwoods Chip n Putt, hole 1: the last counted stroke (7) did not hole out, so the hole is unfinished; the card shows 7.",
-    "Shiv Whorra, 23 Oct, Backwoods Chip n Putt, hole 1: no entry for stroke(s) 4, 5."
-   ]
-  },
-  {
    "id": "501d7fe1-882a-419b-8e54-2f217448f085",
    "label": "23 Oct, Backwoods Chip n Putt",
    "date": "2026-10-23",
@@ -16537,37 +13278,6 @@
    ],
    "notes": [
     "Shiv Whorra, 23 Oct, Backwoods Chip n Putt, hole 1: the last counted stroke (1) did not hole out, so the hole is unfinished; the card shows 1."
-   ]
-  },
-  {
-   "id": "27092d48-423e-4cc7-99f1-9e39c0f5ac4d",
-   "label": "23 Oct, Backwoods Chip n Putt",
-   "date": "2026-10-23",
-   "start": "2026-10-23",
-   "end": "2026-10-23",
-   "course_key": "BackwoodsPar3_gsp",
-   "course": "Backwoods Chip n Putt",
-   "holes_played": 2,
-   "players": [
-    {
-     "name": "Shiv Whorra",
-     "total": 5,
-     "to_par": -1,
-     "holes_played": 2,
-     "holes_out": 1
-    }
-   ],
-   "test": true,
-   "reasons": [
-    "launch numbers are whole numbers (2 of 4 ball speeds), typed rather than measured",
-    "fantasy course: not counted in the stats",
-    "2 holes played; a round needs 9 or more",
-    "Shiv Whorra did not finish hole 2"
-   ],
-   "notes": [
-    "23 Oct, Backwoods Chip n Putt: test data -- launch numbers are whole numbers (2 of 4 ball speeds), typed rather than measured.",
-    "Shiv Whorra, 23 Oct, Backwoods Chip n Putt, hole 2: the last counted stroke (2) did not hole out, so the hole is unfinished; the card shows 2.",
-    "Shiv Whorra, 23 Oct, Backwoods Chip n Putt, hole 2: stroke 1 is flagged holed and gimme with the ball 55.3 yd (166 ft) from the pin, but play went on to stroke 2. Scored by the rule as 2; if that stroke ended the hole it is 1."
    ]
   },
   {

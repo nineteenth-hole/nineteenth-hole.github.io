@@ -107,6 +107,8 @@
    "novelty": false,
    "putt_note": null,
    "concede_cap": 4,
+   "assist": null,
+   "serious": false,
    "proper": false,
    "status": "partial",
    "status_label": "5 of 9 holes",
@@ -1185,6 +1187,8 @@
    "novelty": false,
    "putt_note": null,
    "concede_cap": 4,
+   "assist": "On",
+   "serious": false,
    "proper": false,
    "status": "partial",
    "status_label": "2 of 18 holes, stopped on 2",
@@ -1572,6 +1576,8 @@
    "novelty": false,
    "putt_note": null,
    "concede_cap": 4,
+   "assist": null,
+   "serious": false,
    "proper": false,
    "status": "partial",
    "status_label": "4 of 18 holes, stopped on 4",
@@ -2930,6 +2936,8 @@
    "novelty": false,
    "putt_note": "putt camera calibration was off; distances read long",
    "concede_cap": null,
+   "assist": "On",
+   "serious": false,
    "proper": false,
    "status": "partial",
    "status_label": "7 of 18 holes",
@@ -4503,6 +4511,8 @@
    "novelty": false,
    "putt_note": "putt camera calibration was off; distances read long",
    "concede_cap": null,
+   "assist": null,
+   "serious": false,
    "proper": true,
    "status": "complete",
    "status_label": "Front nine",
@@ -7766,6 +7776,8 @@
    "novelty": false,
    "putt_note": "putt camera calibration was off; distances read long",
    "concede_cap": null,
+   "assist": null,
+   "serious": false,
    "proper": false,
    "status": "partial",
    "status_label": "6 of 18 holes, stopped on 6",
@@ -9775,6 +9787,8 @@
    "novelty": true,
    "putt_note": "putt camera calibration was off; distances read long",
    "concede_cap": null,
+   "assist": null,
+   "serious": false,
    "proper": false,
    "status": "partial",
    "status_label": "2 of 18 holes, stopped on 2",
@@ -10876,6 +10890,8 @@
    "novelty": false,
    "putt_note": "putt camera calibration was off; distances read long",
    "concede_cap": null,
+   "assist": null,
+   "serious": false,
    "proper": false,
    "status": "partial",
    "status_label": "Par 3 holes only · 4 of 18 holes",
@@ -13022,6 +13038,8 @@
    "novelty": false,
    "putt_note": null,
    "concede_cap": null,
+   "assist": null,
+   "serious": false,
    "proper": false,
    "status": "partial",
    "status_label": "2 of 18 holes, stopped on 2",
@@ -13535,6 +13553,15 @@
       "avg_putts": 2.5
      }
     ],
+    "by_assist": {
+     "unknown": {
+      "holes": 28,
+      "putts": 50,
+      "putts_per_hole": 1.79,
+      "one_putts": 10,
+      "three_putts": 4
+     }
+    },
     "note": "24 Oct: putt camera calibration was off; distances read long."
    },
    "fairways": [
@@ -13562,94 +13589,58 @@
    },
    "clubs": [
     {
-     "club": "I6",
-     "label": "6 iron",
-     "count": 1,
-     "avg_total": 140.5,
-     "max_total": 140.5,
-     "avg_ball_speed": 92.9,
-     "avg_carry": 126.2,
-     "avg_club_speed": 70.0,
-     "from_rounds": 1,
-     "from_practice": 0,
-     "mulligans": 0,
-     "part_shots": 3,
-     "unsure_club": 0
-    },
-    {
      "club": "I7",
      "label": "7 iron",
-     "count": 5,
-     "avg_total": 130.2,
+     "count": 3,
+     "avg_total": 127.8,
      "max_total": 157.1,
-     "avg_ball_speed": 91.9,
-     "avg_carry": 116.0,
-     "avg_club_speed": 73.0,
-     "from_rounds": 5,
+     "total_swings": 3,
+     "avg_ball_speed": 92.9,
+     "avg_carry": 108.6,
+     "median_carry": 108.6,
+     "avg_club_speed": 77.5,
+     "from_rounds": 3,
      "from_practice": 0,
      "mulligans": 0,
      "part_shots": 0,
-     "unsure_club": 0
+     "unsure_club": 2,
+     "mishits": 0
     },
     {
      "club": "I9",
      "label": "9 iron",
-     "count": 5,
-     "avg_total": 92.5,
+     "count": 4,
+     "avg_total": 129.4,
      "max_total": 137.6,
-     "avg_ball_speed": 90.8,
-     "avg_carry": 120.8,
-     "avg_club_speed": 74.0,
-     "from_rounds": 5,
+     "total_swings": 3,
+     "avg_ball_speed": 89.3,
+     "avg_carry": 119.0,
+     "median_carry": 121.8,
+     "avg_club_speed": 73.9,
+     "from_rounds": 4,
      "from_practice": 0,
      "mulligans": 1,
      "part_shots": 0,
-     "unsure_club": 0
-    },
-    {
-     "club": "PW",
-     "label": "Pitching wedge",
-     "count": 1,
-     "avg_total": 93.8,
-     "max_total": 93.8,
-     "avg_ball_speed": 62.0,
-     "avg_carry": 86.9,
-     "avg_club_speed": 65.6,
-     "from_rounds": 1,
-     "from_practice": 0,
-     "mulligans": 0,
-     "part_shots": 1,
-     "unsure_club": 0
-    },
-    {
-     "club": "SW",
-     "label": "Sand wedge",
-     "count": 2,
-     "avg_total": 92.6,
-     "max_total": 93.4,
-     "avg_ball_speed": 66.3,
-     "avg_carry": 87.0,
-     "avg_club_speed": 73.4,
-     "from_rounds": 2,
-     "from_practice": 0,
-     "mulligans": 0,
-     "part_shots": 1,
-     "unsure_club": 0
+     "unsure_club": 1,
+     "mishits": 0
     },
     {
      "club": "PT",
      "label": "Putter",
-     "count": 18,
+     "count": 15,
      "avg_total": 6.9,
      "max_total": 17.5,
-     "avg_ball_speed": 6.8,
+     "total_swings": 15,
+     "avg_ball_speed": 6.7,
      "avg_carry": null,
+     "median_carry": null,
      "avg_club_speed": null,
-     "from_rounds": 18,
+     "from_rounds": 15,
      "from_practice": 0,
      "mulligans": 0,
      "part_shots": 0,
-     "unsure_club": 0
+     "unsure_club": 0,
+     "mishits": 0
     }
    ],
    "clubs_hidden": [
@@ -13818,6 +13809,22 @@
       "avg_putts": 2.5
      }
     ],
+    "by_assist": {
+     "on": {
+      "holes": 8,
+      "putts": 19,
+      "putts_per_hole": 2.38,
+      "one_putts": 2,
+      "three_putts": 2
+     },
+     "unknown": {
+      "holes": 12,
+      "putts": 21,
+      "putts_per_hole": 1.75,
+      "one_putts": 6,
+      "three_putts": 3
+     }
+    },
     "note": "24 Oct, 25 Oct: putt camera calibration was off; distances read long."
    },
    "fairways": [
@@ -13845,124 +13852,40 @@
    },
    "clubs": [
     {
-     "club": "DR",
-     "label": "Driver",
-     "count": 4,
-     "avg_total": 155.1,
-     "max_total": 157.7,
-     "avg_ball_speed": 109.4,
-     "avg_carry": 131.9,
-     "avg_club_speed": 84.0,
-     "from_rounds": 4,
-     "from_practice": 0,
-     "mulligans": 2,
-     "part_shots": 0,
-     "unsure_club": 2
-    },
-    {
      "club": "W3",
      "label": "3 wood",
-     "count": 5,
-     "avg_total": 141.3,
+     "count": 4,
+     "avg_total": 139.0,
      "max_total": 164.8,
-     "avg_ball_speed": 110.7,
-     "avg_carry": 127.1,
-     "avg_club_speed": 84.4,
-     "from_rounds": 5,
+     "total_swings": 4,
+     "avg_ball_speed": 115.9,
+     "avg_carry": 130.3,
+     "median_carry": 129.0,
+     "avg_club_speed": 84.6,
+     "from_rounds": 4,
      "from_practice": 0,
-     "mulligans": 2,
+     "mulligans": 1,
      "part_shots": 0,
-     "unsure_club": 1
-    },
-    {
-     "club": "I8",
-     "label": "8 iron",
-     "count": 1,
-     "avg_total": 143.9,
-     "max_total": 143.9,
-     "avg_ball_speed": 97.8,
-     "avg_carry": null,
-     "avg_club_speed": null,
-     "from_rounds": 1,
-     "from_practice": 0,
-     "mulligans": 0,
-     "part_shots": 0,
-     "unsure_club": 0
-    },
-    {
-     "club": "I9",
-     "label": "9 iron",
-     "count": 3,
-     "avg_total": 129.7,
-     "max_total": 132.6,
-     "avg_ball_speed": 90.0,
-     "avg_carry": 126.0,
-     "avg_club_speed": 73.0,
-     "from_rounds": 2,
-     "from_practice": 1,
-     "mulligans": 0,
-     "part_shots": 1,
-     "unsure_club": 1
+     "unsure_club": 2,
+     "mishits": 0
     },
     {
      "club": "PW",
      "label": "Pitching wedge",
-     "count": 5,
-     "avg_total": 90.2,
-     "max_total": 108.6,
-     "avg_ball_speed": 76.1,
-     "avg_carry": 97.5,
-     "avg_club_speed": 69.7,
-     "from_rounds": 5,
-     "from_practice": 0,
-     "mulligans": 1,
-     "part_shots": 0,
-     "unsure_club": 1
-    },
-    {
-     "club": "GW",
-     "label": "Gap wedge",
-     "count": 1,
-     "avg_total": 95.5,
-     "max_total": 95.5,
-     "avg_ball_speed": 80.3,
-     "avg_carry": 91.5,
-     "avg_club_speed": 76.1,
-     "from_rounds": 1,
-     "from_practice": 0,
-     "mulligans": 0,
-     "part_shots": 0,
-     "unsure_club": 0
-    },
-    {
-     "club": "SW",
-     "label": "Sand wedge",
-     "count": 4,
-     "avg_total": 92.8,
-     "max_total": 106.2,
-     "avg_ball_speed": 70.4,
-     "avg_carry": 84.0,
-     "avg_club_speed": 70.1,
-     "from_rounds": 4,
-     "from_practice": 0,
-     "mulligans": 0,
-     "part_shots": 1,
-     "unsure_club": 0
-    },
-    {
-     "club": "LW",
-     "label": "Lob wedge",
      "count": 3,
-     "avg_total": 79.6,
-     "max_total": 97.7,
-     "avg_ball_speed": 65.7,
-     "avg_carry": 75.0,
-     "avg_club_speed": 62.6,
+     "avg_total": 101.9,
+     "max_total": 108.0,
+     "total_swings": 3,
+     "avg_ball_speed": 82.0,
+     "avg_carry": 102.7,
+     "median_carry": 105.8,
+     "avg_club_speed": 70.6,
      "from_rounds": 3,
      "from_practice": 0,
-     "mulligans": 0,
-     "part_shots": 25,
-     "unsure_club": 1
+     "mulligans": 1,
+     "part_shots": 2,
+     "unsure_club": 1,
+     "mishits": 0
     },
     {
      "club": "PT",
@@ -13970,14 +13893,17 @@
      "count": 27,
      "avg_total": 8.2,
      "max_total": 23.6,
+     "total_swings": 27,
      "avg_ball_speed": 7.8,
      "avg_carry": null,
+     "median_carry": null,
      "avg_club_speed": null,
      "from_rounds": 27,
      "from_practice": 0,
      "mulligans": 4,
      "part_shots": 0,
-     "unsure_club": 0
+     "unsure_club": 0,
+     "mishits": 0
     }
    ],
    "clubs_hidden": [
@@ -14162,6 +14088,15 @@
       "avg_putts": 1.91
      }
     ],
+    "by_assist": {
+     "unknown": {
+      "holes": 18,
+      "putts": 31,
+      "putts_per_hole": 1.72,
+      "one_putts": 6,
+      "three_putts": 1
+     }
+    },
     "note": "24 Oct: putt camera calibration was off; distances read long."
    },
    "fairways": [
@@ -14325,6 +14260,15 @@
       "avg_putts": 2.14
      }
     ],
+    "by_assist": {
+     "unknown": {
+      "holes": 17,
+      "putts": 32,
+      "putts_per_hole": 1.88,
+      "one_putts": 8,
+      "three_putts": 4
+     }
+    },
     "note": "24 Oct: putt camera calibration was off; distances read long."
    },
    "fairways": [
@@ -14467,6 +14411,15 @@
       "avg_putts": 3.0
      }
     ],
+    "by_assist": {
+     "on": {
+      "holes": 7,
+      "putts": 15,
+      "putts_per_hole": 2.14,
+      "one_putts": 1,
+      "three_putts": 2
+     }
+    },
     "note": "25 Oct: putt camera calibration was off; distances read long."
    },
    "fairways": [
@@ -14490,64 +14443,22 @@
    },
    "clubs": [
     {
-     "club": "I9",
-     "label": "9 iron",
-     "count": 1,
-     "avg_total": 74.7,
-     "max_total": 74.7,
-     "avg_ball_speed": 68.9,
-     "avg_carry": 32.5,
-     "avg_club_speed": 53.9,
-     "from_rounds": 1,
-     "from_practice": 0,
-     "mulligans": 1,
-     "part_shots": 0,
-     "unsure_club": 0
-    },
-    {
-     "club": "SW",
-     "label": "Sand wedge",
-     "count": 2,
-     "avg_total": 59.6,
-     "max_total": 73.4,
-     "avg_ball_speed": 62.5,
-     "avg_carry": 53.5,
-     "avg_club_speed": 60.1,
-     "from_rounds": 2,
-     "from_practice": 0,
-     "mulligans": 1,
-     "part_shots": 2,
-     "unsure_club": 2
-    },
-    {
-     "club": "LW",
-     "label": "Lob wedge",
-     "count": 1,
-     "avg_total": 68.8,
-     "max_total": 68.8,
-     "avg_ball_speed": 65.6,
-     "avg_carry": 47.5,
-     "avg_club_speed": 50.6,
-     "from_rounds": 1,
-     "from_practice": 0,
-     "mulligans": 0,
-     "part_shots": 13,
-     "unsure_club": 0
-    },
-    {
      "club": "PT",
      "label": "Putter",
      "count": 9,
      "avg_total": 4.6,
      "max_total": 8.2,
+     "total_swings": 9,
      "avg_ball_speed": 5.2,
      "avg_carry": null,
+     "median_carry": null,
      "avg_club_speed": null,
      "from_rounds": 9,
      "from_practice": 0,
      "mulligans": 0,
      "part_shots": 0,
-     "unsure_club": 0
+     "unsure_club": 0,
+     "mishits": 0
     }
    ],
    "clubs_hidden": [],
@@ -14635,6 +14546,15 @@
       "avg_putts": 3.0
      }
     ],
+    "by_assist": {
+     "unknown": {
+      "holes": 5,
+      "putts": 10,
+      "putts_per_hole": 2.0,
+      "one_putts": 2,
+      "three_putts": 2
+     }
+    },
     "note": "24 Oct: putt camera calibration was off; distances read long."
    },
    "fairways": [
@@ -14762,6 +14682,15 @@
       "avg_putts": null
      }
     ],
+    "by_assist": {
+     "unknown": {
+      "holes": 1,
+      "putts": 2,
+      "putts_per_hole": 2.0,
+      "one_putts": 0,
+      "three_putts": 0
+     }
+    },
     "note": null
    },
    "fairways": [
@@ -14783,53 +14712,7 @@
     "avg_ball_speed": null,
     "top_ball_speed": null
    },
-   "clubs": [
-    {
-     "club": "I9",
-     "label": "9 iron",
-     "count": 1,
-     "avg_total": 48.3,
-     "max_total": 48.3,
-     "avg_ball_speed": 75.0,
-     "avg_carry": 75.8,
-     "avg_club_speed": 57.3,
-     "from_rounds": 1,
-     "from_practice": 0,
-     "mulligans": 0,
-     "part_shots": 0,
-     "unsure_club": 0
-    },
-    {
-     "club": "LW",
-     "label": "Lob wedge",
-     "count": 1,
-     "avg_total": 58.0,
-     "max_total": 58.0,
-     "avg_ball_speed": 81.9,
-     "avg_carry": 54.3,
-     "avg_club_speed": 65.6,
-     "from_rounds": 1,
-     "from_practice": 0,
-     "mulligans": 0,
-     "part_shots": 1,
-     "unsure_club": 0
-    },
-    {
-     "club": "PT",
-     "label": "Putter",
-     "count": 1,
-     "avg_total": 2.0,
-     "max_total": 2.0,
-     "avg_ball_speed": 3.1,
-     "avg_carry": null,
-     "avg_club_speed": null,
-     "from_rounds": 1,
-     "from_practice": 0,
-     "mulligans": 0,
-     "part_shots": 0,
-     "unsure_club": 0
-    }
-   ],
+   "clubs": [],
    "clubs_hidden": [],
    "trend": [
     {
@@ -14910,6 +14793,15 @@
       "avg_putts": null
      }
     ],
+    "by_assist": {
+     "unknown": {
+      "holes": 1,
+      "putts": 1,
+      "putts_per_hole": 1.0,
+      "one_putts": 1,
+      "three_putts": 0
+     }
+    },
     "note": null
    },
    "fairways": [
@@ -14931,38 +14823,7 @@
     "avg_ball_speed": null,
     "top_ball_speed": null
    },
-   "clubs": [
-    {
-     "club": "LW",
-     "label": "Lob wedge",
-     "count": 4,
-     "avg_total": 35.1,
-     "max_total": 77.3,
-     "avg_ball_speed": 68.1,
-     "avg_carry": 47.4,
-     "avg_club_speed": 56.4,
-     "from_rounds": 4,
-     "from_practice": 0,
-     "mulligans": 3,
-     "part_shots": 3,
-     "unsure_club": 0
-    },
-    {
-     "club": "PT",
-     "label": "Putter",
-     "count": 3,
-     "avg_total": 9.4,
-     "max_total": 13.9,
-     "avg_ball_speed": 8.7,
-     "avg_carry": null,
-     "avg_club_speed": null,
-     "from_rounds": 3,
-     "from_practice": 0,
-     "mulligans": 1,
-     "part_shots": 0,
-     "unsure_club": 0
-    }
-   ],
+   "clubs": [],
    "clubs_hidden": [],
    "trend": [
     {
@@ -16260,6 +16121,31 @@
   {
    "id": "17494f70-6419-4768-b282-a9171f13a3e3",
    "label": "7 Nov, Pebble Beach",
+   "why": "false start: nobody finished a hole"
+  },
+  {
+   "id": "8e12d61d-2714-4284-a55e-01134ae8d328",
+   "label": "8 Nov, Payne's Valley 19th · serious round",
+   "why": "test: launch numbers are whole numbers (5 of 9 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off)"
+  },
+  {
+   "id": "3d1f8f54-712d-487b-ac7d-6f7f41c43578",
+   "label": "8 Nov, Pebble Beach",
+   "why": "test: launch numbers are whole numbers (15 of 21 ball speeds), typed rather than measured; while the deck was in TEST MODE (projector check off)"
+  },
+  {
+   "id": "c1b330b5-2479-4f50-9e50-9047f86587b7",
+   "label": "8 Nov, Pebble Beach",
+   "why": "test: launch angles are whole numbers (18 of 18), typed rather than measured; while the deck was in TEST MODE (projector check off)"
+  },
+  {
+   "id": "546ac88e-57de-4399-b5b9-355e99790bb1",
+   "label": "8 Nov, Payne's Valley 19th · serious round",
+   "why": "test: launch angles are whole numbers (6 of 6), typed rather than measured; while the deck was in TEST MODE (projector check off)"
+  },
+  {
+   "id": "bd5fe297-cf13-4a67-bc88-4ea87824fcc7",
+   "label": "8 Nov, Pebble Beach",
    "why": "false start: nobody finished a hole"
   }
  ]

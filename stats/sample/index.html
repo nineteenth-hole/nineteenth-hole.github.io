@@ -375,6 +375,8 @@ details.more summary{min-height:44px;display:flex;align-items:center;cursor:poin
     return DAYS[d.getDay()] + " " + Number(p[2]) + " " + MONTHS_L[d.getMonth()] + " " + p[0];
   }
   function fmtTime(iso){ return iso ? iso.slice(11,16) : ""; }
+  // dates only since 27 Oct (the site is public): a time span shows only when the data has times
+  function span(a, b){ var x = fmtTime(a), y = fmtTime(b); return x && y && x !== y ? x + "–" + y : x; }
   function signed(x, dp){
     if(!isNum(x)) return "–";
     var s = dp ? Math.abs(x).toFixed(dp) : String(Math.abs(x));
@@ -438,7 +440,7 @@ details.more summary{min-height:44px;display:flex;align-items:center;cursor:poin
         (p.thru < r.holes_played || !r.proper ? ' · thru ' + p.thru : "") + '</span></span></li>';
     }).join("");
     return '<a class="card linkcard" href="' + roundHref(r.id) + '"><div class="card-in">' +
-      '<p class="eyebrow mark"><span>' + esc(fmtTime(r.start)) + '–' + esc(fmtTime(r.end)) + '</span></p>' +
+      '<p class="eyebrow mark"><span>' + esc(span(r.start, r.end) || (r.seq ? "Round " + r.seq : "")) + '</span></p>' +
       '<h4 class="name">' + esc(r.course) + '</h4>' +
       '<p class="meta num">' + holesMeta(r) + '</p>' + statusPills(r) +
       '<ul class="who">' + who + '</ul>' +
@@ -455,8 +457,8 @@ details.more summary{min-height:44px;display:flex;align-items:center;cursor:poin
       rs.forEach(function(r){ r.players.forEach(function(p){ names[p.name] = 1; }); });
       var times = rs.map(function(r){ return r.start; }).concat(rs.map(function(r){ return r.end; })).sort();
       html += '<div class="day"><h3>' + esc(longDate(d.date)) + '</h3><span class="mark">' + plural(rs.length, "round") +
-        ' · ' + plural(Object.keys(names).length, "player") + ' · ' + esc(fmtTime(times[0])) + '–' +
-        esc(fmtTime(times[times.length - 1])) + '</span></div>';
+        ' · ' + plural(Object.keys(names).length, "player") + (span(times[0], times[times.length - 1]) ? ' · ' +
+        esc(span(times[0], times[times.length - 1])) : '') + '</span></div>';
       html += '<div class="rack">' + rs.map(roundCard).join("") + '</div>';
     });
     if(!c.rounds) html += '<p class="empty">No rounds yet.</p>';
@@ -568,7 +570,7 @@ details.more summary{min-height:44px;display:flex;align-items:center;cursor:poin
   }
 
   function renderRound(r){
-    var when = longDate(r.date) + ", " + fmtTime(r.start) + "–" + fmtTime(r.end);
+    var when = longDate(r.date) + (span(r.start, r.end) ? ", " + span(r.start, r.end) : "");
     var why = "";
     if(!r.proper){
       var reasons = [];
@@ -666,7 +668,7 @@ details.more summary{min-height:44px;display:flex;align-items:center;cursor:poin
       svg += '<g data-i="' + i + '"><path class="bar' + (x.proper ? "" : " part") + '" d="' + d + '"/>' +
         '<text class="val" x="' + cx + '" y="' + (up ? top - 6 : y1 + 15) + '" text-anchor="middle">' + signed(x.per_hole, 1) + '</text>' +
         '<text class="ax" x="' + cx + '" y="' + (H - B + 16) + '" text-anchor="middle">' + esc(short) + '</text>' +
-        '<text class="ax" x="' + cx + '" y="' + (H - B + 30) + '" text-anchor="middle">' + (oneDay ? "" : esc(fmtDate(x.date)) + ' ') + esc(fmtTime(x.start)) + '</text>' +
+        '<text class="ax" x="' + cx + '" y="' + (H - B + 30) + '" text-anchor="middle">' + (oneDay ? "" : esc(fmtDate(x.date)) + ' ') + esc(fmtTime(x.start) || (x.seq ? "#" + x.seq : "")) + '</text>' +
         '<rect class="hit" tabindex="0" x="' + (cx - step / 2) + '" y="' + T + '" width="' + step + '" height="' + (H - T - B + 34) + '"/></g>';
     });
     svg += '</svg>';
@@ -683,7 +685,7 @@ details.more summary{min-height:44px;display:flex;align-items:center;cursor:poin
       box.querySelectorAll("g.on").forEach(function(o){ o.classList.remove("on"); });
       g.classList.add("on");
       var x = t[Number(g.getAttribute("data-i"))];
-      tip.innerHTML = '<b>' + esc(x.course) + '</b><br>' + esc(fmtDate(x.date)) + ', ' + esc(fmtTime(x.start)) + '<br>' +
+      tip.innerHTML = '<b>' + esc(x.course) + '</b><br>' + esc(fmtDate(x.date)) + (fmtTime(x.start) ? ', ' + esc(fmtTime(x.start)) : '') + '<br>' +
         x.total + ' (' + toPar(x.to_par) + ') over ' + plural(x.holes, "hole") + '<br>' + signed(x.per_hole, 2) + ' per hole · ' +
         dec(x.putts_per_hole, 2) + ' putts per hole<br><span class="soft">' + (x.proper ? "Proper round" : "Partial" + (x.status_label ? ": " + esc(x.status_label) : "")) + '</span>';
       tip.hidden = false;
@@ -726,7 +728,7 @@ details.more summary{min-height:44px;display:flex;align-items:center;cursor:poin
       '<th class="r">Per hole</th><th class="r hide-s">Putts / h</th></tr></thead><tbody>' +
       p.trend.slice().reverse().map(function(x){
         return '<tr><th scope="row"><a href="' + roundHref(x.round_id) + '">' + esc(x.course) + '</a><br><span class="soft" style="font-weight:400">' +
-          esc(fmtDate(x.date)) + ', ' + esc(fmtTime(x.start)) + (x.proper ? ' · proper' : ' · partial') + (x.fantasy ? ' · fantasy' : '') + '</span></th><td class="r"><b style="font-weight:500">' + x.total + '</b></td>' +
+          esc(fmtDate(x.date)) + (fmtTime(x.start) ? ', ' + esc(fmtTime(x.start)) : '') + (x.proper ? ' · proper' : ' · partial') + (x.fantasy ? ' · fantasy' : '') + '</span></th><td class="r"><b style="font-weight:500">' + x.total + '</b></td>' +
           '<td class="r">' + toPar(x.to_par) + '</td><td class="r">' + x.holes + '</td><td class="r">' + signed(x.per_hole, 2) + '</td>' +
           '<td class="r hide-s">' + dec(x.putts_per_hole, 2) + '</td></tr>';
       }).join("") + '</tbody></table></div>';
@@ -743,6 +745,7 @@ details.more summary{min-height:44px;display:flex;align-items:center;cursor:poin
           b.three_putts + '</td><td class="r">' + dec(b.avg_putts, 2) + '</td></tr>'; }).join("") + '</tbody></table></div>' +
       '<p class="empty" style="margin-top:8px">Length of the first putt on the green, by hole. Gimmes count as putts, as GSPro counts them.</p>' :
       '<p class="empty">No putts on the green yet.</p>';
+    if(p.putting.note) puttTable += '<p class="why" style="margin-top:8px"><b>Putting, ' + esc(p.putting.note) + '</b></p>';
 
     var clubs;
     if(p.clubs.length){
@@ -877,7 +880,7 @@ details.more summary{min-height:44px;display:flex;align-items:center;cursor:poin
     return res.json();
   }).then(function(d){
     D = d;
-    document.getElementById("fresh").textContent = "Updated " + fmtDate(d.generated, true) + ", " + fmtTime(d.generated);
+    document.getElementById("fresh").textContent = "Updated " + fmtDate(d.generated, true) + (fmtTime(d.generated) ? ", " + fmtTime(d.generated) : "");
     if(d.sample) document.getElementById("sample-tag").textContent = "Sample · " + d.dates.map(function(x){ return fmtDate(x, true); }).join(", ");
     document.getElementById("colo").textContent = "Drawn from GSPro’s own round file · " + plural(d.counts.holes, "hole") + " · updated " + fmtDate(d.generated, true);
     route();

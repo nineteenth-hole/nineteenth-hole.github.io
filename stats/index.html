@@ -422,7 +422,8 @@ details.rules li{margin-bottom:6px}
   }
 
   /* ---------- I. rounds ---------- */
-  // Only proper rounds reach the JSON's "rounds": 9 holes or more, every hole finished by everyone.
+  // Every real round reaches the JSON's "rounds" (27 Oct); only proper ones (9 holes or more, every hole
+  // finished by everyone) count for players and leaderboards. A partial one is scored over finished holes.
   function roundCard(r){
     var who = r.players.map(function(p){
       return '<li><span class="pn">' + esc(p.name) + '</span><span class="ps"><b>' + p.total +
@@ -437,6 +438,7 @@ details.rules li{margin-bottom:6px}
         plural(r.holes_played, "hole")) + '<span class="sep">&middot;</span>par ' + r.par +
       (r.location ? '<span class="sep">&middot;</span>' + esc(r.location) : "") + '</p>' +
       '<ul class="who">' + who + '</ul>' +
+      (r.proper === false ? '<p class="meta soft">Partial: scored over the holes each player finished; not in the stats.</p>' : '') +
       '<p class="open-card mark">Open the card &rarr;</p>' +
       '</div></a>';
   }
@@ -446,7 +448,7 @@ details.rules li{margin-bottom:6px}
     var body = n ? '<div class="rack">' + DATA.rounds.map(roundCard).join("") + '</div>' :
       '<p class="empty">Rounds appear here once a full 9 or 18 is played.</p>';
     return opener("rounds", 0, "Rounds", n ? plural(n, "round") : "",
-      n ? "Every full round, newest first. Open one for the hole-by-hole card and every shot." : "") +
+      n ? "Every round, newest first; only full ones count in the stats. Open one for the hole-by-hole card and every shot." : "") +
       body + '</section>';
   }
 
@@ -554,7 +556,7 @@ details.rules li{margin-bottom:6px}
   }
 
   function renderRound(r){
-    var when = fmtDate(r.date, true) + ", " + fmtTime(r.start) + (r.end && r.end !== r.start ? "–" + fmtTime(r.end) : "");
+    var when = fmtDate(r.date, true) + (fmtTime(r.start) ? ", " + fmtTime(r.start) + (fmtTime(r.end) && r.end !== r.start ? "–" + fmtTime(r.end) : "") : "");
     var plate = (r.image ? '<div class="plate"><img src="../' + esc(r.image) + '" alt="" loading="lazy"></div>' : "") +
       '<div class="rhead"><p class="eyebrow mark"><span>' + esc(when) + '</span></p><h2>' + esc(r.course) + '</h2>' +
       '<p class="meta num">' + (r.course_holes ? r.holes_played + " of " + r.course_holes + " holes" : plural(r.holes_played, "hole")) +
@@ -763,7 +765,7 @@ details.rules li{margin-bottom:6px}
     return res.json();
   }).then(function(d){
     DATA = d;
-    document.getElementById("fresh").textContent = "Updated " + fmtDate(d.generated, true) + ", " + fmtTime(d.generated);
+    document.getElementById("fresh").textContent = "Updated " + fmtDate(d.generated, true) + (fmtTime(d.generated) ? ", " + fmtTime(d.generated) : "");
     document.getElementById("colo").textContent = "Drawn from GSPro’s own round file · " +
       plural(d.source.gspro_shots, "shot") + " · updated " + fmtDate(d.generated, true);
     route();

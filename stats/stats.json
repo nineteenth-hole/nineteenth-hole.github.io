@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-08",
+ "generated": "2026-11-09",
  "proper_round": {
   "min_holes": 9,
   "all_holes_finished": true
  },
  "source": {
-  "gspro_shots": 1686,
-  "bridge_shots": 1289,
+  "gspro_shots": 1724,
+  "bridge_shots": 1313,
   "bridge_demo": 4,
   "practice_shots": 111
  },
@@ -14,7 +14,7 @@
   "rounds": 1,
   "shown": 9,
   "excluded": 23,
-  "test_rounds": 83,
+  "test_rounds": 91,
   "players": 8,
   "shots": 551
  },
